@@ -78,4 +78,7 @@ Ta bort och sortera using-direktiv som inte längre används.
     using System.Text;
     using System.Threading.Tasks;
 
-1. 
+1. Returnera inte null  
+Returnera instansierade objekt framför null i metoder. Var noga att kontrollera objekt som ändå kan vara null.
+    * How to Avoid Returning Null from a Method 
+    * Tactical Design Patterns in .NET: Control Flow -&gt; Motivation to Avoid Null Reference 
