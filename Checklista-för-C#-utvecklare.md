@@ -9,9 +9,9 @@ Så, hur är denna artikel tänkt att fungera? Vad är den och vad är den inte?
 ***
 ### Mindset
 
-"Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live." / John F. Woods, 1991-09-25
+_"Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live."_ / John F. Woods, 1991-09-25
 
-"Any fool can write code that a computer can understand. Good programmers write code that humans understand." / Martin Fowler. Refactoring: Improving the design of existing code.
+_"Any fool can write code that a computer can understand. Good programmers write code that humans understand."_ / Martin Fowler. Refactoring: Improving the design of existing code.
 
 ***
 ### Namnkonventioner
