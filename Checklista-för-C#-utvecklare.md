@@ -84,4 +84,4 @@ Returnera instansierade objekt framför null i metoder. Var noga att kontrollera
     * [Tactical Design Patterns in .NET: Control Flow -&gt; Motivation to Avoid Null Reference](https://app.pluralsight.com/player?course=tactical-design-patterns-dot-net-control-flow&author=zoran-horvat&name=tactical-design-patterns-dot-net-control-flow-m2&clip=0&mode=live)
 
 1. Konsekvent kod  
-Deklarera typer på samma sätt genom hela lösningen. Använd inte både Int32 och int eller String och string.
+Deklarera typer på samma sätt genom hela lösningen. Använd inte både **Int32** och **int** eller **String** och **string**.
