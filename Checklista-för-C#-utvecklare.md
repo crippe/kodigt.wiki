@@ -89,6 +89,7 @@ Returnera instansierade objekt framför null i metoder. Var noga att kontrollera
 Deklarera typer på samma sätt genom hela lösningen. Använd inte både **Int32** och **int** eller **String** och **string**.
     
     &#x274C; UNDVIK:
+    ```csharp
     public class Class1
     {
         int year = 2017;
@@ -97,6 +98,7 @@ Deklarera typer på samma sätt genom hela lösningen. Använd inte både **Int3
         string name = "Stefen Andersson";
         String address = "Kommendörsgatan 34";
     }
+    ```
     &#x2705; GÖR SÅ HÄR:
     ```csharp
     public class Class1
@@ -109,4 +111,27 @@ Deklarera typer på samma sätt genom hela lösningen. Använd inte både **Int3
     }
     ```
 1. Använd using-block  
-Använd using-block för IDisposable objekt.
+Använd using-block för **IDisposable** objekt.
+    &#x274C; UNDVIK:
+    ```csharp
+    var arialFont = new Font("Arial", emSize: 10.0f);
+    try
+    {
+        var gdiCharSet = arialFont.GdiCharSet;
+    }
+    finally
+    {
+        if (arialFont != null)
+        {
+            arialFont.Dispose();
+        }
+    }
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    using (var arialFont = new Font("Arial", emSize: 10.0f))
+    {
+        var gdiCharSet = arialFont.GdiCharSet;
+    } 
+    ```
+1. ssss
