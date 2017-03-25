@@ -73,7 +73,7 @@ Kontrollera om det finns kod som inte kan nås och ta bort den om så skulle var
 Kontrollera och åtgärda varningar som visas när projekten byggs. Tillse att "Enable Code Analysis on Build" är ikryssat på respektive projekt.
 
 1. using direktiv  
-Ta bort och sortera using-direktiv som inte längre används.
+Sortera och ta bort **using**-direktiv som inte längre används.
     ```csharp
     using System.Collections.Generic;
     using System.Linq;
@@ -235,7 +235,6 @@ Att använda as ger bättre prestanda och kräver mindre kod än try/catch-metod
     }
     ```  
     
-    
     * [Using as vs casting in C#](http://theburningmonk.com/2010/04/net-tips-using-as-vs-casting-in-csharp/)
     * [Type conversion in C#](http://www.computerprogrammingtutorial.com/2016/03/type-conversion-in-c.html)
     * [CA1800: Do not cast unnecessarily](https://msdn.microsoft.com/en-us/library/ms182271.aspx)
@@ -250,10 +249,30 @@ Ibland är boxing nödvändigt, men du bör undvika det om möjligt eftersom det
     * [Performance (C# and Visual Basic)](xxx)
 
 1. Undvik out och ref  
-Användning av out- eller ref-parametrar kräver erfarenhet av pekare, förståelse för hur värdetyper och referenstyper skiljer sig åt samt att man kan hantera metoder med flera returvärden. Dessutom är skillnaden mellan out och ref inte allmänt förstått.
+Användning av **out**- eller **ref**-parametrar kräver erfarenhet av pekare, förståelse för hur värdetyper och referenstyper skiljer sig åt samt att man kan hantera metoder med flera returvärden. Dessutom är skillnaden mellan **out** och **ref** inte allmänt förstått.
     
     * [CA1021: Avoid out parameters](https://msdn.microsoft.com/en-us/library/ms182131.aspx)
     * [CA1045: Do not pass types by reference](https://msdn.microsoft.com/en-us/library/ms182146.aspx)
     * [Parameter Design -&gt; Parameter Passing](https://msdn.microsoft.com/en-us/library/ms229015(v=vs.110).aspx)
 
+1. Any(), Count() > 0 eller Count > 0?  
+Använd **Any()** för läsbarhetens skull, det är ett sätt att förklara sin intension. Om prestandan är superviktig rekommenderas det ofta att använda **Any()** framför **Count()** (extension metoden) men inte framför **Count** (property). Förklaringen är att **Count** (property) hämtar ett **int**-värde som sparats på heapen.
+
+    &#x274C; UNDVIK:
+    ```csharp
+    var names = QueryForNames();
+    if(names.Count() > 0) 
+    {
+       ...
+    }
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    var names = QueryForNames(); 
+    if(names.Any()) 
+    {
+      ...
+    }
+    ```
 1. 
+
