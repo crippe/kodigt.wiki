@@ -186,7 +186,18 @@ Använd try-catch och finally där du vet att det finns risk att undantag uppst�
     * [Exception Handling Best Practices in .NET](https://www.codeproject.com/Articles/9538/Exception-Handling-Best-Practices-in-NET)
     * [Handling Exceptions and Errors. Part 1 – Intro.](http://www.engineerspock.com/2015/09/21/handling-errors-and-exceptions-part-1-intro/)
     * [Handling Errors and Exceptions. Part 2 – Discussion.](http://www.engineerspock.com/2015/10/02/handling-errors-and-exceptions-part-2-discussion/)
-    * [Handling Errors and Exceptions in C#. Part 3](http://handling%20errors%20and%20exceptions%20in%20c/#. Part 3)
+    * [Handling Errors and Exceptions in C#. Part 3](http://www.engineerspock.com/2016/10/24/handling-error-and-exceptions-part-3/)
     * [Throw Often, Catch Rarely](https://helloacm.com/throw-often-catch-rarely/)
  
+1. Lägga ihop strängar  
+Det finns flera sätt att sätta ihop strängar. Här är några tumregler:
+    1. Sex eller färre strängar: använd "+", string interpolation eller String.Format.
+    1. Över sex strängar men där man på förhand vet antal element: använd String.Concat.
+    1. Över sex strängar och okänt antal: använd StringBuilder.
+
+    * [5 ways to concatenate strings with C# .NET](https://dotnetcodr.com/2015/11/27/5-ways-to-concatenate-strings-with-c-net-2/)
+    * [Adventures in Benchmarking - Memory Allocations](http://mattwarren.org/2016/02/17/adventures-in-benchmarking-memory-allocations/)
+    * [String concatenation behind the scenes, part one](https://ericlippert.com/2013/06/17/string-concatenation-behind-the-scenes-part-one/)
+    * [Most efficient way to concatenate strings?](http://stackoverflow.com/questions/21078/most-efficient-way-to-concatenate-strings)
+
 1. 
