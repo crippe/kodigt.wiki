@@ -20,3 +20,8 @@ Om inget annat sägs eller andra teamöverenskommelser finns, följ Microsofts n
 
 * [Naming Guidelines](http://www.dofactory.com/reference/csharp-coding-standards)
 * C# Coding Standards and Naming Conventions
+
+***
+### Språkkonventioner och checklista - generellt
+
+`Testmetod`
