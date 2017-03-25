@@ -233,10 +233,26 @@ Att använda as ger bättre prestanda och kräver mindre kod än try/catch-metod
     {
         // Incorrect conversion
     }
-
+    ```
+    
     * [Using as vs casting in C#](http://theburningmonk.com/2010/04/net-tips-using-as-vs-casting-in-csharp/)
     * [Type conversion in C#](http://www.computerprogrammingtutorial.com/2016/03/type-conversion-in-c.html)
     * [CA1800: Do not cast unnecessarily](https://msdn.microsoft.com/en-us/library/ms182271.aspx)
     * [Casting and Type Conversions (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/ms173105.aspx)
  
+1. Undvik boxing/unboxing  
+Ibland är boxing nödvändigt, men du bör undvika det om möjligt eftersom det ger sämre prestanda och ökar minneskraven.
+_(Typkonvertering är inte boxing eller unboxing, men det kan orsaka det ena eller det andra. En int är inte en Class1, det vill säga int ärver inte eller utökar inte Class1. Det betyder att du inte kan konvertera int till Class1. Typkonvertering orsakar konvertering bara om det är möjligt att göra det. Du kan gå från en int till en double och vice versa. Men du kan inte gå från en int till Class1.) _
+ 
+    * [Understanding Boxing and Unboxing in C#](xxx)
+    * [Boxing and Unboxing (C# Programming Guide)](xxx)
+    * [Performance (C# and Visual Basic)](xxx)
+
+1. Undvik out och ref  
+Användning av out- eller ref-parametrar kräver erfarenhet av pekare, förståelse för hur värdetyper och referenstyper skiljer sig åt samt att man kan hantera metoder med flera returvärden. Dessutom är skillnaden mellan out och ref inte allmänt förstått.
+    
+    * [CA1021: Avoid out parameters](https://msdn.microsoft.com/en-us/library/ms182131.aspx)
+    * [CA1045: Do not pass types by reference](https://msdn.microsoft.com/en-us/library/ms182146.aspx)
+    * [Parameter Design -&gt; Parameter Passing](https://msdn.microsoft.com/en-us/library/ms229015(v=vs.110).aspx)
+
 1. 
