@@ -1,3 +1,5 @@
+![](https://github.com/crippe/kodigt/blob/master/wiki/images/RCA-computer-room-1959.jpg)
+
 Hur ska man kunna hålla reda på alla designmönster, principer, riktlinjer, konventioner, akronymer och praxis när man kodar? För att inte tala om företagsstandarder, teamöverenskommelser och besynnerliga saker som externa beroenden försätter dig i?
 
 Alla utvecklares dröm är att få börja på ett nytt blankt blad. Med nyvunnen erfarenhet från senaste projektet vill man den här gången göra rätt från början. I realiteten har man inte möjlighet till nystart särskilt ofta, men det finns massor med roliga saker att göra i en lösning som förvaltas. Jag lovar!
