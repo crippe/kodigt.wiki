@@ -193,7 +193,9 @@ Använd try-catch och finally där du vet att det finns risk att undantag uppst�
 Det finns flera sätt att sätta ihop strängar. Här är några tumregler:
     1. Sex eller färre strängar: använd "+", string interpolation eller String.Format.
     1. Över sex strängar men där man på förhand vet antal element: använd String.Concat.
-    1. Över sex strängar och okänt antal: använd StringBuilder.
+    1. Över sex strängar och okänt antal: använd StringBuilder.  
+
+
 
     * [5 ways to concatenate strings with C# .NET](https://dotnetcodr.com/2015/11/27/5-ways-to-concatenate-strings-with-c-net-2/)
     * [Adventures in Benchmarking - Memory Allocations](http://mattwarren.org/2016/02/17/adventures-in-benchmarking-memory-allocations/)
