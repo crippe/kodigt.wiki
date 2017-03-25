@@ -80,5 +80,8 @@ Ta bort och sortera using-direktiv som inte längre används.
 
 1. Returnera inte null  
 Returnera instansierade objekt framför null i metoder. Var noga att kontrollera objekt som ändå kan vara null.
-    * How to Avoid Returning Null from a Method 
-    * Tactical Design Patterns in .NET: Control Flow -&gt; Motivation to Avoid Null Reference 
+    * [How to Avoid Returning Null from a Method](http://www.codinghelmet.com/?path=howto/avoid-returning-null)
+    * [Tactical Design Patterns in .NET: Control Flow -&gt; Motivation to Avoid Null Reference](https://app.pluralsight.com/player?course=tactical-design-patterns-dot-net-control-flow&author=zoran-horvat&name=tactical-design-patterns-dot-net-control-flow-m2&clip=0&mode=live)
+
+1. Konsekvent kod  
+Deklarera typer på samma sätt genom hela lösningen. Använd inte både Int32 och int eller String och string.
