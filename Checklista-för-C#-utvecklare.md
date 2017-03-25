@@ -194,12 +194,49 @@ Det finns flera sätt att sätta ihop strängar. Här är några tumregler:
     1. Sex eller färre strängar: använd "+", string interpolation eller String.Format.
     1. Över sex strängar men där man på förhand vet antal element: använd String.Concat.
     1. Över sex strängar och okänt antal: använd StringBuilder.  
-
-
-
+    
     * [5 ways to concatenate strings with C# .NET](https://dotnetcodr.com/2015/11/27/5-ways-to-concatenate-strings-with-c-net-2/)
     * [Adventures in Benchmarking - Memory Allocations](http://mattwarren.org/2016/02/17/adventures-in-benchmarking-memory-allocations/)
     * [String concatenation behind the scenes, part one](https://ericlippert.com/2013/06/17/string-concatenation-behind-the-scenes-part-one/)
     * [Most efficient way to concatenate strings?](http://stackoverflow.com/questions/21078/most-efficient-way-to-concatenate-strings)
 
+1. Undvik magiska strängar och tal  
+Använd const- och readonly medlemmar där det är möjligt.
+
+    * [const (C# Reference)](https://msdn.microsoft.com/en-us/library/e6w8fe1b(v=vs.140).aspx)
+    * [readonly (C# Reference)](https://msdn.microsoft.com/en-us/library/acdd6hb7(v=vs.100).aspx)
+    * [C# CONSTANTS BEST PRACTICE](http://codebender.denniland.com/c-constants-best-practice/)
+    * [Difference Between Const, ReadOnly and Static ReadOnly in C#](http://www.c-sharpcorner.com/UploadFile/c210df/difference-between-const-readonly-and-static-readonly-in-C-Sharp/)
+
+ 1. Använd as vid typekonvertering  
+Att använda as ger bättre prestanda och kräver mindre kod än try/catch-metoden. Använd inte is och as i kombination eftersom det inte behövs.
+
+    &#x274C; UNDVIK:
+    ```csharp
+    object a = 10;
+
+    try
+    {
+        Class1 c1 = (Class1)a;
+    }
+    catch (InvalidCastException)
+    {
+        // Incorrect conversion
+    }
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    object a = 10;
+
+    Class1 c1 = a as Class1;
+    if (c1 == null)
+    {
+        // Incorrect conversion
+    }
+
+    * [Using as vs casting in C#](http://theburningmonk.com/2010/04/net-tips-using-as-vs-casting-in-csharp/)
+    * [Type conversion in C#](http://www.computerprogrammingtutorial.com/2016/03/type-conversion-in-c.html)
+    * [CA1800: Do not cast unnecessarily](https://msdn.microsoft.com/en-us/library/ms182271.aspx)
+    * [Casting and Type Conversions (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/ms173105.aspx)
+ 
 1. 
