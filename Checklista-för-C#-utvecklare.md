@@ -24,8 +24,16 @@ Om inget annat sägs eller andra teamöverenskommelser finns, följ Microsofts n
 ***
 ### Språkkonventioner och checklista - generellt
 
- ```csharp
-for (int i = 0 ; i < 10; i++)
-{
-     // Code to execute.
-}
+1. Återanvändning av kod  
+Om ett kodblock används på mer än ett ställe, eller kommer att göra det, gör det till generiska metoder. Placera koden i relaterade klasser så andra utvecklare kan börja använda dem.
+    * [Designing Code for Reusability](http://msdn.microsoft.com/en-us/library/office/aa140806(v=office.10).aspx)
+
+1. Läsbar kod  
+Skriv så att en utvecklare som börjar i teamet om sex månader förstår. Koden här är exempel på många fel på ett och samma ställe. Exemeplvis namngivning, ansvarsområde för klass, magiska siffror, upprepningar, ska 0 returneras om type är utanför intervall etcetera.
+
+    ```csharp
+    for (int i = 0 ; i < 10; i++)
+    {
+         // Code to execute.
+    }
+    ```
