@@ -112,6 +112,7 @@ Deklarera typer på samma sätt genom hela lösningen. Använd inte både **Int3
     ```
 1. Använd using-block  
 Använd using-block för **IDisposable** objekt.
+
     &#x274C; UNDVIK:
     ```csharp
     var arialFont = new Font("Arial", emSize: 10.0f);
@@ -134,4 +135,58 @@ Använd using-block för **IDisposable** objekt.
         var gdiCharSet = arialFont.GdiCharSet;
     } 
     ```
-1. ssss
+    * [ using Statement (C# Reference)](https://msdn.microsoft.com/en-us/library/yh598w02.aspx)
+
+1. Exceptions  
+Använd try-catch och finally där du vet att det finns risk att undantag uppstår och du vet att du kan göra något åt det. Undvik det annars.
+
+    Ett exception är inte detsamma som ett fel. Om ett exception kastats har något oväntat hänt. Ta en metod som under normala omständigheter alltid fungerar. Men om minnet tar slut kommer OutOfMemoryException att kastas vilket är ett exempel på något oväntat.
+
+    Undvik att använda den generella Exception-klassen, skapa istället en egen som ärver från ApplicationException. Avsluta alltid egna klasser med ordet Exception (public UserNotFoundException: Exception {}).
+
+    &#x274C; UNDVIK:
+    ```csharp
+    public User ValidateUser(string userName, string password)
+    {
+        if (!UserExists(userName)) throw new UserNotFoundException();
+ 
+        if (!IsValid(userName, password)) throw new InvalidCredentialsException();
+ 
+        return GetUser(userName);
+    }
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    public ValidationResult ValidateUser(string userName, string password)
+    {
+        if (userName == null) return new ValidationResult(ValidationStatus.UserNameIsEmpty);
+        if (password == null) return new ValidationResult(ValidationStatus.PasswordIsEmpty);
+ 
+        if (!UserExists(userName)) return new ValidationResult(ValidationStatus.UserNotFound);
+ 
+        if (!IsValid(userName, password))
+        {
+            return new ValidationResult(ValidationStatus.InvalidPassword);
+        }
+ 
+        var user = GetUser(userName);
+        if (user == null) throw new InvalidOperationException(GetUserShouldNotReturnNull);
+ 
+        var validationResult = new ValidationResult(ValidationStatus.Valid, user);
+ 
+        return validationResult;
+    }
+    ```
+    * [Best practices for exceptions](xxxxx)
+    * [Exceptions and Exception Handling (C# Programming Guide)](XXX)
+    * [Design Guidelines for Exceptions](XXX)
+    * [C# Coding Guidelines (5) Exceptions](XXX)
+    * [Guidelines for Exception Handling in C#](XXX)
+    * [Why Exceptions should be Exceptional](XXX)
+    * [Exception Handling Best Practices in .NET](XXX)
+    * [Handling Exceptions and Errors. Part 1 – Intro.](XXX)
+    * [Handling Errors and Exceptions. Part 2 – Discussion.](XXX)
+    * [Handling Errors and Exceptions in C#. Part 3](XXX)
+    * [Throw Often, Catch Rarely](XXX)
+ 
+1. 
