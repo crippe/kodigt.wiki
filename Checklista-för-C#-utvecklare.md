@@ -177,16 +177,16 @@ Använd try-catch och finally där du vet att det finns risk att undantag uppst�
         return validationResult;
     }
     ```
-    * [Best practices for exceptions](xxxxx)
-    * [Exceptions and Exception Handling (C# Programming Guide)](XXX)
-    * [Design Guidelines for Exceptions](XXX)
-    * [C# Coding Guidelines (5) Exceptions](XXX)
-    * [Guidelines for Exception Handling in C#](XXX)
-    * [Why Exceptions should be Exceptional](XXX)
-    * [Exception Handling Best Practices in .NET](XXX)
-    * [Handling Exceptions and Errors. Part 1 – Intro.](XXX)
-    * [Handling Errors and Exceptions. Part 2 – Discussion.](XXX)
-    * [Handling Errors and Exceptions in C#. Part 3](XXX)
-    * [Throw Often, Catch Rarely](XXX)
+    * [Best practices for exceptions](https://docs.microsoft.com/en-us/dotnet/articles/standard/exceptions#best-practices-for-exceptions)
+    * [Exceptions and Exception Handling (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/ms173160.aspx)
+    * [Design Guidelines for Exceptions](https://msdn.microsoft.com/en-us/library/ms229014(v=vs.110).aspx)
+    * [C# Coding Guidelines (5) Exceptions](https://weblogs.asp.net/dixin/csharp-coding-guidelines-5-exceptions)
+    * [Guidelines for Exception Handling in C#](http://intellitect.com/exceptionguidelinesforcsharp/)
+    * [Why Exceptions should be Exceptional](http://mattwarren.org/2016/12/20/Why-Exceptions-should-be-Exceptional/)
+    * [Exception Handling Best Practices in .NET](https://www.codeproject.com/Articles/9538/Exception-Handling-Best-Practices-in-NET)
+    * [Handling Exceptions and Errors. Part 1 – Intro.](http://www.engineerspock.com/2015/09/21/handling-errors-and-exceptions-part-1-intro/)
+    * [Handling Errors and Exceptions. Part 2 – Discussion.](http://www.engineerspock.com/2015/10/02/handling-errors-and-exceptions-part-2-discussion/)
+    * [Handling Errors and Exceptions in C#. Part 3](http://handling%20errors%20and%20exceptions%20in%20c/#. Part 3)
+    * [Throw Often, Catch Rarely](https://helloacm.com/throw-often-catch-rarely/)
  
 1. 
