@@ -87,3 +87,26 @@ Returnera instansierade objekt framför null i metoder. Var noga att kontrollera
 
 1. Konsekvent kod  
 Deklarera typer på samma sätt genom hela lösningen. Använd inte både **Int32** och **int** eller **String** och **string**.
+    
+    &#x274C; UNDVIK:
+    public class Class1
+    {
+        int year = 2017;
+        Int32 age = 62;
+ 
+        string name = "Stefen Andersson";
+        String address = "Kommendörsgatan 34";
+    }
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    public class Class1
+    {
+        int year = 2017;
+        int age = 62;
+ 
+        string name = "Stefen Andersson";
+        string address = "Kommendörsgatan 34";
+    }
+    ```
+1. Använd using-block  
+Använd using-block för IDisposable objekt.
