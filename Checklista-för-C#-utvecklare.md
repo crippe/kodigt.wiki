@@ -60,3 +60,11 @@ Skriv så att en utvecklare som börjar i teamet om sex månader förstår. Kode
     }
     ```
     &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    // Platshållare
+    ```
+
+1. Onårbar kod  
+Kontrollera om det finns kod som inte kan nås och ta bort den om så skulle vara fallet. ReSharper markerar sådan kod som nedtonad grå.
+
+1. 
