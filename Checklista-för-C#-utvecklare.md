@@ -17,4 +17,6 @@ Så, hur är denna artikel tänkt att fungera? Vad är den och vad är den inte?
 ## Namnkonventioner
 
 Om inget annat sägs eller andra teamöverenskommelser finns, följ Microsofts namngivning, dokumentation och guider. Harmonisera med .NET ramverket.
-[Naming Guidelines](http://www.dofactory.com/reference/csharp-coding-standards)
+
+* [Naming Guidelines](http://www.dofactory.com/reference/csharp-coding-standards)
+* C# Coding Standards and Naming Conventions
