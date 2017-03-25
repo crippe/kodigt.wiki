@@ -191,9 +191,9 @@ Använd try-catch och finally där du vet att det finns risk att undantag uppst�
  
 1. Lägga ihop strängar  
 Det finns flera sätt att sätta ihop strängar. Här är några tumregler:
-    1. Sex eller färre strängar: använd "+", string interpolation eller String.Format.
-    1. Över sex strängar men där man på förhand vet antal element: använd String.Concat.
-    1. Över sex strängar och okänt antal: använd StringBuilder.  
+    1. Sex eller färre strängar: använd "**+**", string interpolation eller **String.Format**.
+    1. Över sex strängar men där man på förhand vet antal element: använd **String.Concat**.
+    1. Över sex strängar och okänt antal: använd **StringBuilder**.  
     
     * [5 ways to concatenate strings with C# .NET](https://dotnetcodr.com/2015/11/27/5-ways-to-concatenate-strings-with-c-net-2/)
     * [Adventures in Benchmarking - Memory Allocations](http://mattwarren.org/2016/02/17/adventures-in-benchmarking-memory-allocations/)
@@ -244,9 +244,9 @@ Att använda as ger bättre prestanda och kräver mindre kod än try/catch-metod
 Ibland är boxing nödvändigt, men du bör undvika det om möjligt eftersom det ger sämre prestanda och ökar minneskraven.
     _(Typkonvertering är inte boxing eller unboxing, men det kan orsaka det ena eller det andra. En **int** är inte en **Class1**, det vill säga int ärver inte eller utökar inte **Class1**. Det betyder att du inte kan konvertera **int** till **Class1**. Typkonvertering orsakar konvertering bara om det är möjligt att göra det. Du kan gå från en int till en **double** och vice versa. Men du kan inte gå från en int till **Class1**.)_
  
-    * [Understanding Boxing and Unboxing in C#](xxx)
-    * [Boxing and Unboxing (C# Programming Guide)](xxx)
-    * [Performance (C# and Visual Basic)](xxx)
+    * [Understanding Boxing and Unboxing in C#](http://www.dotnettricks.com/learn/csharp/understanding-boxing-and-unboxing-in-csharp)
+    * [Boxing and Unboxing (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/yz2be5wk.aspx)
+    * [Performance (C# and Visual Basic)](https://msdn.microsoft.com/en-us/library/ms173196.aspx)
 
 1. Undvik out och ref  
 Användning av **out**- eller **ref**-parametrar kräver erfarenhet av pekare, förståelse för hur värdetyper och referenstyper skiljer sig åt samt att man kan hantera metoder med flera returvärden. Dessutom är skillnaden mellan **out** och **ref** inte allmänt förstått.
@@ -274,5 +274,13 @@ Använd **Any()** för läsbarhetens skull, det är ett sätt att förklara sin 
       ...
     }
     ```
-1. 
 
+    * [Enumerable.cs](https://referencesource.microsoft.com/#System.Core/System/Linq/Enumerable.cs,41ef9e39e54d0d0b,references)
+    * [Which method performs better: .Any() vs .Count() > 0?](http://stackoverflow.com/questions/305092/which-method-performs-better-any-vs-count-0)
+    * [ArrayList Count vs Any](http://stackoverflow.com/questions/23376225/arraylist-count-vs-any)
+    * [What's the use of .Any() in a C# List<>?](http://softwareengineering.stackexchange.com/questions/296445/whats-the-use-of-any-in-a-c-list)
+    * [Use Any() Instead of Count() To See if an IEnumerable Has Any Objects](http://firebreaksice.com/use-any-instead-of-count-to-see-if-an-ienumerable-has-any-objects/)
+    * [List Any vs Count, which one is better for readability?](http://codereview.stackexchange.com/questions/27901/listt-any-vs-count-which-one-is-better-for-readability)
+    * [List Any or Count?](http://stackoverflow.com/questions/5741617/listt-any-or-count)
+
+1. 
