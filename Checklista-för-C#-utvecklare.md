@@ -67,4 +67,15 @@ Skriv så att en utvecklare som börjar i teamet om sex månader förstår. Kode
 1. Onårbar kod  
 Kontrollera om det finns kod som inte kan nås och ta bort den om så skulle vara fallet. ReSharper markerar sådan kod som nedtonad grå.
 
+1. Varningar vid byggen  
+Kontrollera och åtgärda varningar som visas när projekten byggs. Tillse att "Enable Code Analysis on Build" är ikryssat på respektive projekt.
+
+1. using direktiv  
+Ta bort och sortera using-direktiv som inte längre används.
+    ```csharp
+    using System.Collections.Generic;
+    using System.Linq;
+    using System.Text;
+    using System.Threading.Tasks;
+
 1. 
