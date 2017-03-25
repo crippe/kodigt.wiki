@@ -241,7 +241,7 @@ Att använda as ger bättre prestanda och kräver mindre kod än try/catch-metod
     * [Casting and Type Conversions (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/ms173105.aspx)
  
 1. Undvik boxing/unboxing  
-Ibland är boxing nödvändigt, men du bör undvika det om möjligt eftersom det ger sämre prestanda och ökar minneskraven.
+Ibland är boxing nödvändigt, men du bör undvika det om möjligt eftersom det ger sämre prestanda och ökar minneskraven.  
     _(Typkonvertering är inte boxing eller unboxing, men det kan orsaka det ena eller det andra. En **int** är inte en **Class1**, det vill säga int ärver inte eller utökar inte **Class1**. Det betyder att du inte kan konvertera **int** till **Class1**. Typkonvertering orsakar konvertering bara om det är möjligt att göra det. Du kan gå från en int till en **double** och vice versa. Men du kan inte gå från en int till **Class1**.)_
  
     * [Understanding Boxing and Unboxing in C#](http://www.dotnettricks.com/learn/csharp/understanding-boxing-and-unboxing-in-csharp)
@@ -283,4 +283,14 @@ Använd **Any()** för läsbarhetens skull, det är ett sätt att förklara sin 
     * [List Any vs Count, which one is better for readability?](http://codereview.stackexchange.com/questions/27901/listt-any-vs-count-which-one-is-better-for-readability)
     * [List Any or Count?](http://stackoverflow.com/questions/5741617/listt-any-or-count)
 
-1. 
+1. Välj rätt kollektionstyp  
+Försök så långt det går att använda IEnumerable framför IList/List etc som returvärde från metoder. Är prestanda, storlek eller ordning viktig, undersök närmare vilken som passar bäst.
+
+    * [Selecting a Collection Class](https://msdn.microsoft.com/en-us/library/6tc79sx1(v=vs.110).aspx)
+    * [Commonly Used Collection Types](https://msdn.microsoft.com/en-us/library/0ytkdh4s(v=vs.110).aspx)
+    * [When To Use IEnumerable, ICollection, IList And List](http://www.claudiobernasconi.ch/2013/07/22/when-to-use-ienumerable-icollection-ilist-and-list/)
+    * [C# Best Practices: Collections and Generics](https://app.pluralsight.com/library/courses/csharp-best-practices-collections-generics/table-of-contents)
+    * [Difference Between IEnumerable, ICollection and IList Interface in C#](https://www.codeproject.com/Articles/1070991/Difference-Between-IEnumerable-ICollection-and-ILi)
+    * [Best Practices Implementing IEnumerable Interface in C#](http://codinghelmet.com/?path=howto/best-practices-implementing-ienumerable-interface-in-cs)
+
+1. gggggg
