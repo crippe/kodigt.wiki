@@ -7,14 +7,14 @@ Jag är en varm anhängare av att skriva läsbar kod, konsekvent formatering sam
 Så, hur är denna artikel tänkt att fungera? Vad är den och vad är den inte? Punkterna utgår från en webblösning med Visual Studio, C#, ASP.NET, epi och ReSharper. De tar upp saker som ofta diskuteras i team eller är typiska som missas i kod. Det är inte en komplett redogörelse för SOLID eller designmönster. De finns andra med djuplodade artiklar för det. Den tar inte heller upp några riktlinjer för frontend-utveckling med JavaScript, CSS etcetera
 
 ***
-## # Mindset
+## Mindset
 
 "Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live." / John F. Woods, 1991-09-25
 
 "Any fool can write code that a computer can understand. Good programmers write code that humans understand." / Martin Fowler. Refactoring: Improving the design of existing code.
 
 ***
-## # Namnkonventioner
+## Namnkonventioner
 
 Om inget annat sägs eller andra teamöverenskommelser finns, följ Microsofts namngivning, dokumentation och guider. Harmonisera med .NET ramverket.
 [Naming Guidelines](http://www.dofactory.com/reference/csharp-coding-standards)
