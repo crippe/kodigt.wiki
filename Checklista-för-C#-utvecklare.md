@@ -24,4 +24,8 @@ Om inget annat sägs eller andra teamöverenskommelser finns, följ Microsofts n
 ***
 ### Språkkonventioner och checklista - generellt
 
-`Testmetod`
+ ```csharp
+for (int i = 0 ; i < 10; i++)
+{
+     // Code to execute.
+}
