@@ -672,7 +672,7 @@ Se vidare här: [How long should a single method be?](http://enterprisecraftsman
 1. Refaktorera klasser  
 Dela upp klasser när de bryter mot SRP (Single Responsibility Principle). En klass ska ha ett ansvar och syfte.
 
-1. Undvik att förändra parametrar  
+1. Undvik att förändra parametervärden   
 Undvik att förändra parametrar som skickas in i metoder. Och om det är oundvikligt, använd namn som Populate, Set etc.
 
 1. Använd var  
