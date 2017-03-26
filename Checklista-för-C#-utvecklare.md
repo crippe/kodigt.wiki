@@ -1,10 +1,11 @@
 ![https://www.gizmodo.com.au/2016/01/this-woman-was-a-bored-button-pusher-before-jane-jetson-was-even-born/](https://github.com/crippe/kodigt/blob/master/wiki/images/RCA-computer-room-1959.jpg)
 ### Innehåll
-1. [Introduktion](#introduktion)
-1. [Mindset](#mindset)
-1. [Namnkonventioner](#namnkonventioner)
-1. [Layoutkonventioner](#layoutkonventioner)
-1. [Kommentarkonventioner](#kommentarkonventioner)
+* [Introduktion](#introduktion)
+* [Mindset](#mindset)
+* [Namnkonventioner](#namnkonventioner)
+* [Layoutkonventioner](#layoutkonventioner)
+* [Kommentarkonventioner](#kommentarkonventioner)
+* [Språkkonventioner och checklista](#språkkonventioner-och-checklista)
 ***
 ### Introduktion
 Hur ska man kunna hålla reda på alla designmönster, principer, riktlinjer, konventioner, akronymer och praxis när man kodar? För att inte tala om företagsstandarder, teamöverenskommelser och besynnerliga saker som externa beroenden försätter dig i?
