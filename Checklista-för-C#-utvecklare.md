@@ -316,8 +316,8 @@ Det finns flera sätt att sätta ihop strängar. Här är några tumregler:
     * [String concatenation behind the scenes, part one](https://ericlippert.com/2013/06/17/string-concatenation-behind-the-scenes-part-one/)
     * [Most efficient way to concatenate strings?](http://stackoverflow.com/questions/21078/most-efficient-way-to-concatenate-strings)
 
-1. Magiska strängar 
-Undvik magiska strängar och tal eftersom det är svårt för oinvigda att förstå. Använd const- och readonly medlemmar där det är möjligt för att tydliggöra betydelse. Ett tips är också att placera ofta använda konstanter i en egen konstantklass.
+1. Magiska strängar  
+Undvik magiska strängar och tal eftersom det oftast är svårt att förstå dess innebörd. Använd const- och readonly medlemmar där det är möjligt. Ett tips är också att placera ofta använda konstanter i en egen konstantklass.
 
     * [const (C# Reference)](https://msdn.microsoft.com/en-us/library/e6w8fe1b(v=vs.140).aspx)
     * [readonly (C# Reference)](https://msdn.microsoft.com/en-us/library/acdd6hb7(v=vs.100).aspx)
