@@ -676,7 +676,7 @@ Dela upp klasser när de bryter mot SRP (Single Responsibility Principle). En kl
 Undvik att förändra parametrar som skickas in i metoder. Och om det är oundvikligt, använd namn som Populate, Set etc.
 
 1. Använd var  
-Använd **var** när typen är uppenbar eller vetskapen om vilken typ det är inte är viktig. Harmonisera till övriga variabeldeklarationer i aktuell metod (om alla typer är definierade, definiera den nya också). Lägg extra energi på namngivningen av variabeln (den kan ofta heta något som anknyter till en typ), eftersom det är den man läser längre ner i koden. Ett annat skäl till att använda **var** är att distraktionen inte blir lika stor vid läsning framför en typ som är deklarerad som **Dictionary<string, List<string>>**.
+Använd **var** när typen är uppenbar eller vetskapen om vilken typ det är inte är viktig. Harmonisera till övriga variabeldeklarationer i aktuell metod (om alla typer är definierade, definiera den nya också). Lägg extra energi på namngivningen av variabeln, eftersom det är den man läser längre ner i koden. Ett annat skäl till att använda **var** är att distraktionen inte blir lika stor vid läsning framför en typ som är deklarerad som exempelvis **Dictionary<string, List<string>>**.
 
     &#x274C; UNDVIK:
     ```csharp
@@ -684,7 +684,7 @@ Använd **var** när typen är uppenbar eller vetskapen om vilken typ det är in
     ```
     &#x2705; GÖR SÅ HÄR:
     ```csharp
-    var xmlNodeListItems = rssNode.SelectNodes("item");
+    var nodeListItems = rssNode.SelectNodes("item");
     ```
 
     * [Implicitly Typed Local Variables (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/bb384061.aspx)
