@@ -56,11 +56,36 @@ Referenser:
 * [Naming Guidelines](http://www.dofactory.com/reference/csharp-coding-standards)
 * [C# Coding Standards and Naming Conventions](http://www.dofactory.com/reference/csharp-coding-standards)
 * [StyleCop - Wikipedia](https://en.wikipedia.org/wiki/StyleCop)
+
+
+
+
+
+
 ***
 ### Layoutkonventioner
 
 1. Ordning i fil  
-Sträva efter att ordna medlemmar i en fil enligt StyleCop regel [SA1201: ElementsMustAppearInTheCorrectOrder](http://stylecop.soyuz5.com/SA1201.html).
+Sträva efter att ordna medlemmar i en fil enligt StyleCop regel [SA1201: ElementsMustAppearInTheCorrectOrder](http://stylecop.soyuz5.com/SA1201.html).  
+
+    Language element&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Casing&nbsp;&nbsp;&nbsp;&nbsp;|Example
+    --------------------|----------|:-----------
+    Class, Struct|Pascal|`AppDomain`
+    Interface | Pascal | `IBusinessService`
+    Enumeration type | Pascal | `ErrorLevel` |
+    Enumeration values | Pascal | `FatalError` |
+    Event | Pascal | `Click` |
+    Private field | Camel | `listItem` |
+    Protected field | Pascal | `MainPanel` |
+    Constant field | Pascal | `MaximumItems` |
+    Constant Local variable | Camel | `maximumItems` |
+    Read-only static field | Pascal | `RedValue` |
+    Local Variable | Camel | `listOfValues` |
+    Method | Pascal | `ToString` |
+    Namespace | Pascal | `System.Drawing` |
+    Parameter | Camel | `typeName` |
+    Type Parameter | Pascal | `TView` |
+    Property | Pascal | `BackColor` |
 
     | StylCop                                                                                                                                                                                                                                                                                                                        	| ReSharper 	|
     |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|---------------------	|
