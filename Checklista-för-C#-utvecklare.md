@@ -13,7 +13,7 @@ _"Always code as if the guy who ends up maintaining your code will be a violent 
 
 _"Any fool can write code that a computer can understand. Good programmers write code that humans understand."_ / Martin Fowler. Refactoring: Improving the design of existing code.
 
-[Secrets of Maintainable Codebases](http://www.daedtech.com/secrets-maintainable-codebases/)
+[Secrets of Maintainable Codebases](http://www.daedtech.com/secrets-maintainable-codebases/)  
 [Static Code Analysis and Quality Metrics](http://ardalis.com/static-code-analysis-and-quality-metrics)
 
 ***
@@ -78,7 +78,7 @@ Använd fyra (4) mellanslag istället för tabb i filer.
     Se vidare i: [SA1027: TabsMustNotBeUsed](http://stylecop.soyuz5.com/SA1027.html)
 
 1. Tomrader mellan element  
-Ha alltid en tomrad mellan element. Det gäller såväl mellan metoder som kodblock. Ett block kan vara ett if-uttryck eller foreash osv.  
+Ha alltid en tomrad mellan element. Det gäller såväl mellan metoder som kodblock. Ett block kan vara ett if-uttryck eller foreach osv.  
     Se vidare i: [SA1516: ElementsMustBeSeparatedByBlankLine](http://stylecop.soyuz5.com/SA1516.html)
 
 1. Flera tomrader  
