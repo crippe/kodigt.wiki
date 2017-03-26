@@ -254,11 +254,11 @@ Använd using-block för **IDisposable** objekt.
     * [ using Statement (C# Reference)](https://msdn.microsoft.com/en-us/library/yh598w02.aspx)
 
 1. Exceptions  
-Använd try-catch och finally där du vet att det finns risk att undantag uppstår och du vet att du kan göra något åt det. Undvik det annars.
+Använd **try**-**catch** och **finally** där du vet att det finns risk att undantag uppstår och du vet att du kan göra något åt det. Undvik det annars.
 
-    Ett exception är inte detsamma som ett fel. Om ett exception kastats har något oväntat hänt. Ta en metod som under normala omständigheter alltid fungerar. Men om minnet tar slut kommer OutOfMemoryException att kastas vilket är ett exempel på något oväntat.
+    Ett exception är inte detsamma som ett fel. Om ett exception uppstår har något oväntat hänt. Ta en metod som under normala omständigheter alltid fungerar. Men om minnet tar slut kommer **OutOfMemoryException** att kastas vilket är ett exempel på något oväntat.
 
-    Undvik att använda den generella Exception-klassen, skapa istället en egen som ärver från ApplicationException. Avsluta alltid egna klasser med ordet Exception (public UserNotFoundException: Exception {}).
+    Undvik att använda den generella **Exception**-klassen, skapa istället en egen som ärver från ApplicationException. Avsluta alltid egna klasser med ordet Exception (**public UserNotFoundException: Exception {}**).
 
     &#x274C; UNDVIK:
     ```csharp
@@ -316,8 +316,8 @@ Det finns flera sätt att sätta ihop strängar. Här är några tumregler:
     * [String concatenation behind the scenes, part one](https://ericlippert.com/2013/06/17/string-concatenation-behind-the-scenes-part-one/)
     * [Most efficient way to concatenate strings?](http://stackoverflow.com/questions/21078/most-efficient-way-to-concatenate-strings)
 
-1. Undvik magiska strängar och tal  
-Använd const- och readonly medlemmar där det är möjligt.
+1. Magiska strängar 
+Undvik magiska strängar och tal eftersom det är svårt för oinvigda att förstå. Använd const- och readonly medlemmar där det är möjligt för att tydliggöra betydelse. Ett tips är också att placera ofta använda konstanter i en egen konstantklass.
 
     * [const (C# Reference)](https://msdn.microsoft.com/en-us/library/e6w8fe1b(v=vs.140).aspx)
     * [readonly (C# Reference)](https://msdn.microsoft.com/en-us/library/acdd6hb7(v=vs.100).aspx)
