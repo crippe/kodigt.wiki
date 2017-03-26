@@ -114,6 +114,20 @@ Sträva efter att ha en tomrad innan det sista retur-uttrycket i metoder, det g�
 ***
 ### Kommentarkonventioner
 
+I möjligaste mån, undvik att skriva kommentarer. Det finns två undantag:
+1. Märkning av kod som behöver förändras med "TODO".  
+TODO-kommentarer skrivs enligt mönstret: [//][mellanslag][TODO:][mellanslag][Text som börjar med stor bokstav och slutar med punkt]  
+
+    &#x2139; EXEMPEL:
+    ```csharp
+    // TODO: En kommentar.
+    ```
+1. Beskrivning av skeenden, flöden etc som ligger utanför lösningens kontroll och som inte på ett bra och enkelt sätt kan beskrivas i kod.
+
+Referenser:  
+* [SA1005: SingleLineCommentsMustBeginWithSingleSpace](http://stylecop.soyuz5.com/SA1005.html)
+* [Comments in Clean Code? Think Documentation](http://www.daedtech.com/comments-clean-code-think-documentation/)
+* [Don’t document your code. Code your documentation.](https://dev.to/raddikx/dont-document-your-code-code-your-documentation)
 ***
 ### Språkkonventioner och checklista
 
