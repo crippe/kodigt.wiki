@@ -293,4 +293,70 @@ Försök så långt det går att använda IEnumerable framför IList/List etc so
     * [Difference Between IEnumerable, ICollection and IList Interface in C#](https://www.codeproject.com/Articles/1070991/Difference-Between-IEnumerable-ICollection-and-ILi)
     * [Best Practices Implementing IEnumerable Interface in C#](http://codinghelmet.com/?path=howto/best-practices-implementing-ienumerable-interface-in-cs)
 
-1. gggggg
+1. Villkor (if-syntax)  
+Sträva efter att spendera så lite tid som möjligt i en metod och placera den mest väntade processen först - det gör att det också blir mer lättläst.
+    1. Undvik else genom att returnera värdet i samma ögonblick du vet vad det är.
+    1. Försök undvika negationer i uttryck.
+    1. Undvik nestlad kod med if-satser inuti if-satser (s.k. Arrow Anti Pattern).  
+
+    &#x274C; UNDVIK:
+    ```csharp
+    private bool LoyaltyDiscountEligible(User user, short month, double currentOrderAmount)
+    {
+        bool returnValue = false;
+ 
+        if (user != null)
+        {
+            if (month == 6 || month == 11)
+            {
+                if (user.UtilizedDiscountDuringLastwelveMonths)
+                {
+                    if (currentOrderAmount > 10000)
+                    {
+                        if (user.Credit)
+                        {
+                            if (user.LastTwelveMonthOrderSummary > 30000)
+                            {
+                                returnValue = true;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+ 
+        return returnValue;
+    }
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    private bool LoyaltyDiscountEligible(User user, short month, double currentOrderAmount)
+    {
+        var userIsLoggedIn = user != null;
+        if (!userIsLoggedIn) return false;
+ 
+        var inDiscountMoths = month == JuneAsNumber || month == NovemberAsNumber;
+        if (!inDiscountMoths) return false;
+ 
+        if (currentOrderAmount <= OrderAmountLimit) return false;
+        if (!user.UtilizedDiscountDuringLastwelveMonths) return false;
+        if (!user.Credit) return false;
+        if (user.LastTwelveMonthOrderSummary < TwelveMonthOrderSummaryLimit) return false;
+ 
+        return true;
+    }
+    ```
+
+    1. Flattening Arrow Code
+    1. Observations on the ‘if’ statement
+    1. Anti-IF Campaign
+    1. Best Practice on IF/ELSE Statement Order
+    1. Clean Code – Is my code always readable?
+    1. Don't use if-else statements instead of a simple (conditional) assignment
+    1. Branching Over A "Type Code" - A Code Smell
+    1. Clarification of “avoid if-else” advice [duplicate]
+    1. How to avoid multiple nested IFs
+    1. Dude, are you still programming using if...then…else?
+    1. How and Why to Avoid Excessive Nesting
+    1. Code Blocks and Nested Statements
+    1. Deep nesting of conditional Statements
