@@ -295,9 +295,9 @@ Försök så långt det går att använda IEnumerable framför IList/List etc so
 
 1. Villkor (if-syntax)  
 Sträva efter att spendera så lite tid som möjligt i en metod och placera den mest väntade processen först - det gör att det också blir mer lättläst.
-    1. Undvik else genom att returnera värdet i samma ögonblick du vet vad det är.
+    1. Undvik **else** genom att returnera värdet i samma ögonblick du vet vad det är.
     1. Försök undvika negationer i uttryck.
-    1. Undvik nestlad kod med if-satser inuti if-satser (s.k. Arrow Anti Pattern).  
+    1. Undvik nestlad kod med **if**-satser inuti **if**-satser (s.k. Arrow Anti Pattern).  
 
     &#x274C; UNDVIK:
     ```csharp
@@ -347,16 +347,22 @@ Sträva efter att spendera så lite tid som möjligt i en metod och placera den 
     }
     ```
 
-    1. Flattening Arrow Code
-    1. Observations on the ‘if’ statement
-    1. Anti-IF Campaign
-    1. Best Practice on IF/ELSE Statement Order
-    1. Clean Code – Is my code always readable?
-    1. Don't use if-else statements instead of a simple (conditional) assignment
-    1. Branching Over A "Type Code" - A Code Smell
-    1. Clarification of “avoid if-else” advice [duplicate]
-    1. How to avoid multiple nested IFs
-    1. Dude, are you still programming using if...then…else?
-    1. How and Why to Avoid Excessive Nesting
-    1. Code Blocks and Nested Statements
-    1. Deep nesting of conditional Statements
+    * [Flattening Arrow Code](https://blog.codinghorror.com/flattening-arrow-code/)
+    * [Observations on the ‘if’ statement](https://elegantcode.com/2009/08/14/observations-on-the-if-statement/)
+    * [Anti-IF Campaign](http://cirillocompany.de/pages/anti-if-campaign)
+    * [Best Practice on IF/ELSE Statement Order](http://stackoverflow.com/questions/1306158/best-practice-on-if-else-statement-order)
+    * [Clean Code – Is my code always readable?](https://blog.goyello.com/2014/12/11/clean-code/)
+    * [Don't use if-else statements instead of a simple (conditional) assignment](https://github.com/dennisdoomen/CSharpGuidelines/blob/master/Src/Guidelines/1500_MaintainabilityGuidelines.md#-dont-use-if-else-statements-instead-of-a-simple-conditional-assignment-av1545-)
+    * [Branching Over A "Type Code" - A Code Smell](http://www.c-sharpcorner.com/article/branching-over-a-type-code-a-code-smell/)
+    * [Clarification of “avoid if-else” advice [duplicate]](http://softwareengineering.stackexchange.com/questions/206816/clarification-of-avoid-if-else-advice)
+    * [How to avoid multiple nested IFs](http://stackoverflow.com/questions/3666030/how-to-avoid-multiple-nested-ifs)
+    * [Dude, are you still programming using if...then…else?](https://www.codeproject.com/Articles/12508/Dude-are-you-still-programming-using-if-then-else)
+    * [How and Why to Avoid Excessive Nesting](https://www.codeproject.com/Articles/626403/How-and-Why-to-Avoid-Excessive-Nesting)
+    * [Code Blocks and Nested Statements](https://www.devu.com/cs-asp/lesson-25-code-blocks-and-nested-statements/)
+    * [Deep nesting of conditional Statements](https://books.google.se/books?id=xYgCAQAAQBAJ&pg=PA899&lpg=PA899&dq=c%23+if+else+nested+bad&source=bl&ots=FOclwKsY1g&sig=BOTlEEZwI7vNKSb5v8YVnHS4svc&hl=sv&sa=X&ved=0ahUKEwjyhN6-8cTRAhWBKCwKHYDnAD0Q6AEIYTAJ#v=onepage&q=c%23%20if%20else%20nested%20bad&f=false)
+
+1. Villkor och return på samma rad  
+Om villkor och return-uttrycket är kort och lätt kan läsas, placera dem på samma rad. Anledningen är att vi på det sättet kan spara hela tre rader vilket gör att metoden blir mindre.
+ 
+Villkor på en rad och retur-uttryck på nästa rad  
+Retur-uttryck som inte är placerade på samma rad måste inneslutas av måsvingar (**{…}**).
