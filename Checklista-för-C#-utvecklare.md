@@ -2,10 +2,9 @@
 ### Introduktion
 Hur ska man kunna hålla reda på alla designmönster, principer, riktlinjer, konventioner, akronymer och praxis när man kodar? För att inte tala om företagsstandarder, teamöverenskommelser och besynnerliga saker som externa beroenden försätter dig i?
 
-Alla utvecklares dröm är att få börja på ett nytt blankt blad. Med nyvunnen erfarenhet från senaste projektet vill man den här gången göra rätt från början. I realiteten har man inte möjlighet till nystart särskilt ofta, men det finns massor med roliga saker att göra i en lösning som förvaltas. Jag lovar!
-Jag är en varm anhängare av att skriva läsbar kod, konsekvent formatering samt att aldrig sluta refaktorera. Jag har också lärt mig på senare tid att kodgranskning, och de diskussioner det brukar resultera i, höjer kvalitén mer än man först anar.
+Alla utvecklares dröm är att få börja på ett nytt blankt blad. Med nyvunnen erfarenhet från senaste projektet vill man den här gången göra rätt från början. I realiteten har man inte den möjligheten särskilt ofta, men det finns massor med roliga saker att göra i en lösning som förvaltas. Refaktorera, skala bort, namnändra, prestandaförbättra och skriva fler tester gör dig till en hjälte/hjältinna. Det kommer bli ett nöje för andra att kodgranska dina pull request. Ingen är emot förbättrad kodkvalité!
 
-Så, hur är denna sida tänkt att fungera och användas? Vad är den och vad är den inte? Punkterna utgår oftast från en webblösning med Visual Studio, C#, ASP.NET och ReSharper. Artikeln tar upp saker som ofta diskuteras i team eller är typiska som missas i kod. Det är inte en komplett redogörelse för språket C#, SOLID eller designmönster. De finns andra med djuplodade artiklar för det. Den tar inte heller upp några riktlinjer för frontend-utveckling med JavaScript, CSS etcetera
+Så, hur är denna sida tänkt att fungera och användas? Vad är den och vad är den inte? Punkterna är oftast utifrån en webblösning med Visual Studio, C#, ASP.NET och ReSharper. Artikeln tar upp ämnen som ofta diskuteras i team eller är typiska detaljer som missas i kod. Det är inte en komplett redogörelse för språket C#, SOLID, designmönster eller TDD. De finns andra med djuplodade artiklar för det. Den tar inte heller upp några riktlinjer för frontend-utveckling med JavaScript, CSS etcetera. 
 ***
 ### Mindset
 
