@@ -28,7 +28,7 @@ _"Any fool can write code that a computer can understand. Good programmers write
 ***
 ### Namnkonventioner
 
-Om inget annat sägs eller andra teamöverenskommelser finns, följ Microsofts namngivning, dokumentation och guider. Harmonisera med .NET ramverket. För att backa upp det, och vara ännu mera precis, använd [StylCop](https://github.com/StyleCop/StyleCop) som vägledning. 
+Om inget annat sägs eller andra teamöverenskommelser finns, följ Microsofts namngivning, dokumentation och guider. Harmonisera med .NET ramverket. För att backa upp det, och vara ännu mera precis, använd [StyleCop](https://github.com/StyleCop/StyleCop) som vägledning. 
 
 1. Namn på olika typer  
     Namnge typer enligt nedan.
