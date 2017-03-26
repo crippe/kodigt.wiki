@@ -49,7 +49,7 @@ Här är är de StyleCop-regler som finns för namngivning av medlemmar, typer o
     * [SA1309: FieldNamesMustNotBeginWithUnderscore](http://stylecop.soyuz5.com/SA1309.html)
     * [SA1310: FieldNamesMustNotContainUnderscore](http://stylecop.soyuz5.com/SA1310.html)
 
-Referensen:
+Referenser:
 * [Naming Guidelines](http://www.dofactory.com/reference/csharp-coding-standards)
 * [C# Coding Standards and Naming Conventions](http://www.dofactory.com/reference/csharp-coding-standards)
 * [StyleCop - Wikipedia](https://en.wikipedia.org/wiki/StyleCop)
