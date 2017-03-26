@@ -7,7 +7,7 @@ Alla utvecklares dröm är att få börja på ett nytt blankt blad. Med nyvunnen
 Så, hur är denna artikel tänkt att fungera och användas? Vad är den och vad är den inte? Punkterna utgår oftast från en typisk webblösning med Visual Studio, C#, ASP.NET och ReSharper. Artikeln tar upp ämnen som ofta diskuteras i team eller är typiska detaljer som missas i kod. Artikeln kan också fungera som underlag när man vill sätta upp kodpraxis i team. Tänker man samma? Mest av allt är det en kom-ihåg-lista att gå igenom innan man gör pull request/checka in/merga. Det är inte en komplett redogörelse för språket C#, SOLID, designmönster eller TDD. De finns andra mer djuplodade böcker och kurser för det. Den tar inte heller upp några riktlinjer för frontend-utveckling med JavaScript-ramverk, CSS etcetera. 
 ***
 ### Innehåll
-1. [Namnkonventioner](.#Namnkonventioner)
+1. [Namnkonventioner](#namnkonventioner)
 ***
 ### Mindset
 
