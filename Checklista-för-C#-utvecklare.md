@@ -85,7 +85,7 @@ Ha alltid en tomrad mellan element. Det gäller såväl mellan metoder som kodbl
 Undvik flera tomrader på rad.  
     Se vidare i: [SA1507: CodeMustNotContainMultipleBlankLinesInARow](http://stylecop.soyuz5.com/SA1507.html)
  
-1. Regioner
+1. Regioner  
 Undvik att använda regioner.  
     Se vidare i: [SA1124: DoNotUseRegions](http://stylecop.soyuz5.com/SA1124.html)
 
