@@ -24,10 +24,18 @@ Om inget annat sägs eller andra teamöverenskommelser finns, följ Microsofts n
 ***
 ### Layoutkonventioner
 
-| MSDN                                                                                                                                                                                                                                                                                                                        	| ReSharper/ StyleCop 	|
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|---------------------	|
-| På rotnivån ser det ut så här:<ul><li>På rotnivån ser det ut så här:</li><li>Extern Alias Directives</li><li>Using Directives</li><li>Namespaces</li><li>Delegates</li><li>Enums</li><li>Interfaces</li><li>Structs</li><li>Classes</li></ul>Inuti en class, struct eller interface ordnas det enligt följande:<ul><li>Inuti en class, struct eller interface ordnas det enligt följande:</li><li>Fields</li><li>Constructors</li><li>Finalizers (Destructors)</li><li>Delegates</li><li>Events</li><li>Enums</li><li>Interfaces</li><li>Properties</li><li>Indexers</li><li>Methods</li><li>Structs</li><li>Classes</li></ul>   	| ![File layout - ReSharper - StyleCop](https://github.com/crippe/kodigt/blob/master/wiki/images/file-layout-resharper-stylecop.png?raw=true) 	|
+1. Ordning i fil  
+Sträva efter att ordna medlemmar i en fil enligt StyleCop regel "SA1201: ElementsMustAppearInTheCorrectOrder".
 
+    | MSDN                                                                                                                                                                                                                                                                                                                        	| ReSharper/ StyleCop 	|
+    |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|---------------------	|
+    | På rotnivån ser det ut så här:<ul><li>På rotnivån ser det ut så här:</li><li>Extern Alias Directives</li><li>Using Directives</li><li>Namespaces</li><li>Delegates</li><li>Enums</li><li>Interfaces</li><li>Structs</li><li>Classes</li></ul>Inuti en class, struct eller interface ordnas det enligt följande:<ul><li>Inuti en class, struct eller interface ordnas det enligt följande:</li><li>Fields</li><li>Constructors</li><li>Finalizers (Destructors)</li><li>Delegates</li><li>Events</li><li>Enums</li><li>Interfaces</li><li>Properties</li><li>Indexers</li><li>Methods</li><li>Structs</li><li>Classes</li></ul>   	| ![File layout - ReSharper - StyleCop](https://github.com/crippe/kodigt/blob/master/wiki/images/file-layout-resharper-stylecop.png?raw=true) 	|
+
+    Två saker kan man fokusera på:
+    1. Sorteras metoder i bokstavsordning och placera alla publika först.
+    1. Sortera medlemmar i klasser i bokstavsordning.
+
+1. 
 ***
 ### Kommentarkonventioner
 
