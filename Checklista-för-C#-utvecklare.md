@@ -22,19 +22,26 @@ _"Any fool can write code that a computer can understand. Good programmers write
 Om inget annat sägs eller andra teamöverenskommelser finns, följ Microsofts namngivning, dokumentation och guider. Harmonisera med .NET ramverket. För att backa upp det, och vara ännu mera precis, använd [StylCop](https://github.com/StyleCop/StyleCop) som vägledning. 
 
 1. Namn på olika typer  
-Utdrag från Microsofts [Naming Guidelines](https://msdn.microsoft.com/en-us/library/ms229002(v=vs.110).aspx):
+    Namnge typer enligt nedan.
 
-    | Identifier  | Casing  | Example                                                                                                                                              |
-    |-------------|---------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-    | Namespace  | Pascal | namespace System.Security { ... }                                                                                                                    |
-    | Type       | Pascal | public class StreamReader { ... }                                                                                                                    |
-    | Interface  | Pascal | public interface IEnumerable { ... }                                                                                                                 |
-    | Method     | Pascal | public class Object <br>{<br>&nbsp;&nbsp;&nbsp;&nbsp;public virtual string ToString();<br>}                                                                              |
-    | Property   | Pascal | public class String<br>{<br>&nbsp;&nbsp;&nbsp;&nbsp;public int Length { get; }<br>}                                                                                       |
-    | Event      | Pascal | public class Process <br>{<br>&nbsp;&nbsp;&nbsp;&nbsp;public event EventHandler Exited;<br>}                                                                             |
-    | Field      | Pascal | public class MessageQueue <br>{<br>&nbsp;&nbsp;&nbsp;&nbsp;public static readonly TimeSpan InfiniteTimeout;<br>}<br><br>public struct UInt32 <br>{<br>&nbsp;&nbsp;&nbsp;&nbsp;public const Min = 0;<br>} |
-    | Enum value | Pascal | public enum FileMode <br>{<br>&nbsp;&nbsp;&nbsp;&nbsp;Append,<br>&nbsp;&nbsp;&nbsp;&nbsp;,…<br>}                                                                                                 |
-    | Parameter  | Camel  | public class Convert <br>{<br>&nbsp;&nbsp;&nbsp;&nbsp;public static int ToInt32(string value);<br>}                                                                      |  
+    Language element&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Casing&nbsp;&nbsp;&nbsp;&nbsp;|Example
+    --------------------|----------|:-----------
+    Class, Struct|Pascal|`AppDomain`
+    Interface | Pascal | `IBusinessService`
+    Enumeration type | Pascal | `ErrorLevel` |
+    Enumeration values | Pascal | `FatalError` |
+    Event | Pascal | `Click` |
+    Private field | Camel | `listItem` |
+    Protected field | Pascal | `MainPanel` |
+    Constant field | Pascal | `MaximumItems` |
+    Constant Local variable | Camel | `maximumItems` |
+    Read-only static field | Pascal | `RedValue` |
+    Local Variable | Camel | `listOfValues` |
+    Method | Pascal | `ToString` |
+    Namespace | Pascal | `System.Drawing` |
+    Parameter | Camel | `typeName` |
+    Type Parameter | Pascal | `TView` |
+    Property | Pascal | `BackColor` |
 
     I ReSharper är det definierat på detta sätt som standard:  
     ![ReSharper Naming Style](https://github.com/crippe/kodigt/blob/master/wiki/images/resharper-naming-style.png?raw=true)
@@ -56,37 +63,12 @@ Referenser:
 * [Naming Guidelines](http://www.dofactory.com/reference/csharp-coding-standards)
 * [C# Coding Standards and Naming Conventions](http://www.dofactory.com/reference/csharp-coding-standards)
 * [StyleCop - Wikipedia](https://en.wikipedia.org/wiki/StyleCop)
-
-
-
-
-
-
 ***
 ### Layoutkonventioner
 
 1. Ordning i fil  
 Sträva efter att ordna medlemmar i en fil enligt StyleCop regel [SA1201: ElementsMustAppearInTheCorrectOrder](http://stylecop.soyuz5.com/SA1201.html).  
-
-    Language element&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Casing&nbsp;&nbsp;&nbsp;&nbsp;|Example
-    --------------------|----------|:-----------
-    Class, Struct|Pascal|`AppDomain`
-    Interface | Pascal | `IBusinessService`
-    Enumeration type | Pascal | `ErrorLevel` |
-    Enumeration values | Pascal | `FatalError` |
-    Event | Pascal | `Click` |
-    Private field | Camel | `listItem` |
-    Protected field | Pascal | `MainPanel` |
-    Constant field | Pascal | `MaximumItems` |
-    Constant Local variable | Camel | `maximumItems` |
-    Read-only static field | Pascal | `RedValue` |
-    Local Variable | Camel | `listOfValues` |
-    Method | Pascal | `ToString` |
-    Namespace | Pascal | `System.Drawing` |
-    Parameter | Camel | `typeName` |
-    Type Parameter | Pascal | `TView` |
-    Property | Pascal | `BackColor` |
-
+    
     | StylCop                                                                                                                                                                                                                                                                                                                        	| ReSharper 	|
     |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|---------------------	|
     | På rotnivån ser det ut så här:<ul><li>Extern Alias Directives</li><li>Using Directives</li><li>Namespaces</li><li>Delegates</li><li>Enums</li><li>Interfaces</li><li>Structs</li><li>Classes</li></ul>  <br>Inuti en class, struct eller interface ordnas det enligt följande:<ul><li>Inuti en class, struct eller interface ordnas det enligt följande:</li><li>Fields</li><li>Constructors</li><li>Finalizers (Destructors)</li><li>Delegates</li><li>Events</li><li>Enums</li><li>Interfaces</li><li>Properties</li><li>Indexers</li><li>Methods</li><li>Structs</li><li>Classes</li></ul>   	| ![File layout - ReSharper - StyleCop](https://github.com/crippe/kodigt/blob/master/wiki/images/file-layout-resharper-stylecop.png?raw=true) 	|
