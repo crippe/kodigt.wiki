@@ -369,3 +369,47 @@ Retur-uttryck som inte är placerade på samma rad måste inneslutas av måsving
 
 1. Linq, foreach eller for?  
 Använd linq och metodsyntax (lambda) om det är möjligt. Det brukar innebära minst kod samtidigt som den också är läsbar. 
+
+    &#x274C; UNDVIK:
+    ```csharp
+    private decimal GetTotalOrderSummary(IEnumerable<CustomerInfo> customers)
+    {
+        decimal totalOrderSummary = 0;
+ 
+        foreach (var customer in customers)
+        {
+            foreach (var order in customer.Orders)
+            {
+                foreach (var orderRow in order.OrderRows)
+                {
+                    totalOrderSummary += orderRow.Amount;
+                }
+            }
+        }
+ 
+        return totalOrderSummary;
+    }
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    private decimal GetTotalOrderSummary(IEnumerable<CustomerInfo> customers)
+    {
+        var totalOrderSummary = customers
+                                .SelectMany(o => o.Orders)
+                                .SelectMany(r => r.OrderRows)
+                                .Sum(s => s.Amount);
+ 
+        return totalOrderSummary;
+    }
+    ```
+    * [=> Operator (C# Reference)](https://msdn.microsoft.com/en-us/library/bb311046.aspx)
+    * [How to: Use Lambda Expressions in a Query (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/bb397675.aspx)
+    * [LINQ Query Expressions (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/bb397676.aspx])
+    * [LINQ Fundamentals with C# 6.0](https://www.pluralsight.com/courses/linq-fundamentals-csharp-6)
+    * [Unleash the Power of LINQ, the .NET Way](https://www.edureka.co/blog/unleash-the-power-of-linq-the-net-way/)
+    * [Why LINQ?](http://www.tutorialsteacher.com/linq/why-linq)
+    * [The pitfalls of LINQ deferred execution](https://marcusclasson.com/2014/08/18/the-pitfalls-with-linq-deferred-execution/)
+    * [Parallel LINQ (PLINQ)](http://www.csharpstar.com/csharp-parallel-linq/)
+    * [LINQ Tips and Tricks](http://markheath.net/post/linq-tips-and-tricks)
+    * [Optimising LINQ](http://mattwarren.org/2016/09/29/Optimising-LINQ/)
+
