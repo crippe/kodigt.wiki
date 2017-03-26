@@ -472,6 +472,7 @@ Använd "named argument" för metoder där man inte har variabler/enums som man 
     { 
         // ...
     }
+    ```
 
     * [Specify optional parameter names even though not required?](http://softwareengineering.stackexchange.com/questions/307773/specify-optional-parameter-names-even-though-not-required)
     * [Named and Optional Arguments (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/dd264739.aspx)
@@ -484,3 +485,36 @@ Håll nere antal parametrar i metodsignaturer. Om det inte inte redan finns en p
  
 1. Använd Elvis-operatorn  
 Använd **?.** för att hålla nere antal rader i metoder.
+
+    &#x274C; UNDVIK:
+    ```csharp
+    Child child = null;
+
+    var item = this.Parent;  
+    if (item != null)  
+    {  
+        item = item.Child;  
+        if (item != null)  
+        {  
+            item = item.Child;  
+            if (item != null)  
+            {  
+                child = item.Child;  
+            }  
+        }  
+    }
+
+    if (child != null)
+    {…}
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    var child = parent?.child?.child?.child;  
+    if (child != null)
+    {...}
+    ```
+
+    * [Null-conditional Operators (C# and Visual Basic)](https://msdn.microsoft.com/en-us/library/dn986595.aspx?f=255&MSPPError=-2147217396)
+
+1. Komplicerade kod i return-uttryck  
+Undvik att ha komplicerade uttryck i retursatser. Sträva efter att returnera en variabel som tidigare tilldelats. Syftet med det är att lättare kunna debugga/felsöka i framtiden. Genom att göra på det här sättet behöver man inte debugga klart metoden och få värdet först i den anropande metoden. En annan bonus är att man kan använda variabeln för att ytterligare uttrycka vad man har gjort (hämtat/beräknat) Du är helt enkelt snäll mot nästa utvecklare.
