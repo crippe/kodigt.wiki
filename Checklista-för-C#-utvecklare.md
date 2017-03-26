@@ -119,7 +119,7 @@ Sträva efter att ha en tomrad innan det sista retur-uttrycket i metoder, det g�
 
 I möjligaste mån, undvik att skriva kommentarer. Det finns två undantag:
 1. Märkning av kod som behöver förändras med "TODO".  
-TODO-kommentarer skrivs enligt mönstret: [//][mellanslag][TODO:][mellanslag][Text som börjar med stor bokstav och slutar med punkt]  
+TODO-kommentarer skrivs enligt mönstret: **[//][mellanslag][TODO:][mellanslag][Text som börjar med stor bokstav och slutar med punkt.] ** 
 
     &#x2139; EXEMPEL:
     ```csharp
