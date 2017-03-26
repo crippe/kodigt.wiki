@@ -7,7 +7,7 @@
 * [Kommentarkonventioner](#kommentarkonventioner)
 * [Språkkonventioner och checklista](#språkkonventioner-och-checklista)  
     * [Generellt](#generellt)  
-    * [ASP.NET MVC](#asp.net-mvc)
+    * [ASP.NET MVC](#aspnet-mvc)
 ***
 ### Introduktion
 Hur ska man kunna hålla reda på alla designmönster, principer, riktlinjer, konventioner, akronymer och praxis när man kodar? För att inte tala om företagsstandarder, teamöverenskommelser och besynnerliga saker som externa beroenden försätter dig i?
