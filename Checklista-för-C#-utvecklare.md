@@ -400,7 +400,7 @@ Använd **Any()** för läsbarhetens skull, det är ett sätt att förklara sin 
     * [List Any or Count?](http://stackoverflow.com/questions/5741617/listt-any-or-count)
 
 1. Välj rätt kollektionstyp  
-Försök så långt det går att använda IEnumerable framför IList/List etc som returvärde från metoder. Är prestanda, storlek eller ordning viktig, undersök närmare vilken som passar bäst.
+Försök så långt det går att använda **IEnumerable** framför **IList<>**/**List<>** etc som returvärde från metoder. Är prestanda, storlek eller ordning viktig, undersök närmare vilken som passar bäst.
 
     * [Selecting a Collection Class](https://msdn.microsoft.com/en-us/library/6tc79sx1(v=vs.110).aspx)
     * [Commonly Used Collection Types](https://msdn.microsoft.com/en-us/library/0ytkdh4s(v=vs.110).aspx)
@@ -588,7 +588,7 @@ Använd "named argument" för metoder där man inte har variabler/enums som man 
     * [Named and Optional Arguments (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/dd264739.aspx)
 
 1. Metoder och många parametrar  
-Håll nere antal parametrar i metodsignaturer. Om det inte inte redan finns en passande klass, skapa en ny "Wrapper"-klass.
+Håll nere antal parametrar i metodsignaturer. Om det inte inte redan finns en passande klass, skapa en ny "Wrapper"-klass. Använd konstruktorn i wrapper-klassen framför att objektinitialisera den.
 
     * [How many parameters are too many?](http://stackoverflow.com/questions/174968/how-many-parameters-are-too-many)
     * [How many parameters in C# method are acceptable?](http://stackoverflow.com/questions/12431932/how-many-parameters-in-c-sharp-method-are-acceptable)
@@ -672,7 +672,7 @@ Se vidare här: [How long should a single method be?](http://enterprisecraftsman
 Dela upp klasser när de bryter mot SRP (Single Responsibility Principle). En klass ska ha ett ansvar och syfte.
 
 1. Undvik att förändra parametervärden   
-Undvik att förändra parametrar som skickas in i metoder. Och om det är oundvikligt, använd namn som Populate, Set etc.
+Undvik att förändra parametrar som skickas in i metoder. Och om det är oundvikligt, använd metodnamn som börjar på Populate, Set etc.
 
 1. Använd var  
 Använd **var** när typen är uppenbar eller vetskapen om vilken typ det är inte är viktig. Harmonisera till övriga variabeldeklarationer i aktuell metod (om alla typer är definierade, definiera den nya också). Lägg extra energi på namngivningen av variabeln, eftersom det är den man läser längre ner i koden. Ett annat skäl till att använda **var** är att distraktionen inte blir lika stor vid läsning framför en typ som är deklarerad som exempelvis **Dictionary<string, List<string>>**.
