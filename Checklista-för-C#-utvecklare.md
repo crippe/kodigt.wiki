@@ -33,7 +33,8 @@ Utdrag från Microsofts [Naming Guidelines](https://msdn.microsoft.com/en-us/lib
     | Enum value | Pascal | public enum FileMode <br>{<br>&nbsp;&nbsp;&nbsp;&nbsp;Append,<br>&nbsp;&nbsp;&nbsp;&nbsp;,…<br>}                                                                                                 |
     | Parameter  | Camel  | public class Convert <br>{<br>&nbsp;&nbsp;&nbsp;&nbsp;public static int ToInt32(string value);<br>}                                                                      |  
 
-    I ReSharper är det definierat på detta sätt som standard:
+    I ReSharper är det definierat på detta sätt som standard:  
+    ![ReSharper Naming Style](https://github.com/crippe/kodigt/blob/master/wiki/images/resharper-naming-style.png?raw=true)
 
 1. StyleCop-regler för namngivning  
 
