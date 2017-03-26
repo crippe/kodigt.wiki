@@ -24,6 +24,12 @@ Om inget annat sägs eller andra teamöverenskommelser finns, följ Microsofts n
 * C# Coding Standards and Naming Conventions
 
 ***
+### Layoutkonventioner
+
+***
+### Kommentarkonventioner
+
+***
 ### Språkkonventioner och checklista - generellt
 
 1. Återanvändning av kod  
@@ -413,3 +419,31 @@ Använd linq och metodsyntax (lambda) om det är möjligt. Det brukar innebära 
     * [LINQ Tips and Tricks](http://markheath.net/post/linq-tips-and-tricks)
     * [Optimising LINQ](http://mattwarren.org/2016/09/29/Optimising-LINQ/)
 
+1. Undvik #if-direktiv för miljövariabler  
+Undvik #if-direktiv för att ange miljöer som dev, stage, pre-production och production. Använd istället konfigurationer och transformeringar.
+
+    * [#if DEBUG vs. Conditional(“DEBUG”)](http://stackoverflow.com/questions/3788605/if-debug-vs-conditionaldebug)
+    * [C# Preprocessor Directives](https://msdn.microsoft.com/en-us/library/ed8yd1ha.aspx)
+
+1. Kryptera känslig information  
+Använd klasser som SecureString för att hålla hemlig information i minnet. Använd beprövad krypteringsalgoritmer för att spara personnummer och annat i databaser, filer etc.
+
+    * [SecureString Class](https://msdn.microsoft.com/en-us/library/system.security.securestring(v=vs.110).aspx)
+    * [System.Security.Cryptography Namespace](https://msdn.microsoft.com/en-us/library/system.security.cryptography(v=vs.110).aspx)
+
+1. Begränsa tillgängligheten till typer  
+Sätt typer (klasser, medlemmar, metoder etc) till **private** som standard, om de inte ska användas utanför din klass. Sätt typer till **internal** om de ska användas inom samma assembly osv.
+
+    * [Access Modifiers (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/ms173121.aspx)
+
+1. Använd string.Empty  
+Använd String.Empty istället för två "" (citationstecken), för att tilldela en sträng tomt värde eller jämföra strängar. 
+Se vidare i [SA1122: UseStringEmptyForEmptyStrings](http://stylecop.soyuz5.com/SA1122.html)
+
+1. Använd inte .ToLower()  
+Använd inte **.ToLower()** när du jämför strängar. Det skapas då ytterligare en temporär sträng i bakgrunden. Använd istället String.Compare som har inbyggt stöd för skiftkänslighet och kultur.
+
+    * [String.Compare Method](https://msdn.microsoft.com/en-us/library/system.string.compare(v=vs.110).aspx)
+    * [How to: Compare Strings (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/cc165449.aspx)
+
+1. 
