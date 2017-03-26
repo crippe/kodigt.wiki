@@ -368,7 +368,7 @@ Sträva efter att spendera så lite tid som möjligt i en metod och placera den 
     * [Deep nesting of conditional Statements](https://books.google.se/books?id=xYgCAQAAQBAJ&pg=PA899&lpg=PA899&dq=c%23+if+else+nested+bad&source=bl&ots=FOclwKsY1g&sig=BOTlEEZwI7vNKSb5v8YVnHS4svc&hl=sv&sa=X&ved=0ahUKEwjyhN6-8cTRAhWBKCwKHYDnAD0Q6AEIYTAJ#v=onepage&q=c%23%20if%20else%20nested%20bad&f=false)
 
 1. Villkor och return på samma rad  
-Om villkor och return-uttrycket är kort och lätt kan läsas, placera dem på samma rad. Anledningen är att vi på det sättet kan spara hela tre rader vilket gör att metoden blir mindre.
+Om villkor och return-uttrycket tillsammans kan bli en kort rad och lätt kan läsas, placera dem på samma rad. Anledningen är att vi på det sättet kan spara hela tre rader vilket gör att metoden blir mindre.
  
 1. Villkor på en rad och retur-uttryck på nästa rad  
 Retur-uttryck som inte är placerade på samma rad måste inneslutas av måsvingar (**{…}**).
@@ -577,5 +577,4 @@ Använd **var** när typen är uppenbar eller vetskapen om vilken typ det är in
     ```
 
     * [Implicitly Typed Local Variables (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/bb384061.aspx)
-
 
