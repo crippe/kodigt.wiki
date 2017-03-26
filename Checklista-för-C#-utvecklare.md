@@ -21,6 +21,19 @@ Om inget annat sägs eller andra teamöverenskommelser finns, följ Microsofts n
 * [Naming Guidelines](http://www.dofactory.com/reference/csharp-coding-standards)
 * C# Coding Standards and Naming Conventions
 
+
+| Identifier | Casing | Example                                                                                                                                              |
+|------------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Namespace  | Pascal | namespace System.Security { ... }                                                                                                                    |
+| Type       | Pascal | public class StreamReader { ... }                                                                                                                    |
+| Interface  | Pascal | public interface IEnumerable { ... }                                                                                                                 |
+| Method     | Pascal | public class Object <br>{<br>&nbsp;&nbsp;&nbsp;&nbsp;public virtual string ToString();<br>}                                                                              |
+| Property   | Pascal | public class String<br>{<br>&nbsp;&nbsp;&nbsp;&nbsp;public int Length { get; }<br>}                                                                                       |
+| Event      | Pascal | public class Process <br>{<br>&nbsp;&nbsp;&nbsp;&nbsp;public event EventHandler Exited;<br>}                                                                             |
+| Field      | Pascal | public class MessageQueue <br>{<br>&nbsp;&nbsp;&nbsp;&nbsp;public static readonly TimeSpan InfiniteTimeout;<br>}<br>public struct UInt32 {<br>public const Min = 0;<br>} |
+| Enum value | Pascal | public enum FileMode <br>{<br>&nbsp;&nbsp;&nbsp;&nbsp;Append,<br>,…<br>}                                                                                                 |
+| Parameter  | Camel  | public class Convert <br>{<br>&nbsp;&nbsp;&nbsp;&nbsp;public static int ToInt32(string value);<br>}                                                                      |
+
 ***
 ### Layoutkonventioner
 
