@@ -364,5 +364,8 @@ Sträva efter att spendera så lite tid som möjligt i en metod och placera den 
 1. Villkor och return på samma rad  
 Om villkor och return-uttrycket är kort och lätt kan läsas, placera dem på samma rad. Anledningen är att vi på det sättet kan spara hela tre rader vilket gör att metoden blir mindre.
  
-Villkor på en rad och retur-uttryck på nästa rad  
+1. Villkor på en rad och retur-uttryck på nästa rad  
 Retur-uttryck som inte är placerade på samma rad måste inneslutas av måsvingar (**{…}**).
+
+1. Linq, foreach eller for?  
+Använd linq och metodsyntax (lambda) om det är möjligt. Det brukar innebära minst kod samtidigt som den också är läsbar. 
