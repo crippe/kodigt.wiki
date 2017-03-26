@@ -457,4 +457,30 @@ Använd objektinitialiserare när nytt objekt initieras vars medlemmar kräver v
 Sträva efter att instanisera objekt framför att konsumera statiska klasser. Anledningen är att man med ett instansiserat objekt kan använda Dependency Injection. DI i sin tur behövs för att kunna skriva bra enhetstester.
 
 1. Skriv ut parameternamn  
-Använd "named argument" för metoder där man inte har variabler som man skickar in som parametrar.
+Använd "named argument" för metoder där man inte har variabler/enums som man skickar in som parametrar.
+
+    &#x274C; UNDVIK:
+    ```csharp
+    using (StreamWriter streamWriter = new StreamWriter("test.txt", false))
+    { 
+        // ...
+    }
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    using (StreamWriter streamWriter = new StreamWriter("test.txt", append: false))
+    { 
+        // ...
+    }
+
+    * [Specify optional parameter names even though not required?](http://softwareengineering.stackexchange.com/questions/307773/specify-optional-parameter-names-even-though-not-required)
+    * [Named and Optional Arguments (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/dd264739.aspx)
+
+1. Metoder och många parametrar  
+Håll nere antal parametrar i metodsignaturer. Om det inte inte redan finns en passande klass, skapa en ny "Wrapper"-klass.
+
+    * [How many parameters are too many?](http://stackoverflow.com/questions/174968/how-many-parameters-are-too-many)
+    * [How many parameters in C# method are acceptable?](http://stackoverflow.com/questions/12431932/how-many-parameters-in-c-sharp-method-are-acceptable)
+ 
+1. Använd Elvis-operatorn  
+Använd **?.** för att hålla nere antal rader i metoder.
