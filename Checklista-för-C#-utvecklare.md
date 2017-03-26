@@ -88,6 +88,7 @@ Undvik flera tomrader på rad.
 1. Regioner  
 Undvik att använda regioner.  
     Se vidare i: [SA1124: DoNotUseRegions](http://stylecop.soyuz5.com/SA1124.html)
+    * [C# regions is a design smell](http://enterprisecraftsmanship.com/2015/12/08/c-regions-is-a-design-smell/) 
 
 1. Beräkning och kontroll  
 Undvik tomrad mellan datahämtning eller beräkningar, och det villkorsuttryck som ska kontrollera resultatet.
