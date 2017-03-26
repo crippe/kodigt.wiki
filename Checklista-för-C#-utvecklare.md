@@ -325,7 +325,7 @@ Undvik magiska strängar och tal eftersom det oftast är svårt att förstå des
     * [Difference Between Const, ReadOnly and Static ReadOnly in C#](http://www.c-sharpcorner.com/UploadFile/c210df/difference-between-const-readonly-and-static-readonly-in-C-Sharp/)
 
  1. Använd as vid typekonvertering  
-Att använda as ger bättre prestanda och kräver mindre kod än try/catch-metoden. Använd inte is och as i kombination eftersom det inte behövs.
+Att använda **as** ger bättre prestanda och kräver mindre kod än **try**/**catch**-metoden. Använd inte **is** och **as** i kombination eftersom det inte behövs.
 
     &#x274C; UNDVIK:
     ```csharp
