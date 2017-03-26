@@ -37,6 +37,17 @@ Utdrag från Microsofts [Naming Guidelines](https://msdn.microsoft.com/en-us/lib
     ![ReSharper Naming Style](https://github.com/crippe/kodigt/blob/master/wiki/images/resharper-naming-style.png?raw=true)
 
 1. StyleCop-regler för namngivning  
+Här är är de StyleCop-regler som finns för namngivning av medlemmar, typer och variabler:
+    * [SA1301: ElementMustBeginWithLowerCaseLetter](http://stylecop.soyuz5.com/SA1301.html)
+    * [SA1302: InterfaceNamesMustBeginWithI](http://stylecop.soyuz5.com/SA1302.html)
+    * [SA1303: ConstFieldNamesMustBeginWithUpperCaseLetter](http://stylecop.soyuz5.com/SA1303.html)
+    * [SA1304: NonPrivateReadonlyFieldsMustBeginWithUpperCaseLetter](http://stylecop.soyuz5.com/SA1304.html)
+    * [SA1305: FieldNamesMustNotUseHungarianNotation](http://stylecop.soyuz5.com/SA1305.html)
+    * [SA1306: FieldNamesMustBeginWithLowerCaseLetter](http://stylecop.soyuz5.com/SA1306.html)
+    * [SA1307: AccessibleFieldsMustBeginWithUpperCaseLetter](http://stylecop.soyuz5.com/SA1307.html)
+    * [SA1308: VariableNamesMustNotBePrefixed](http://stylecop.soyuz5.com/SA1308.html)
+    * [SA1309: FieldNamesMustNotBeginWithUnderscore](http://stylecop.soyuz5.com/SA1309.html)
+    * [SA1310: FieldNamesMustNotContainUnderscore](http://stylecop.soyuz5.com/SA1310.html)
 
 Referensen:
 * [Naming Guidelines](http://www.dofactory.com/reference/csharp-coding-standards)
