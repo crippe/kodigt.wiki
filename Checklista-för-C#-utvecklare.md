@@ -126,11 +126,12 @@ Sträva efter att ha en tomrad innan det sista retur-uttrycket i metoder, det g�
 
     &#x274C; UNDVIK:
     ```csharp
+    // Placeholder.
     ```
     &#x2705; GÖR SÅ HÄR:
     ```csharp
+    // Placeholder.
     ```
-
 ***
 ### Kommentarkonventioner
 
@@ -189,7 +190,7 @@ Skriv så att en utvecklare som börjar i teamet om sex månader förstår. Kode
     ```
     &#x2705; GÖR SÅ HÄR:
     ```csharp
-    // Platshållare
+    // Placeholder.
     ```
 
 1. Onårbar kod  
@@ -709,7 +710,9 @@ Låt kontrollermetoderna vara små vilket gör att det blir enklare att testa lo
 
     &#x274C; UNDVIK:
     ```csharp
+    // Placeholder.
     ```
     &#x2705; GÖR SÅ HÄR:
     ```csharp
+    // Placeholder.
     ```
