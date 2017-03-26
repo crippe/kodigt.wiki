@@ -517,4 +517,65 @@ Använd **?.** för att hålla nere antal rader i metoder.
     * [Null-conditional Operators (C# and Visual Basic)](https://msdn.microsoft.com/en-us/library/dn986595.aspx?f=255&MSPPError=-2147217396)
 
 1. Komplicerade kod i return-uttryck  
-Undvik att ha komplicerade uttryck i retursatser. Sträva efter att returnera en variabel som tidigare tilldelats. Syftet med det är att lättare kunna debugga/felsöka i framtiden. Genom att göra på det här sättet behöver man inte debugga klart metoden och få värdet först i den anropande metoden. En annan bonus är att man kan använda variabeln för att ytterligare uttrycka vad man har gjort (hämtat/beräknat) Du är helt enkelt snäll mot nästa utvecklare.
+Undvik att ha komplicerade uttryck i retursatser. Sträva efter att returnera en variabel som tidigare tilldelats. Syftet med det är att lättare kunna debugga/felsöka i framtiden. Genom att göra på det här sättet behöver man inte debugga klart metoden och få värdet först i den anropande metoden. En annan bonus är att man kan använda variabeln för att ytterligare uttrycka vad man har gjort (hämtat/beräknat). Du är helt enkelt snäll mot nästa utvecklare.
+
+    &#x274C; UNDVIK:
+    ```csharp
+    public IEnumerable<SupportPage> Search(string searchTerm, int startPageId)
+    {
+        return SearchClient.Instance.Search<SupportPage>(Language.Swedish)
+               .For(searchTerm)
+               .AddWildCardQuery(searchTerm, x => x.Name)
+               .AddWildCardQuery(searchTerm, x => x.Tags)
+               .AddWildCardQuery(searchTerm, x => x.Keywords)
+               .AddWildCardQuery(searchTerm, x => x.SearchText())
+               .CommonFilter(startPageId)
+               .BoostMatching(x => x.Tags.AnyWordBeginsWith(searchTerm), boost: 2)
+               .Track()
+               .GetContentResult();
+    }
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    public IEnumerable<SupportPage> Search(string searchTerm, int startPageId)
+    {
+        var contentResult = SearchClient.Instance.Search<SupportPage>(Language.Swedish)
+                            .For(searchTerm)
+                            .AddWildCardQuery(searchTerm, x => x.Name)
+                            .AddWildCardQuery(searchTerm, x => x.Tags)
+                            .AddWildCardQuery(searchTerm, x => x.Keywords)
+                            .AddWildCardQuery(searchTerm, x => x.SearchText())
+                            .CommonFilter(startPageId)
+                            .BoostMatching(x => x.Tags.AnyWordBeginsWith(searchTerm), boost: 2)
+                            .Track()
+                            .GetContentResult();
+ 
+        return contentResult;
+    }
+    ```
+
+1. Undvik långa metoder  
+Undvik metoder som är längre än 15-20 rader. Men, det är bara ett riktmärke. Det kan finnas skäl till att en metod är längre än så.
+Se vidare här: [How long should a single method be?](http://enterprisecraftsmanship.com/2017/01/19/how-long-should-a-single-method-be/)
+
+1. Refaktorera klasser  
+Dela upp klasser när de bryter mot SRP (Single Responsibility Principle). En klass ska ha ett ansvar och syfte.
+
+1. Undvik att förändra parametrar  
+Undvik att förändra parametrar som skickas in i metoder. Och om det är oundvikligt, använd namn som Populate, Set etc.
+
+1. Använd var  
+Använd **var** när typen är uppenbar eller vetskapen om vilken typ det är inte är viktig. Harmonisera till övriga variabeldeklarationer i aktuell metod (om alla typer är definierade, definiera den nya också). Lägg extra energi på namngivningen av variabeln (den kan ofta heta något som anknyter till en typ), eftersom det är den man läser längre ner i koden. Ett annat skäl till att använda **var** är att distraktionen inte blir lika stor vid läsning framför en typ som är deklarerad som **Dictionary<string, List<string>>**.
+
+    &#x274C; UNDVIK:
+    ```csharp
+    XmlNodeList itemList = rssNode.SelectNodes("item”);
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    var xmlNodeListItems = rssNode.SelectNodes("item");
+    ```
+
+    * [Implicitly Typed Local Variables (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/bb384061.aspx)
+
+
