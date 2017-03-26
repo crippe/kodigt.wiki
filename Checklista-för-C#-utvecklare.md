@@ -51,7 +51,8 @@ Här är är de StyleCop-regler som finns för namngivning av medlemmar, typer o
 
 Referensen:
 * [Naming Guidelines](http://www.dofactory.com/reference/csharp-coding-standards)
-* C# Coding Standards and Naming Conventions
+* [C# Coding Standards and Naming Conventions](http://www.dofactory.com/reference/csharp-coding-standards)
+* [StyleCop - Wikipedia](https://en.wikipedia.org/wiki/StyleCop)
 ***
 ### Layoutkonventioner
 
