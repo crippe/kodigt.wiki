@@ -446,4 +446,15 @@ Använd inte **.ToLower()** när du jämför strängar. Det skapas då ytterliga
     * [String.Compare Method](https://msdn.microsoft.com/en-us/library/system.string.compare(v=vs.110).aspx)
     * [How to: Compare Strings (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/cc165449.aspx)
 
-1. 
+1. Objektinitialiserare  
+Använd objektinitialiserare när nytt objekt initieras vars medlemmar kräver värden.
+
+    Men använd ännu hellre konstruktorer från klassen som ska konsumera objekttypen. Och om du har en klass med många medlemmar, undersök om de hör ihop eller kan kapslas in i mindre klasser för att uppnå att typen bara har ett ansvarsområde.
+
+    * [Object and Collection Initializers (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/bb384062.aspx)
+
+1. Instanisera objekt
+Sträva efter att instanisera objekt framför att konsumera statiska klasser. Anledningen är att man med ett instansiserat objekt kan använda Dependency Injection. DI i sin tur behövs för att kunna skriva bra enhetstester.
+
+1. Skriv ut parameternamn  
+Använd "named argument" för metoder där man inte har variabler som man skickar in som parametrar.
