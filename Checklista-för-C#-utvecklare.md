@@ -25,7 +25,7 @@ Om inget annat sägs eller andra teamöverenskommelser finns, följ Microsofts n
 ### Layoutkonventioner
 
 1. Ordning i fil  
-Sträva efter att ordna medlemmar i en fil enligt StyleCop regel "SA1201: ElementsMustAppearInTheCorrectOrder".
+Sträva efter att ordna medlemmar i en fil enligt StyleCop regel [SA1201: ElementsMustAppearInTheCorrectOrder](http://stylecop.soyuz5.com/SA1201.html).
 
     | MSDN                                                                                                                                                                                                                                                                                                                        	| ReSharper/ StyleCop 	|
     |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|---------------------	|
@@ -34,6 +34,25 @@ Sträva efter att ordna medlemmar i en fil enligt StyleCop regel "SA1201: Elemen
     Två saker kan man fokusera på:
     1. Sorteras metoder i bokstavsordning och placera alla publika först.
     1. Sortera medlemmar i klasser i bokstavsordning.
+
+1. Klasser läggs i separata filer  
+Se vidare i: [SA1402: FileMayOnlyContainASingleClass](http://stylecop.soyuz5.com/SA1402.html)
+
+1. Indrag
+Använd fyra (4) mellanslag istället för tabb i filer.
+Se vidare i: [SA1027: TabsMustNotBeUsed](http://stylecop.soyuz5.com/SA1027.html)
+
+1. Tomrader mellan element  
+Ha alltid en tomrad mellan element. Det gäller såväl mellan metoder som kodblock. Ett block kan vara ett if-uttryck eller foreash osv. 
+    Se vidare i: [SA1516: ElementsMustBeSeparatedByBlankLine](http://stylecop.soyuz5.com/SA1516.html)
+
+1. Flera tomrader  
+Undvik flera tomrader på rad. 
+    Se vidare i: [SA1507: CodeMustNotContainMultipleBlankLinesInARow](http://stylecop.soyuz5.com/SA1507.html)
+ 
+1. Regioner
+Undvik att använda regioner.
+    Se vidare i: [SA1124: DoNotUseRegions](http://stylecop.soyuz5.com/SA1124.html)
 
 1. 
 ***
