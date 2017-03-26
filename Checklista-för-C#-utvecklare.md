@@ -27,9 +27,9 @@ Om inget annat sägs eller andra teamöverenskommelser finns, följ Microsofts n
 1. Ordning i fil  
 Sträva efter att ordna medlemmar i en fil enligt StyleCop regel [SA1201: ElementsMustAppearInTheCorrectOrder](http://stylecop.soyuz5.com/SA1201.html).
 
-    | MSDN                                                                                                                                                                                                                                                                                                                        	| ReSharper/ StyleCop 	|
+    | StylCop                                                                                                                                                                                                                                                                                                                        	| ReSharper 	|
     |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|---------------------	|
-    | På rotnivån ser det ut så här:<ul><li>På rotnivån ser det ut så här:</li><li>Extern Alias Directives</li><li>Using Directives</li><li>Namespaces</li><li>Delegates</li><li>Enums</li><li>Interfaces</li><li>Structs</li><li>Classes</li></ul>Inuti en class, struct eller interface ordnas det enligt följande:<ul><li>Inuti en class, struct eller interface ordnas det enligt följande:</li><li>Fields</li><li>Constructors</li><li>Finalizers (Destructors)</li><li>Delegates</li><li>Events</li><li>Enums</li><li>Interfaces</li><li>Properties</li><li>Indexers</li><li>Methods</li><li>Structs</li><li>Classes</li></ul>   	| ![File layout - ReSharper - StyleCop](https://github.com/crippe/kodigt/blob/master/wiki/images/file-layout-resharper-stylecop.png?raw=true) 	|
+    | På rotnivån ser det ut så här:<ul><li>På rotnivån ser det ut så här:</li><li>Extern Alias Directives</li><li>Using Directives</li><li>Namespaces</li><li>Delegates</li><li>Enums</li><li>Interfaces</li><li>Structs</li><li>Classes</li></ul>  <br>Inuti en class, struct eller interface ordnas det enligt följande:<ul><li>Inuti en class, struct eller interface ordnas det enligt följande:</li><li>Fields</li><li>Constructors</li><li>Finalizers (Destructors)</li><li>Delegates</li><li>Events</li><li>Enums</li><li>Interfaces</li><li>Properties</li><li>Indexers</li><li>Methods</li><li>Structs</li><li>Classes</li></ul>   	| ![File layout - ReSharper - StyleCop](https://github.com/crippe/kodigt/blob/master/wiki/images/file-layout-resharper-stylecop.png?raw=true) 	|
 
     Två saker kan man fokusera på:
     1. Sorteras metoder i bokstavsordning och placera alla publika först.
@@ -54,7 +54,31 @@ Undvik flera tomrader på rad.
 Undvik att använda regioner.
     Se vidare i: [SA1124: DoNotUseRegions](http://stylecop.soyuz5.com/SA1124.html)
 
-1. 
+1. Beräkning och kontroll  
+Undvik tomrad mellan datahämtning eller beräkningar, och det villkorsuttryck som ska kontrollera resultatet.
+
+    &#x274C; UNDVIK:
+    ```csharp
+    var siteConfigurationPage = ContentHelper.GetSiteConfigurationPage() as ConsumerSiteConfigurationPage;
+
+    if (siteConfigurationPage == null) return string.Empty;
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    var siteConfigurationPage = ContentHelper.GetSiteConfigurationPage() as ConsumerSiteConfigurationPage;
+    if (siteConfigurationPage == null) return string.Empty;
+    ```
+
+1. Tomrad innan sista retur-uttrycket  
+Sträva efter att ha en tomrad innan det sista retur-uttrycket i metoder, det gäller framförallt när metoden är lite längre och mer komplicerad.
+
+    &#x274C; UNDVIK:
+    ```csharp
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    ```
+
 ***
 ### Kommentarkonventioner
 
