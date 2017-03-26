@@ -28,8 +28,9 @@ Om inget annat sägs eller andra teamöverenskommelser finns, följ Microsofts n
 ### Kommentarkonventioner
 
 ***
-### Språkkonventioner och checklista - generellt
+### Språkkonventioner och checklista
 
+#### Generellt
 1. Återanvändning av kod  
 Om ett kodblock används på mer än ett ställe, eller kommer att göra det, gör det till generiska metoder. Placera koden i relaterade klasser så andra utvecklare kan börja använda dem.
     * [Designing Code for Reusability](http://msdn.microsoft.com/en-us/library/office/aa140806(v=office.10).aspx)
@@ -575,3 +576,20 @@ Använd **var** när typen är uppenbar eller vetskapen om vilken typ det är in
     ```
 
     * [Implicitly Typed Local Variables (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/bb384061.aspx)
+
+#### ASP.NET MVC
+1. Undvik backendkod i vyer  
+Undvik att placera backendlogik i vyer (cshtml). Det finns dock två undantag:
+    1. Val av CSS-klasser utifrån objekt som kommer från backend.
+    1. switch-satser för att välja partials att visa.
+
+1. Små kontrollermetoder  
+Låt kontrollermetoderna vara små vilket gör att det blir enklare att testa logiken med att hämta modell i en separat metod. På det här sättet tydliggörs dessutom Model-View-Controller-konventionen.
+
+    &#x274C; UNDVIK:
+    ```csharp
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    var xmlNodeListItems = rssNode.SelectNodes("item");
+    ```
