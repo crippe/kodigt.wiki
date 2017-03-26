@@ -4,7 +4,7 @@ Hur ska man kunna hålla reda på alla designmönster, principer, riktlinjer, ko
 
 Alla utvecklares dröm är att få börja på ett nytt blankt blad. Med nyvunnen erfarenhet från senaste projektet vill man den här gången göra rätt från början. I realiteten har man inte den möjligheten särskilt ofta, men det finns massor med roliga saker att göra i en lösning som förvaltas. Refaktorera, skala bort, namnändra, prestandaförbättra och skriva fler tester gör dig till en hjälte/hjältinna. Det kommer bli ett nöje för andra att kodgranska dina pull request. Ingen är emot förbättrad kodkvalité!
 
-Så, hur är denna sida tänkt att fungera och användas? Vad är den och vad är den inte? Punkterna är oftast utifrån en webblösning med Visual Studio, C#, ASP.NET och ReSharper. Artikeln tar upp ämnen som ofta diskuteras i team eller är typiska detaljer som missas i kod. Det är inte en komplett redogörelse för språket C#, SOLID, designmönster eller TDD. De finns andra med djuplodade artiklar för det. Den tar inte heller upp några riktlinjer för frontend-utveckling med JavaScript, CSS etcetera. 
+Så, hur är denna artikel tänkt att fungera och användas? Vad är den och vad är den inte? Punkterna utgår oftast från en typisk webblösning med Visual Studio, C#, ASP.NET och ReSharper. Artikeln tar upp ämnen som ofta diskuteras i team eller är typiska detaljer som missas i kod. Artikeln kan också fungera som underlag när man diskuterar kodpraxis i teamet. Tänker man samma? Det är inte en komplett redogörelse för språket C#, SOLID, designmönster eller TDD. De finns andra mer djuplodade böcker och kurser för det. Den tar inte heller upp några riktlinjer för frontend-utveckling med JavaScript-ramverk, CSS etcetera. 
 ***
 ### Mindset
 
