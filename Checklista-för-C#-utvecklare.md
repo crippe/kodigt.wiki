@@ -13,6 +13,9 @@ _"Always code as if the guy who ends up maintaining your code will be a violent 
 
 _"Any fool can write code that a computer can understand. Good programmers write code that humans understand."_ / Martin Fowler. Refactoring: Improving the design of existing code.
 
+[Secrets of Maintainable Codebases](http://www.daedtech.com/secrets-maintainable-codebases/)
+[Static Code Analysis and Quality Metrics](http://ardalis.com/static-code-analysis-and-quality-metrics)
+
 ***
 ### Namnkonventioner
 
