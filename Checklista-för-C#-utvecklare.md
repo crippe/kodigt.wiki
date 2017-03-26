@@ -24,6 +24,10 @@ Om inget annat sägs eller andra teamöverenskommelser finns, följ Microsofts n
 ***
 ### Layoutkonventioner
 
+| MSDN                                                                                                                                                                                                                                                                                                                        	| ReSharper/ StyleCop 	|
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|---------------------	|
+| På rotnivån ser det ut så här:<ul><li>På rotnivån ser det ut så här:</li><li>Extern Alias Directives</li><li>Using Directives</li><li>Namespaces</li><li>Delegates</li><li>Enums</li><li>Interfaces</li><li>Structs</li><li>Classes</li></ul>Inuti en class, struct eller interface ordnas det enligt följande:<ul><li>Inuti en class, struct eller interface ordnas det enligt följande:</li><li>Fields</li><li>Constructors</li><li>Finalizers (Destructors)</li><li>Delegates</li><li>Events</li><li>Enums</li><li>Interfaces</li><li>Properties</li><li>Indexers</li><li>Methods</li><li>Structs</li><li>Classes</li></ul>   	| Xxxxx 	|
+
 ***
 ### Kommentarkonventioner
 
@@ -591,5 +595,4 @@ Låt kontrollermetoderna vara små vilket gör att det blir enklare att testa lo
     ```
     &#x2705; GÖR SÅ HÄR:
     ```csharp
-    var xmlNodeListItems = rssNode.SelectNodes("item");
     ```
