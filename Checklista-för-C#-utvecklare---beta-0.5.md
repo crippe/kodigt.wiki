@@ -135,7 +135,7 @@ Sträva efter att ha en tomrad innan det sista retur-uttrycket i metoder, det g�
 ***
 ### Kommentarkonventioner
 
-I möjligaste mån, undvik att skriva kommentarer. Lägg isället energi på att beskriva din intension i namn på metoder,  variabler och dela upp kod på ett förståligt sätt. Det finns två undantag till rekommendationen:
+I möjligaste mån, undvik att skriva kommentarer. Lägg isället energi på att beskriva din intension i namn på metoder,  variabler och dela upp kod på ett förståligt sätt. Det några undantag till rekommendationen:
 1. Märkning av kod som behöver förändras med "TODO".  
 TODO-kommentarer skrivs enligt mönstret: **[//][mellanslag][TODO:][mellanslag][Text som börjar med stor bokstav och slutar med punkt.]** 
 
@@ -144,6 +144,12 @@ TODO-kommentarer skrivs enligt mönstret: **[//][mellanslag][TODO:][mellanslag][
     // TODO: En kommentar.
     ```
 1. Beskrivning av skeenden, flöden etc som ligger utanför lösningens kontroll och som inte på ett bra och enkelt sätt kan beskrivas i kod.
+
+1. Vid skapande av API  
+Om du skapar ett ASP.NET Web API är dokumentation en del av lösningen.
+
+    * [Creating Help Pages for ASP.NET Web API](https://docs.microsoft.com/en-us/aspnet/web-api/overview/getting-started-with-aspnet-web-api/creating-api-help-pages) 
+    * [Swashbuckle - Swagger for WebApi 5.5.3](https://github.com/domaindrivendev/Swashbuckle)
 
 Referenser:  
 * [SA1005: SingleLineCommentsMustBeginWithSingleSpace](http://stylecop.soyuz5.com/SA1005.html)
