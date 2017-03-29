@@ -27,7 +27,8 @@ _"Any fool can write code that a computer can understand. Good programmers write
 _"The act of leaving a mess in the code should be as socially unacceptable as littering."_  
 -- Robert C. “Uncle Bob” Martin
 
-_"Leave the code in a better state than you Found It."_
+_"Leave the code in a better state than you found it."_  
+(Originalet skrevs av Robert Stephenson Smyth Baden-Powell, pappa till scoutrörelsen, och löd "Try and leave this world a little better than you found it.")
 
 [Secrets of Maintainable Codebases](http://www.daedtech.com/secrets-maintainable-codebases/)  
 [Static Code Analysis and Quality Metrics](http://ardalis.com/static-code-analysis-and-quality-metrics)
