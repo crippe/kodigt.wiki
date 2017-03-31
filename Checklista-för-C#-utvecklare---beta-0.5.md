@@ -31,7 +31,10 @@ Så, hur är denna artikel tänkt att fungera och användas? Vad är den och vad
 (Originalet skrevs av Robert Stephenson Smyth Baden-Powell, pappa till scoutrörelsen, och löd "Try and leave this world a little better than you found it.”)
 
 * _"Comments are evil. The goal of comments is to compensate for our failure or to help express ourselves better. They are always sign of failure."_   
-— Robert C. Martin, "Clean Code" 
+-— Robert C. Martin, "Clean Code" 
+
+* _"Code formatting is important because it is part of communication. It also makes the reader trust the code more."_  
+-- Robert C. Martin, "Clean Code"  
 
 [Secrets of Maintainable Codebases](http://www.daedtech.com/secrets-maintainable-codebases/)  
 [Static Code Analysis and Quality Metrics](http://ardalis.com/static-code-analysis-and-quality-metrics)
