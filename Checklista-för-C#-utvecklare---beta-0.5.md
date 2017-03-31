@@ -28,7 +28,10 @@ Så, hur är denna artikel tänkt att fungera och användas? Vad är den och vad
 -- Robert C. “Uncle Bob” Martin
 
 * _"Leave the code in a better state than you found it."_  
-(Originalet skrevs av Robert Stephenson Smyth Baden-Powell, pappa till scoutrörelsen, och löd "Try and leave this world a little better than you found it.")
+(Originalet skrevs av Robert Stephenson Smyth Baden-Powell, pappa till scoutrörelsen, och löd "Try and leave this world a little better than you found it.”)
+
+* _"Comments are evil. The goal of comments is to compensate for our failure or to help express ourselves better. They are always sign of failure."_
+--"Clean Code" Robert C. Martin
 
 [Secrets of Maintainable Codebases](http://www.daedtech.com/secrets-maintainable-codebases/)  
 [Static Code Analysis and Quality Metrics](http://ardalis.com/static-code-analysis-and-quality-metrics)
