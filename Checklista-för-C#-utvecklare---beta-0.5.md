@@ -422,7 +422,7 @@ Ibland är boxing nödvändigt, men du bör undvika det om möjligt eftersom det
 
     &#x2705; GÖR SÅ HÄR:
     ```csharp
-        public class ClassA
+    public class ClassA
     {
         public string Name {get; set;}
     }
