@@ -680,14 +680,14 @@ Använd "named argument" för metoder där man inte har variabler/enums som man 
 
     &#x274C; UNDVIK:
     ```csharp
-    using (StreamWriter streamWriter = new StreamWriter("test.txt", false))
+    using (var streamWriter = new StreamWriter("test.txt", false))
     { 
         // ...
     }
     ```
     &#x2705; GÖR SÅ HÄR:
     ```csharp
-    using (StreamWriter streamWriter = new StreamWriter("test.txt", append: false))
+    using (var streamWriter = new StreamWriter("test.txt", append: false))
     { 
         // ...
     }
