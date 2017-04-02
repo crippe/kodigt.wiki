@@ -459,6 +459,7 @@ Användning av **out**- eller **ref**-parametrar kräver erfarenhet av pekare, f
     var argument = "12345";
     PassTheReference(argument);
 
+    // Result: 12345 ABCDE
     ```  
 
     &#x2705; GÖR SÅ HÄR:
@@ -469,8 +470,9 @@ Användning av **out**- eller **ref**-parametrar kräver erfarenhet av pekare, f
     }
     
     var argument = "12345";
-    
     var newArgumentValue = BetterThanPassTheReference(argument);
+
+    // Result: 12345 ABCDE
     ```
 
     * [CA1021: Avoid out parameters](https://msdn.microsoft.com/en-us/library/ms182131.aspx)
