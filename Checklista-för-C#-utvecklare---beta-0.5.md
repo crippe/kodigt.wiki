@@ -397,7 +397,31 @@ Att använda **as** ger bättre prestanda och kräver mindre kod än **try**/**c
 1. Undvik boxing/unboxing  
 Ibland är boxing nödvändigt, men du bör undvika det om möjligt eftersom det ger sämre prestanda och ökar minneskraven.  
     _(Typkonvertering är inte boxing eller unboxing, men det kan orsaka det ena eller det andra. En **int** är inte en **Class1**, det vill säga **int** ärver inte eller utökar inte **Class1**. Det betyder att du inte kan konvertera **int** till **Class1**. Typkonvertering orsakar konvertering bara om det är möjligt att göra det. Du kan gå från en **int** till en **double** och vice versa. Men du kan inte gå från en **int** till **Class1**.)_
- 
+
+
+    &#x274C; UNDVIK:
+    ```csharp
+    public class ClassA
+    {
+        public string Name {get; set;}
+    }
+    
+    public class ClassB : ClassA
+    {
+    }
+
+    private ClassA TransformClassBToClassA()
+    {
+        var classB = new ClassB {Name = "Name from classB"};
+        
+        var classA = (ClassA)classB;
+            
+        var classA = classB as ClassA;
+
+        return classA;
+    }
+    ```  
+
     * [Understanding Boxing and Unboxing in C#](http://www.dotnettricks.com/learn/csharp/understanding-boxing-and-unboxing-in-csharp)
     * [Boxing and Unboxing (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/yz2be5wk.aspx)
     * [Performance (C# and Visual Basic)](https://msdn.microsoft.com/en-us/library/ms173196.aspx)
