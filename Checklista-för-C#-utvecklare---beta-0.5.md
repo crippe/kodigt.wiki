@@ -415,12 +415,31 @@ Ibland är boxing nödvändigt, men du bör undvika det om möjligt eftersom det
         var classB = new ClassB {Name = "Name from classB"};
         
         var classA = (ClassA)classB;
+
+        return classA;
+    }
+    ```  
+
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+        public class ClassA
+    {
+        public string Name {get; set;}
+    }
+    
+    public class ClassB : ClassA
+    {
+    }
+
+    private ClassA TransformClassBToClassA()
+    {
+        var classB = new ClassB {Name = "Name from classB"};
             
         var classA = classB as ClassA;
 
         return classA;
     }
-    ```  
+    ```
 
     * [Understanding Boxing and Unboxing in C#](http://www.dotnettricks.com/learn/csharp/understanding-boxing-and-unboxing-in-csharp)
     * [Boxing and Unboxing (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/yz2be5wk.aspx)
