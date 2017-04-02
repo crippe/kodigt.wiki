@@ -446,8 +446,33 @@ Ibland är boxing nödvändigt, men du bör undvika det om möjligt eftersom det
     * [Performance (C# and Visual Basic)](https://msdn.microsoft.com/en-us/library/ms173196.aspx)
 
 1. Undvik out och ref  
-Användning av **out**- eller **ref**-parametrar kräver erfarenhet av pekare, förståelse för hur värdetyper och referenstyper skiljer sig åt samt att man kan hantera metoder med flera returvärden. Dessutom är skillnaden mellan **out** och **ref** inte allmänt förstått.
+Användning av **out**- eller **ref**-parametrar kräver erfarenhet av pekare, förståelse för hur värdetyper och referenstyper skiljer sig åt samt att man kan hantera metoder med flera returvärden. Dessutom är skillnaden mellan **out** och **ref** inte allmänt förstått. TryParse-metoder är ett undantag till regeln.
     
+
+    &#x274C; UNDVIK:
+    ```csharp
+    public static void PassTheReference(ref string argument)
+    {
+        argument = argument + " ABCDE";
+    }
+    
+    var argument = "12345";
+    PassTheReference(argument);
+
+    ```  
+
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    public static string BetterThanPassTheReference(string argument)
+    {
+        return argument + " ABCDE";
+    }
+    
+    var argument = "12345";
+    
+    var newArgumentValue = BetterThanPassTheReference(argument);
+    ```
+
     * [CA1021: Avoid out parameters](https://msdn.microsoft.com/en-us/library/ms182131.aspx)
     * [CA1045: Do not pass types by reference](https://msdn.microsoft.com/en-us/library/ms182146.aspx)
     * [Parameter Design -&gt; Parameter Passing](https://msdn.microsoft.com/en-us/library/ms229015(v=vs.110).aspx)
