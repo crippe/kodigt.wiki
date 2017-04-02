@@ -152,7 +152,7 @@ Sträva efter att ha en tomrad innan det sista retur-uttrycket i metoder, det g�
 ***
 ### Kommentarkonventioner
 
-I möjligaste mån, undvik att skriva kommentarer. Lägg isället energi på att beskriva din intention i namn på metoder,  variabler och dela upp kod på ett förståeligt sätt. Det några undantag till rekommendationen:
+I möjligaste mån, undvik att skriva kommentarer. Lägg isället energi på att beskriva din intention i namn på metoder,  variabler och dela upp kod på ett förståeligt sätt. Det finns några undantag till rekommendationen:
 1. Märkning av kod som behöver förändras med "TODO".  
 TODO-kommentarer skrivs enligt mönstret:  
     **[//][mellanslag][TODO:][mellanslag][Text som börjar med stor bokstav och slutar med punkt.]** 
