@@ -457,7 +457,7 @@ Användning av **out**- eller **ref**-parametrar kräver erfarenhet av pekare, f
     }
     
     var argument = "12345";
-    PassTheReference(argument);
+    PassTheReference(ref argument);
 
     // argument = 12345 ABCDE
     ```  
