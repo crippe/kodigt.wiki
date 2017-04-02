@@ -22,7 +22,7 @@ Så, hur är denna artikel tänkt att fungera och användas? Vad är den och vad
 -- John F. Woods, 1991-09-25
 
 * _"Any fool can write code that a computer can understand. Good programmers write code that humans understand."_  
--- Martin Fowler. Refactoring: Improving the design of existing code.
+-- Martin Fowler, "Refactoring: Improving the design of existing code"
 
 * _"The act of leaving a mess in the code should be as socially unacceptable as littering."_  
 -- Robert C. “Uncle Bob” Martin
