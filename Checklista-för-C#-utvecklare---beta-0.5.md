@@ -345,8 +345,8 @@ Använd **try**-**catch** och **finally** där du vet att det finns risk att und
  
 1. Lägga ihop strängar  
 Det finns flera sätt att sätta ihop strängar. Här är några tumregler:
-    1. Sex eller färre strängar: använd "**+**", string interpolation eller **String.Format**.
-    1. Över sex strängar men där man på förhand vet antal element: använd **String.Concat**.
+    1. Sex eller färre strängar: använd "**+**", string interpolation eller **string.Format**.
+    1. Över sex strängar men där man på förhand vet antal element: använd **string.Concat**.
     1. Över sex strängar och okänt antal: använd **StringBuilder**.  
     
     * [5 ways to concatenate strings with C# .NET](https://dotnetcodr.com/2015/11/27/5-ways-to-concatenate-strings-with-c-net-2/)
@@ -660,7 +660,7 @@ Använd **string.Empty** istället för två "" (citationstecken), för att till
 Se vidare i [SA1122: UseStringEmptyForEmptyStrings](http://stylecop.soyuz5.com/SA1122.html)
 
 1. Använd inte .ToLower()  
-Använd inte **.ToLower()** när du jämför strängar. Det skapas då ytterligare en temporär sträng i bakgrunden. Använd istället String.Compare som har inbyggt stöd för skiftkänslighet och kultur.
+Använd inte **.ToLower()** när du jämför strängar. Det skapas då ytterligare en temporär sträng i bakgrunden. Använd istället string.Compare som har inbyggt stöd för skiftkänslighet och kultur.
 
     * [String.Compare Method](https://msdn.microsoft.com/en-us/library/system.string.compare(v=vs.110).aspx)
     * [How to: Compare Strings (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/cc165449.aspx)
