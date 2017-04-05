@@ -348,7 +348,28 @@ Det finns flera sätt att sätta ihop strängar. Här är några tumregler:
     1. Sex eller färre strängar: använd "**+**", string interpolation eller **string.Format**.
     1. Över sex strängar men där man på förhand vet antal element: använd **string.Concat**.
     1. Över sex strängar och okänt antal: använd **StringBuilder**.  
-    
+
+    &#x2139; EXEMPEL:
+    ```csharp
+    // string.Format
+    var stringFormat = string.Format({0} {1} {2} {3} {4}, "Lorem", "ipsum", "dolor", "sit", "amet");
+            
+    // String interpolation
+    var person = GetPersion(id);
+    var stringInterpolation = $"Name: {person.FirstName} {person.LastName}, age: {person.Age}";
+            
+    // string.Concat
+    var stringConcat = string.Concat("Lorem ", "ipsum ", "dolor ", "sit ", "amet, ", "consectetur ", "adipiscing ", "elit. ", "Morbi ", "lacinia ", "auctor ", "augue, ", "ac ", "tempus ");
+               
+    // StringBuilder
+    var products = GetProducts();
+    var stringBuilder = new StringBuilder();
+    foreach (var product in products)
+    {
+        stringBuilder.Append(product.Name).AppendLine();
+    }
+    ```    
+
     * [5 ways to concatenate strings with C# .NET](https://dotnetcodr.com/2015/11/27/5-ways-to-concatenate-strings-with-c-net-2/)
     * [Adventures in Benchmarking - Memory Allocations](http://mattwarren.org/2016/02/17/adventures-in-benchmarking-memory-allocations/)
     * [String concatenation behind the scenes, part one](https://ericlippert.com/2013/06/17/string-concatenation-behind-the-scenes-part-one/), [part two](https://ericlippert.com/2013/06/24/string-concatenation-behind-the-scenes-part-two/)
