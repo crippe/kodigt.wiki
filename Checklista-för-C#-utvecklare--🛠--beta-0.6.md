@@ -420,6 +420,8 @@ Undvik magiska strängar och tal eftersom det oftast är svårt att förstå des
     }
     ```
 
+    * [Magic Strings – No More!](https://blog.goyello.com/2014/12/30/magic-strings-no-more/)
+    * [Eliminating Magic Strings in ASP.NET MVC](https://daveaglick.com/posts/eliminating-magic-strings)
     * [const (C# Reference)](https://msdn.microsoft.com/en-us/library/e6w8fe1b(v=vs.140).aspx)
     * [readonly (C# Reference)](https://msdn.microsoft.com/en-us/library/acdd6hb7(v=vs.100).aspx)
     * [C# CONSTANTS BEST PRACTICE](http://codebender.denniland.com/c-constants-best-practice/)
