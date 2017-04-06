@@ -382,6 +382,44 @@ Det finns flera sätt att sätta ihop strängar. Här är några tumregler:
 1. Magiska strängar  
 Undvik magiska strängar och tal eftersom det oftast är svårt att förstå dess innebörd. Använd const- och readonly medlemmar där det är möjligt. Ett tips är också att placera ofta använda konstanter i en egen konstantklass.
 
+    &#x274C; UNDVIK:
+    ```csharp
+    if (role == "Architect")
+    {
+                ...
+    }
+    else if (role == "Tester")
+    {
+        ...
+    }
+    else if (role == "Developer")
+    {
+        ...
+    }
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp 
+    public static class Roles
+    {
+        public const string Architect = "Architect";
+        public const string Tester = "Tester";
+        public const string Developer = "Developer";
+    }
+
+    if (role == Roles.Architect)
+    {
+        ...
+    }
+    else if (role == Roles.Tester)
+    {
+        ...
+    }
+    else if (role == Roles.Developer)
+    {
+        ...
+    }
+    ```
+
     * [const (C# Reference)](https://msdn.microsoft.com/en-us/library/e6w8fe1b(v=vs.140).aspx)
     * [readonly (C# Reference)](https://msdn.microsoft.com/en-us/library/acdd6hb7(v=vs.100).aspx)
     * [C# CONSTANTS BEST PRACTICE](http://codebender.denniland.com/c-constants-best-practice/)
