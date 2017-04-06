@@ -399,22 +399,22 @@ Undvik magiska strängar och tal eftersom det oftast är svårt att förstå des
     ```
     &#x2705; GÖR SÅ HÄR:
     ```csharp 
-    public static class Roles
+    public static class Role
     {
         public const string Architect = "Architect";
         public const string Tester = "Tester";
         public const string Developer = "Developer";
     }
 
-    if (role == Roles.Architect)
+    if (role == Role.Architect)
     {
         ...
     }
-    else if (role == Roles.Tester)
+    else if (role == Role.Tester)
     {
         ...
     }
-    else if (role == Roles.Developer)
+    else if (role == Role.Developer)
     {
         ...
     }
