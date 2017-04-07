@@ -384,6 +384,23 @@ Undvik magiska strängar och tal eftersom det oftast är svårt att förstå des
 
     &#x274C; UNDVIK:
     ```csharp
+    if (currentOrderAmount > 10000)
+    {
+        return true;
+    }
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp 
+    int const OrderAmountLimit = 10000;
+    
+    if (currentOrderAmount > OrderAmountLimit)
+    {
+        return true;
+    }
+    ```
+
+    &#x274C; UNDVIK:
+    ```csharp
     if (role == "Architect")
     {
         return ...
