@@ -386,15 +386,17 @@ Undvik magiska strängar och tal eftersom det oftast är svårt att förstå des
     ```csharp
     if (role == "Architect")
     {
-                ...
+        return ...
     }
-    else if (role == "Tester")
+    
+    if (role == "Tester")
     {
-        ...
+        return ...
     }
-    else if (role == "Developer")
+    
+    if (role == "Developer")
     {
-        ...
+        return ...
     }
     ```
     &#x2705; GÖR SÅ HÄR:
@@ -408,15 +410,17 @@ Undvik magiska strängar och tal eftersom det oftast är svårt att förstå des
 
     if (role == Role.Architect)
     {
-        ...
+        return ...
     }
-    else if (role == Role.Tester)
+    
+    if (role == Role.Tester)
     {
-        ...
+        return ...
     }
-    else if (role == Role.Developer)
+    
+    if (role == Role.Developer)
     {
-        ...
+        return ...
     }
     ```
 
