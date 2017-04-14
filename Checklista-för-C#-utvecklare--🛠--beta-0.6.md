@@ -14,7 +14,7 @@ Hur ska man kunna hålla reda på alla designmönster, principer, riktlinjer, ko
 
 Alla utvecklares dröm är att få börja på ett nytt blankt blad. Med nyvunnen erfarenhet från senaste projektet vill man den här gången göra rätt från början. I realiteten har man inte den möjligheten särskilt ofta. Jag skulle vilja påstå att det  finns massor med roliga saker att göra i en lösning som förvaltas. Refaktorera, skala bort, namnändra, prestandaförbättra och skriva fler tester gör dig till en hjälte/hjältinna. Det kommer bli ett nöje för andra att kodgranska. Ingen är emot förbättrad kvalité!
 
-Jag tycker bra kod kan karakteriseras så här:
+Bra kod kan karakteriseras så här:
 * Enkel, men inte förenklad
 * Läsbar och lätt att förstå
 * Underhållningsbar
