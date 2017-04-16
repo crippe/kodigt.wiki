@@ -350,6 +350,7 @@ Använd **try**-**catch** och **finally** där du vet att det finns risk att und
     * [Handling Errors and Exceptions in C#. Part 3](http://www.engineerspock.com/2016/10/24/handling-error-and-exceptions-part-3/)
     * [Throw Often, Catch Rarely](https://helloacm.com/throw-often-catch-rarely/)
     * [C# Exception Handling Best Practices](https://stackify.com/csharp-exception-handling-best-practices/)
+    * [Custom exception types](http://enterprisecraftsmanship.com/2016/12/08/custom-exception-types/)
  
 1. Lägga ihop strängar  
 Det finns flera sätt att sätta ihop strängar. Här är några tumregler:
