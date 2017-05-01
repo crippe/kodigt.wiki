@@ -943,24 +943,24 @@ Om backendkoden blir lite längre enligt punkt ett ovan, använd functions och h
 
     @functions {
 	
-	public string GetButtonAlign()
-	{
-		var align = string.Empty;
-		switch (Model.ButtonAlign)
-		{
-			case ButtonAlign.Left:
-				align = "left";
-				break;
-			case ButtonAlign.Center:
-				align = "center";
-				break;
-			case ButtonAlign.Right:
-				align = "right";
-				break;
-		}
+        public string GetButtonAlign()
+        {
+            var align = string.Empty;
+            switch (Model.ButtonAlign)
+            {
+                case ButtonAlign.Left:
+                    align = "left";
+                    break;
+                case ButtonAlign.Center:
+		    align = "center";
+                    break;
+            case ButtonAlign.Right:
+                    align = "right";
+                    break;
+            }
 
-		return align;
-	}
+            return align;
+        }
     }
     ```
 
