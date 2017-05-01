@@ -915,7 +915,12 @@ Använd s.k. ternary operator för att minska antal kodrader.
     ```
     &#x2705; GÖR SÅ HÄR:
     ```csharp
-    ...
+    var greeting = "Good";
+    const string evening = "evening";
+    const string day = "day";
+            
+    var now = DateTime.UtcNow;
+    greeting = now.Hour > 17 ? $"{greeting} {evening}." : $"{greeting} {day}.";
     ```
 
 #### ASP.NET MVC
