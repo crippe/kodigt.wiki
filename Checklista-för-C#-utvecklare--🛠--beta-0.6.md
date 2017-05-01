@@ -931,6 +931,39 @@ Undvik att placera backendlogik i vyer (cshtml). Det finns dock två undantag:
     1. Val av CSS-klasser utifrån objekt som kommer från backend.
     1. **switch**-satser för att välja partials att visa.
 
+1. Metoder i Razor-vyer  
+Om backendkoden blir lite längre enligt punkt ett ovan, använd functions och helpers för att kapsla in logik och rendering.
+
+    &#x2139; EXEMPEL:
+    ```csharp
+
+    <div class="button-with-popup" style="text-align: @GetButtonAlign()">
+    ...
+    </div>
+
+    @functions {
+	
+	public string GetButtonAlign()
+	{
+		var align = string.Empty;
+		switch (Model.ButtonAlign)
+		{
+			case ButtonAlign.Left:
+				align = "left";
+				break;
+			case ButtonAlign.Center:
+				align = "center";
+				break;
+			case ButtonAlign.Right:
+				align = "right";
+				break;
+		}
+
+		return align;
+	}
+    }
+    ```
+
 1. Små kontrollermetoder  
 Låt kontrollermetoderna vara små vilket gör att det blir enklare att testa logiken med att hämta modell i en separat metod. På det här sättet tydliggörs dessutom Model-View-Controller-konventionen.
 
