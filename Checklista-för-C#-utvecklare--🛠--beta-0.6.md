@@ -893,6 +893,30 @@ Använd **var** när typen är uppenbar eller vetskapen om vilken typ det är in
 
     * [Implicitly Typed Local Variables (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/bb384061.aspx)
 
+1. Använd "ternary operator”
+Använd s.k. ternary operator för att minska antal kodrader.
+
+
+    &#x274C; UNDVIK:
+    ```csharp
+    const string evening = "evening";
+    const string day = "day";
+            
+    var now = DateTime.UtcNow;
+    if (now.Hour > 17)
+    {   
+        greeting += " " + evening + ".";
+    }
+    else
+    {   
+        greeting += " " + day + ".";
+    }
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    ……..
+    ```
+
 #### ASP.NET MVC
 1. Undvik backendkod i vyer  
 Undvik att placera backendlogik i vyer (cshtml). Det finns dock två undantag:
