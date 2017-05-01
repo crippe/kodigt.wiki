@@ -893,12 +893,13 @@ Använd **var** när typen är uppenbar eller vetskapen om vilken typ det är in
 
     * [Implicitly Typed Local Variables (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/bb384061.aspx)
 
-1. Använd "ternary operator”
+1. Använd "ternary operator"  
 Använd s.k. ternary operator för att minska antal kodrader.
 
 
     &#x274C; UNDVIK:
     ```csharp
+    var greeting = "Good”;
     const string evening = "evening";
     const string day = "day";
             
@@ -914,7 +915,7 @@ Använd s.k. ternary operator för att minska antal kodrader.
     ```
     &#x2705; GÖR SÅ HÄR:
     ```csharp
-    ……..
+    ...
     ```
 
 #### ASP.NET MVC
