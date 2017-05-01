@@ -901,10 +901,11 @@ Använd s.k. ternary operator för att minska antal kodrader.
     ```csharp
     var greeting = "Good”;
     const string evening = "evening";
-    const string day = "day";
+    const string day = "day”;
+    const int eveningLimit = 17;
             
     var now = DateTime.UtcNow;
-    if (now.Hour > 17)
+    if (now.Hour > eveningLimit)
     {   
         greeting += " " + evening + ".";
     }
@@ -917,10 +918,11 @@ Använd s.k. ternary operator för att minska antal kodrader.
     ```csharp
     var greeting = "Good";
     const string evening = "evening";
-    const string day = "day";
+    const string day = "day”;
+    const int eveningLimit = 17;
             
     var now = DateTime.UtcNow;
-    greeting = now.Hour > 17 ? $"{greeting} {evening}." : $"{greeting} {day}.";
+    greeting = now.Hour > eveningLimit ? $"{greeting} {evening}." : $"{greeting} {day}.";
     ```
 
 #### ASP.NET MVC
