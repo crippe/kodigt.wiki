@@ -935,7 +935,7 @@ Undvik att placera backendlogik i vyer (cshtml). Det finns dock två undantag:
 Om backendkoden blir lite längre enligt punkt ett ovan, använd functions och helpers för att kapsla in logik och rendering.
 
     &#x2139; EXEMPEL:
-    ```csharp
+    ```html
 
     <div class="button-with-popup" style="text-align: @GetButtonAlign()">
     ...
@@ -954,7 +954,7 @@ Om backendkoden blir lite längre enligt punkt ett ovan, använd functions och h
                 case ButtonAlign.Center:
 		    align = "center";
                     break;
-            case ButtonAlign.Right:
+                case ButtonAlign.Right:
                     align = "right";
                     break;
             }
