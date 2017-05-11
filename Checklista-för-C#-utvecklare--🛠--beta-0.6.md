@@ -681,7 +681,7 @@ Sträva efter att spendera så lite tid som möjligt i en metod och placera den 
     ```
     &#x2705; GÖR SÅ HÄR:
     ```csharp
-    employe.Salary = employe.Department == Department.Engineering ? 200: 250;
+    employe.Salary = employe.Department == Department.Engineering ? 200 : 250;
     ```
 
     * [Flattening Arrow Code](https://blog.codinghorror.com/flattening-arrow-code/)
