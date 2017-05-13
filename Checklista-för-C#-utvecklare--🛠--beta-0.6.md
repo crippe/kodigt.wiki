@@ -618,7 +618,6 @@ Sträva efter att spendera så lite tid som möjligt i en metod och placera den 
     1. Undvik **else** genom att returnera värdet i samma ögonblick du vet vad det är.
     1. Försök undvika negationer i uttryck.
     1. Undvik nestlad kod med **if**-satser inuti **if**-satser (s.k. Arrow Anti Pattern).  
-    1. Om det är möjligt, använd ternary operatorn framför if-else.
 
     &#x274C; UNDVIK:
     ```csharp
@@ -666,22 +665,6 @@ Sträva efter att spendera så lite tid som möjligt i en metod och placera den 
  
         return true;
     }
-    ```
-
-    &#x274C; UNDVIK:
-    ```csharp
-    if(employee.Department  == Department.Engineering)
-    {
-        employee.Salary = 200;
-    }
-    else
-    {
-        employee.Salary = 250;
-    }
-    ```
-    &#x2705; GÖR SÅ HÄR:
-    ```csharp
-    employee.Salary = employee.Department == Department.Engineering ? 200 : 250;
     ```
 
     * [Flattening Arrow Code](https://blog.codinghorror.com/flattening-arrow-code/)
