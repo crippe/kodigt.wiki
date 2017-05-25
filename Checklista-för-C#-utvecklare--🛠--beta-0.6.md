@@ -603,7 +603,7 @@ Använd **Any()** för läsbarhetens skull, det är ett sätt att förklara sin 
     * [List Any or Count?](http://stackoverflow.com/questions/5741617/listt-any-or-count)
 
 1. Välj rätt kollektionstyp  
-Försök så långt det går att använda **IEnumerable** framför **IList<>**/**List<>** etc som returvärde från metoder. Är prestanda, storlek eller ordning viktig, undersök närmare vilken kollektionstyp som passar bäst tilländamålet.
+Försök så långt det går att använda **IEnumerable** eller **IReadOnlyList** framför **IList<>**/**List<>** etc som returvärde från metoder. Är prestanda, storlek eller ordning viktig, undersök närmare vilken kollektionstyp som passar bäst tilländamålet.
 
     * [Guidelines for Collections](https://msdn.microsoft.com/en-us/library/dn169389%28v=vs.110%29.aspx?f=255&MSPPError=-2147217396)
     * [Selecting a Collection Class](https://msdn.microsoft.com/en-us/library/6tc79sx1(v=vs.110).aspx)
