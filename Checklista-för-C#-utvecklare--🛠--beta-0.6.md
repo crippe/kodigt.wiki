@@ -927,7 +927,7 @@ Använd s.k. ternary operator för att minska antal kodrader.
     ```
 
 1. Metoder vs egenskaper  
-Generellt representerar metoder handlingar och egenskaper data. Egenskaper är avsedda att användas som fält, vilket betyder att de inte bör vara beräkningsmässigt komplexa eller skapa sidoeffekter. Använd egenskap när medlemmen är en logisk datamedlem, använd metoder i alla andra fall.
+Generellt sätt representerar metoder handlingar och egenskaper data. Egenskaper är avsedda att användas som fält, vilket betyder att de inte bör vara beräkningsmässigt komplexa eller skapa sidoeffekter. Använd egenskap när medlemmen är en logisk datamedlem, använd metoder i alla andra fall.
 
     * [Property Design](https://msdn.microsoft.com/en-us/library/ms229006(v=vs.110).aspx)
     * [C# Property vs. Method Guidelines](http://firebreaksice.com/csharp-property-vs-method-guidelines/)
