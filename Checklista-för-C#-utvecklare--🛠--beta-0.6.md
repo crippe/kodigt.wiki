@@ -222,13 +222,25 @@ Skriv så att en utvecklare som börjar i teamet om sex månader förstår. Kode
     ```
     &#x2705; GÖR SÅ HÄR:
     ```csharp
-    public decimal ApplyDiscount(decimal price, AccountStatus accountStatus, int timeOfHavingAccountInYears)
+    public class DiscountManager
     {
-        decimal priceAfterDiscount = 0;
-        priceAfterDiscount = factory.GetAccountDiscountCalculator(accountStatus).ApplyDiscount(price);
-        priceAfterDiscount = loyaltyDiscountCalculator.ApplyDiscount(priceAfterDiscount, timeOfHavingAccountInYears);
-  
-        return priceAfterDiscount;
+        private readonly IAccountDiscountCalculatorFactory factory;
+        private readonly ILoyaltyDiscountCalculator loyaltyDiscountCalculator;
+ 
+        public DiscountManager(IAccountDiscountCalculatorFactory factory, ILoyaltyDiscountCalculator loyaltyDiscountCalculator)
+       {
+           factory = factory;
+           loyaltyDiscountCalculator = loyaltyDiscountCalculator;
+       }
+ 
+       public decimal ApplyDiscount(decimal price, AccountStatus accountStatus, int timeOfHavingAccountInYears)
+       {
+           decimal priceAfterDiscount = 0;
+           priceAfterDiscount = factory.GetAccountDiscountCalculator(accountStatus).ApplyDiscount(price);
+           priceAfterDiscount = loyaltyDiscountCalculator.ApplyDiscount(priceAfterDiscount, timeOfHavingAccountInYears);
+    
+          return priceAfterDiscount;
+       }
     }
     ```
 
