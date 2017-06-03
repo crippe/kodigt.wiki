@@ -771,7 +771,7 @@ Använd objektinitialiserare när nytt objekt initieras vars medlemmar kräver v
     var person = new Person();
     person.Id = Guid.NewGuid(); 
     person.FirstName = "Stefan";
-    person.FirstName = "Johansson";
+    person.LastName = "Johansson";
     person.Phone = "+46701234567";
     ```
     &#x2705; GÖR SÅ HÄR:
@@ -780,7 +780,7 @@ Använd objektinitialiserare när nytt objekt initieras vars medlemmar kräver v
     {
         Id = Guid.NewGuid(); 
         FirstName = "Stefan";
-        FirstName = "Johansson";
+        LastName = "Johansson";
         Phone = "+46701234567";
     }
     ```
