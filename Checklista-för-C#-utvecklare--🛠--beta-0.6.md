@@ -770,18 +770,18 @@ Använd objektinitialiserare när nytt objekt initieras vars medlemmar kräver v
     ```csharp
     var person = new Person();
     person.Id = Guid.NewGuid(); 
-    person.FirstName = "Stefan”;
-    person.FirstName = "Johansson”;
-    person.Phone = "+46701234567”;
+    person.FirstName = "Stefan";
+    person.FirstName = "Johansson";
+    person.Phone = "+46701234567";
     ```
     &#x2705; GÖR SÅ HÄR:
     ```csharp
     var person = new Person();
     {
         Id = Guid.NewGuid(); 
-        FirstName = "Stefan”;
-        FirstName = "Johansson”;
-        Phone = "+46701234567”;
+        FirstName = "Stefan";
+        FirstName = "Johansson";
+        Phone = "+46701234567";
     }
     ```
 
