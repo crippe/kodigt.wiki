@@ -766,6 +766,25 @@ Använd objektinitialiserare när nytt objekt initieras vars medlemmar kräver v
 
     Men använd ännu hellre konstruktorer från klassen som ska konsumera objekttypen. Och om du har en klass med många medlemmar, undersök om de hör ihop eller kan kapslas in i mindre klasser för att uppnå att typen bara har ett ansvarsområde.
 
+    &#x274C; UNDVIK:
+    ```csharp
+    var person = new Person();
+    person.Id = Guid.NewGuid(); 
+    person.FirstName = "Stefan”;
+    person.FirstName = "Johansson”;
+    person.Phone = "+46701234567”;
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    var person = new Person();
+    {
+        Id = Guid.NewGuid(); 
+        FirstName = "Stefan”;
+        FirstName = "Johansson”;
+        Phone = "+46701234567”;
+    }
+    ```
+
     * [Object and Collection Initializers (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/bb384062.aspx)
 
 1. Instanisera objekt  
