@@ -228,10 +228,10 @@ Skriv så att en utvecklare som börjar i teamet om sex månader förstår. Kode
         private readonly ILoyaltyDiscountCalculator loyaltyDiscountCalculator;
  
         public DiscountManager(IAccountDiscountCalculatorFactory factory, ILoyaltyDiscountCalculator loyaltyDiscountCalculator)
-       {
+        {
            factory = factory;
            loyaltyDiscountCalculator = loyaltyDiscountCalculator;
-       }
+        }
  
        public decimal ApplyDiscount(decimal price, AccountStatus accountStatus, int timeOfHavingAccountInYears)
        {
