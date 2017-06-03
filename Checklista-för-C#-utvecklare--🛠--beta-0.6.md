@@ -936,6 +936,7 @@ Generellt sätt representerar metoder handlingar och egenskaper data. Egenskaper
     * [Exposing Member Objects As Properties or Methods in .NET](https://stackoverflow.com/questions/601621/properties-vs-methods)
     * [When to use a property vs a method?](https://stackoverflow.com/questions/1854352/when-to-use-a-property-vs-a-method)
     * [Best practices: throwing exceptions from properties](https://stackoverflow.com/questions/1488472/best-practices-throwing-exceptions-from-properties)
+    * [Using Properties (C# Programming Guide)](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/using-properties)
 
 
 #### ASP.NET MVC
