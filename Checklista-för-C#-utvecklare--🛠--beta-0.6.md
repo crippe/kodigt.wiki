@@ -964,6 +964,8 @@ Använd s.k. ternary operator för att minska antal kodrader.
     greeting = now.Hour > eveningLimit ? $"{greeting} {evening}." : $"{greeting} {day}.";
     ```
 
+    * [Ternary operator](https://www.dotnetperls.com/ternary)
+
 1. Metoder vs egenskaper  
 Generellt sätt representerar metoder handlingar och egenskaper data. Egenskaper är avsedda att användas som fält, vilket betyder att de inte bör vara beräkningsmässigt komplexa eller skapa sidoeffekter. Använd egenskap när medlemmen är en logisk datamedlem, använd metoder i alla andra fall.
 
