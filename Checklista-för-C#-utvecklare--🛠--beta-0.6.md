@@ -220,7 +220,7 @@ Skriv så att en utvecklare som börjar i teamet om sex månader förstår. Kode
         }
     }
     ```
-    &#x2705; GÖR SÅ HÄR:
+    &#x2705; EXEMPEL PÅ LÖSNING:
     ```csharp
     public class DiscountManager
     {
