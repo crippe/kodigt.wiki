@@ -57,7 +57,7 @@ Om inget annat sägs eller andra teamöverenskommelser finns, följ Microsofts n
 1. Namn på olika typer  
     Namnge typer enligt nedan.
 
-    Language element&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Casing&nbsp;&nbsp;&nbsp;&nbsp;|Example
+    Språk element&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Format&nbsp;&nbsp;&nbsp;&nbsp;|Exempel
     --------------------|----------|:-----------
     Class, Struct|Pascal|`AppDomain`
     Interface | Pascal | `IBusinessService`
