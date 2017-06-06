@@ -777,6 +777,35 @@ Se vidare i [SA1122: UseStringEmptyForEmptyStrings](http://stylecop.soyuz5.com/S
 1. Använd inte .ToLower()  
 Använd inte **.ToLower()** när du jämför strängar. Det skapas då ytterligare en temporär sträng i bakgrunden. Använd istället **string.Compare** som har inbyggt stöd för skiftkänslighet och kultur.
 
+    &#x274C; UNDVIK:
+    ```csharp
+    var string1 = "Hello world!";
+    var string2 = "Hello Sweden!”;
+    
+    if(string1.ToLower() == string2.ToLower())
+    {
+        // The strings match.
+    }
+    else
+    {
+        // The strinsg do not match.
+    }
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    var string1 = "Hello world!";
+    var string2 = "Hello Sweden!”;
+    
+    var compareResult = string.Compare(string1, string2, StringComparison.OrdinalIgnoreCase);
+    if(compareResult == 0)
+    {
+        // The strings match.
+    }
+    else
+    {
+        // The strinsg do not match.
+    }
+    ```
     * [String.Compare Method](https://msdn.microsoft.com/en-us/library/system.string.compare(v=vs.110).aspx)
     * [How to: Compare Strings (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/cc165449.aspx)
 
