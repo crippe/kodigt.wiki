@@ -780,7 +780,7 @@ Använd inte **.ToLower()** när du jämför strängar. Det skapas då ytterliga
     &#x274C; UNDVIK:
     ```csharp
     var string1 = "Hello world!";
-    var string2 = "Hello Sweden!”;
+    var string2 = "Hello Sweden!";
     
     if(string1.ToLower() == string2.ToLower())
     {
@@ -794,7 +794,7 @@ Använd inte **.ToLower()** när du jämför strängar. Det skapas då ytterliga
     &#x2705; GÖR SÅ HÄR:
     ```csharp
     var string1 = "Hello world!";
-    var string2 = "Hello Sweden!”;
+    var string2 = "Hello Sweden!";
     
     var compareResult = string.Compare(string1, string2, StringComparison.OrdinalIgnoreCase);
     if(compareResult == 0)
