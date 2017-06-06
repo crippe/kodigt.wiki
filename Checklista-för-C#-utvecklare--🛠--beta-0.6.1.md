@@ -788,7 +788,7 @@ Använd inte **.ToLower()** när du jämför strängar. Det skapas då ytterliga
     }
     else
     {
-        // The strinsg do not match.
+        // The strings do not match.
     }
     ```
     &#x2705; GÖR SÅ HÄR:
@@ -803,7 +803,7 @@ Använd inte **.ToLower()** när du jämför strängar. Det skapas då ytterliga
     }
     else
     {
-        // The strinsg do not match.
+        // The strings do not match.
     }
     ```
     * [String.Compare Method](https://msdn.microsoft.com/en-us/library/system.string.compare(v=vs.110).aspx)
