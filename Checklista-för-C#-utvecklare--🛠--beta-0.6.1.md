@@ -775,7 +775,7 @@ Använd **string.Empty** istället för två "" (citationstecken), för att till
 
     &#x274C; UNDVIK:
     ```csharp
-    string text = "";
+    var text = "";
     ```
     &#x2705; GÖR SÅ HÄR:
     ```csharp
