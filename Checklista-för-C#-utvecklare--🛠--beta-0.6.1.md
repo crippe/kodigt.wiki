@@ -772,7 +772,16 @@ Sätt typer (klasser, medlemmar, metoder etc) till **private** som standard, om 
 
 1. Använd string.Empty  
 Använd **string.Empty** istället för två "" (citationstecken), för att tilldela en sträng tomt värde eller jämföra strängar. 
-Se vidare i [SA1122: UseStringEmptyForEmptyStrings](http://stylecop.soyuz5.com/SA1122.html)
+
+    &#x274C; UNDVIK:
+    ```csharp
+    string text = "";
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    var text = string.Empty;
+    ```
+    * [SA1122: UseStringEmptyForEmptyStrings](http://stylecop.soyuz5.com/SA1122.html)
 
 1. Använd inte .ToLower()  
 Använd inte **.ToLower()** när du jämför strängar. Det skapas då ytterligare en temporär sträng i bakgrunden. Använd istället **string.Compare** som har inbyggt stöd för skiftkänslighet och kultur.
