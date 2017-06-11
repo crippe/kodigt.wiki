@@ -294,6 +294,8 @@ Deklarera typer på samma sätt genom hela lösningen. Använd inte både **Int3
         string address = "Kommendörsgatan 34";
     }
     ```
+    * [SA1121: UseBuiltInTypeAlias](http://stylecop.soyuz5.com/SA1121.html)
+
     &#x1F3F7; `string` `int`
 1. Använd using-block  
 Använd using-block för **IDisposable** objekt.
