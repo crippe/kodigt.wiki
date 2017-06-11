@@ -295,8 +295,9 @@ Deklarera typer på samma sätt genom hela lösningen. Använd inte både **Int3
     }
     ```
     * [SA1121: UseBuiltInTypeAlias](http://stylecop.soyuz5.com/SA1121.html)
+    * [C# - StyleCop - SA1121: UseBuiltInTypeAlias - Readability Rules](https://stackoverflow.com/questions/6000517/c-sharp-stylecop-sa1121-usebuiltintypealias-readability-rules)
 
-    &#x1F3F7; `string` `int`
+    &#x1F3F7; `string` `int` `alias`
 1. Använd using-block  
 Använd using-block för **IDisposable** objekt.
 
