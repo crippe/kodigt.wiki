@@ -259,7 +259,7 @@ Sortera och ta bort **using**-direktiv som inte längre används.
     using System.Threading.Tasks;
     ```
     
-    &#x1F3F7;   U+1F3F7
+    &#x1F3F7; `using`
 
 1. Returnera inte null  
 Returnera instansierade objekt framför null i metoder. Var noga att kontrollera objekt som ändå kan vara null.
@@ -268,6 +268,7 @@ Returnera instansierade objekt framför null i metoder. Var noga att kontrollera
     * [My takeaways from “Clean Code” -> Don’t Pass Null](https://medium.com/@webprolific/my-takeaways-from-clean-code-a70ca8382884)
     * [Is it Really Better to 'Return an Empty List Instead of null'? / Part 1](https://www.codeproject.com/Articles/794448/Is-it-Really-Better-to-Return-an-Empty-List-Instea), [Part 2](https://www.codeproject.com/Articles/797453/Is-it-Really-Better-to-Return-an-Empty-List-Inst), [Part 3](https://www.codeproject.com/Articles/820066/Is-it-Really-Better-to-Return-an-Empty-List-Inst), [Part 4](https://www.codeproject.com/Articles/834677/Is-it-Really-Better-to-Return-an-Empty-List-Inst)
 
+    &#x1F3F7; `null`
 1. Konsekvent kod  
 Deklarera typer på samma sätt genom hela lösningen. Använd inte både **Int32** och **int** eller **String** och **string**.
     
