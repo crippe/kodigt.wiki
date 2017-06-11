@@ -259,7 +259,7 @@ Sortera och ta bort **using**-direktiv som inte längre används.
     using System.Threading.Tasks;
     ```
     
-    &#xF3F7;   U+1F3F7
+    &#x1F3F7;   U+1F3F7
 
 1. Returnera inte null  
 Returnera instansierade objekt framför null i metoder. Var noga att kontrollera objekt som ändå kan vara null.
