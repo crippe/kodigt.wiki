@@ -294,6 +294,7 @@ Deklarera typer på samma sätt genom hela lösningen. Använd inte både **Int3
         string address = "Kommendörsgatan 34";
     }
     ```
+    &#x1F3F7; `string` `int`
 1. Använd using-block  
 Använd using-block för **IDisposable** objekt.
 
@@ -319,8 +320,9 @@ Använd using-block för **IDisposable** objekt.
         var gdiCharSet = arialFont.GdiCharSet;
     } 
     ```
-    * [ using Statement (C# Reference)](https://msdn.microsoft.com/en-us/library/yh598w02.aspx)
+    * [using Statement (C# Reference)](https://msdn.microsoft.com/en-us/library/yh598w02.aspx)
 
+    &#x1F3F7; `IDisposable`
 1. Exceptions  
 Använd **try**-**catch** och **finally** där du vet att det finns risk att undantag uppstår och du vet att du kan göra något åt det. Undvik det annars.
 
@@ -374,7 +376,8 @@ Använd **try**-**catch** och **finally** där du vet att det finns risk att und
     * [Throw Often, Catch Rarely](https://helloacm.com/throw-often-catch-rarely/)
     * [C# Exception Handling Best Practices](https://stackify.com/csharp-exception-handling-best-practices/)
     * [Custom exception types](http://enterprisecraftsmanship.com/2016/12/08/custom-exception-types/)
- 
+
+     &#x1F3F7; `Exception` `try` `catch` `finally`
 1. Lägga ihop strängar  
 Det finns flera sätt att sätta ihop strängar. Här är några tumregler:
     1. Sex eller färre strängar: använd "**+**", string interpolation eller **string.Format**.
