@@ -111,23 +111,28 @@ Sträva efter att ordna medlemmar i en fil enligt StyleCop regel [SA1201: Elemen
     1. Sortera medlemmar i klasser i bokstavsordning.
 
 1. Klasser läggs i separata filer  
-Se vidare i: [SA1402: FileMayOnlyContainASingleClass](http://stylecop.soyuz5.com/SA1402.html)
+
+    * [SA1402: FileMayOnlyContainASingleClass](http://stylecop.soyuz5.com/SA1402.html)
 
 1. Indrag  
 Använd fyra (4) mellanslag istället för tabb i filer.  
-    Se vidare i: [SA1027: TabsMustNotBeUsed](http://stylecop.soyuz5.com/SA1027.html)
+    
+    * [SA1027: TabsMustNotBeUsed](http://stylecop.soyuz5.com/SA1027.html)
 
 1. Tomrader mellan element  
 Ha alltid en tomrad mellan element. Det gäller såväl mellan metoder som kodblock. Ett block kan vara ett **if**-uttryck eller **foreach** osv.  
-    Se vidare i: [SA1516: ElementsMustBeSeparatedByBlankLine](http://stylecop.soyuz5.com/SA1516.html)
+    
+    * [SA1516: ElementsMustBeSeparatedByBlankLine](http://stylecop.soyuz5.com/SA1516.html)
 
 1. Flera tomrader  
 Undvik flera tomrader på rad.  
-    Se vidare i: [SA1507: CodeMustNotContainMultipleBlankLinesInARow](http://stylecop.soyuz5.com/SA1507.html)
+    
+    * [SA1507: CodeMustNotContainMultipleBlankLinesInARow](http://stylecop.soyuz5.com/SA1507.html)
  
 1. Regioner  
 Undvik att använda regioner.  
-    Se vidare i: [SA1124: DoNotUseRegions](http://stylecop.soyuz5.com/SA1124.html)
+
+    * [SA1124: DoNotUseRegions](http://stylecop.soyuz5.com/SA1124.html)
     * [C# regions is a design smell](http://enterprisecraftsmanship.com/2015/12/08/c-regions-is-a-design-smell/) 
 
 1. Beräkning och kontroll  
