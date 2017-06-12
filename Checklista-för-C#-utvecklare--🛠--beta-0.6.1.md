@@ -57,40 +57,27 @@ Om inget annat sägs eller andra teamöverenskommelser finns, följ Microsofts n
 1. Namn på olika typer  
     Namnge typer enligt nedan.
 
-    Språkelement&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Format&nbsp;&nbsp;&nbsp;&nbsp;|Exempel
-    --------------------|----------|:-----------
-    Class, Struct|Pascal|`AppDomain`
-    Interface | Pascal | `IBusinessService`
-    Enumeration type | Pascal | `ErrorLevel` |
-    Enumeration values | Pascal | `FatalError` |
-    Event | Pascal | `Click` |
-    Private field | Camel | `listItem` |
-    Protected field | Pascal | `MainPanel` |
-    Constant field | Pascal | `MaximumItems` |
-    Constant Local variable | Camel | `maximumItems` |
-    Read-only static field | Pascal | `RedValue` |
-    Local Variable | Camel | `listOfValues` |
-    Method | Pascal | `ToString` |
-    Namespace | Pascal | `System.Drawing` |
-    Parameter | Camel | `typeName` |
-    Type Parameter | Pascal | `TView` |
-    Property | Pascal | `BackColor` |
+    | Språkelement                                    | Format                        | Exempel | StyleCop-regler |
+    |-------------------------                        |------------                   |--------------------|--------------------------------------------------------------------------------|
+    | Class, Struct | Pascal | `AppDomain` |  |
+    | Interface | Pascal | `IBusinessService` | [SA1302: InterfaceNamesMustBeginWithI](http://stylecop.soyuz5.com/SA1302.html) |
+    | Enumeration type | Pascal | `ErrorLevel` |  |
+    | Enumeration values | Pascal | `FatalError` |  |
+    | Event | Pascal | `Click` |  |
+    | Private field | Camel | `listItem` | [SA1306: FieldNamesMustBeginWithLowerCaseLetter](http://stylecop.soyuz5.com/SA1306.html)<br>[SA1310: FieldNamesMustNotContainUnderscore](http://stylecop.soyuz5.com/SA1310.html)<br>[SA1309: FieldNamesMustNotBeginWithUnderscore](http://stylecop.soyuz5.com/SA1309.html)<br>[SA1305: FieldNamesMustNotUseHungarianNotation](http://stylecop.soyuz5.com/SA1305.html) |
+    | Protected field | Pascal | `MainPanel` | [SA1307: AccessibleFieldsMustBeginWithUpperCaseLetter](http://stylecop.soyuz5.com/SA1307.html) |
+    | Constant field | Pascal | `MaximumItems` | [SA1303: ConstFieldNamesMustBeginWithUpperCaseLetter](http://stylecop.soyuz5.com/SA1303.html) |
+    | Constant Local variable | Camel | `maximumItems` |  |
+    | Read-only static field | Pascal | `RedValue` | [SA1304: NonPrivateReadonlyFieldsMustBeginWithUpperCaseLetter](http://stylecop.soyuz5.com/SA1304.html) |
+    | Local Variable | Camel | `listOfValues` | [SA1308: VariableNamesMustNotBePrefixed](http://stylecop.soyuz5.com/SA1308.html) |
+    | Method | Pascal | `ToString` |  |
+    | Namespace | Pascal | `System.Drawing` |  |
+    | Parameter | Camel | `typeName` |  |
+    | Type Parameter | Pascal | `TView` |  |
+    | Property | Pascal | `BackColor` |  |
 
     I ReSharper är det definierat på detta sätt som standard:  
     ![ReSharper Naming Style](https://github.com/crippe/kodigt/blob/master/wiki/images/resharper-naming-style.png?raw=true)
-
-1. StyleCop-regler för namngivning  
-Här är är de StyleCop-regler som finns för namngivning av medlemmar, typer och variabler:
-    * [SA1301: ElementMustBeginWithLowerCaseLetter](http://stylecop.soyuz5.com/SA1301.html)
-    * [SA1302: InterfaceNamesMustBeginWithI](http://stylecop.soyuz5.com/SA1302.html)
-    * [SA1303: ConstFieldNamesMustBeginWithUpperCaseLetter](http://stylecop.soyuz5.com/SA1303.html)
-    * [SA1304: NonPrivateReadonlyFieldsMustBeginWithUpperCaseLetter](http://stylecop.soyuz5.com/SA1304.html)
-    * [SA1305: FieldNamesMustNotUseHungarianNotation](http://stylecop.soyuz5.com/SA1305.html)
-    * [SA1306: FieldNamesMustBeginWithLowerCaseLetter](http://stylecop.soyuz5.com/SA1306.html)
-    * [SA1307: AccessibleFieldsMustBeginWithUpperCaseLetter](http://stylecop.soyuz5.com/SA1307.html)
-    * [SA1308: VariableNamesMustNotBePrefixed](http://stylecop.soyuz5.com/SA1308.html)
-    * [SA1309: FieldNamesMustNotBeginWithUnderscore](http://stylecop.soyuz5.com/SA1309.html)
-    * [SA1310: FieldNamesMustNotContainUnderscore](http://stylecop.soyuz5.com/SA1310.html)
 
 Referenser:
 * [Naming Guidelines](http://www.dofactory.com/reference/csharp-coding-standards)
