@@ -318,7 +318,7 @@ Använd using-block för **IDisposable** objekt.
     ```
     * [using Statement (C# Reference)](https://msdn.microsoft.com/en-us/library/yh598w02.aspx)
 
-    &#x1F3F7; `IDisposable` ùsing` 
+    &#x1F3F7; `IDisposable` `using` 
 1. Exceptions  
 Använd **try**-**catch** och **finally** där du vet att det finns risk att undantag uppstår och du vet att du kan göra något åt det. Undvik det annars.
 
