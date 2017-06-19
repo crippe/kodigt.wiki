@@ -157,7 +157,7 @@ I möjligaste mån, undvik att skriva kommentarer. Lägg istället energi på at
     * [Comments in Clean Code? Think Documentation](http://www.daedtech.com/comments-clean-code-think-documentation/)
     * [Don’t document your code. Code your documentation.](https://dev.to/raddikx/dont-document-your-code-code-your-documentation)
 
-    **Undantag till denna rekommendationen:**
+    **Undantag till denna rekommendation:**
 1. Märkning av kod som behöver förändras med "TODO".  
 TODO-kommentarer skrivs enligt mönstret:  
     **[//][mellanslag][TODO:][mellanslag][Text som börjar med stor bokstav och slutar med punkt.]** 
