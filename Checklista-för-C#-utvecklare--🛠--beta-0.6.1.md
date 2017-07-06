@@ -413,6 +413,7 @@ Det finns flera sätt att sätta ihop strängar. Här är några tumregler:
     * [Adventures in Benchmarking - Memory Allocations](http://mattwarren.org/2016/02/17/adventures-in-benchmarking-memory-allocations/)
     * [String concatenation behind the scenes, part one](https://ericlippert.com/2013/06/17/string-concatenation-behind-the-scenes-part-one/), [part two](https://ericlippert.com/2013/06/24/string-concatenation-behind-the-scenes-part-two/)
     * [Most efficient way to concatenate strings?](http://stackoverflow.com/questions/21078/most-efficient-way-to-concatenate-strings)
+    * [The Difference Between String and StringBuilder in C#](https://www.codeproject.com/Articles/1194964/The-Difference-Between-String-and-StringBuilder-in)
 
     &#x1F3F7; `string.Format` `String interpolation` `string.Concat` `StringBuilder`
 1. Magiska strängar  
