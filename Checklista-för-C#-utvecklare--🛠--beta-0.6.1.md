@@ -151,16 +151,24 @@ Sträva efter att ha en tomrad innan det sista retur-uttrycket i metoder, det g�
     // Placeholder.
     ```
 #### Storlekar och antal
-1. Metoder och många parametrar  
+1. Klasser    
+....
+
+    * [In C# how many lines before a class should be consider to be refactored?](https://stackoverflow.com/questions/849557/in-c-sharp-how-many-lines-before-a-class-should-be-consider-to-be-refactored)
+    * [How to split code into components… big classes? small classes?](https://stackoverflow.com/questions/1046367/how-to-split-code-into-components-big-classes-small-classes)
+    * [.net max class size](https://stackoverflow.com/questions/14437321/net-max-class-size)
+
+1. Metoder  
+Undvik metoder som är längre än 15-20 rader. Men, det är bara ett riktmärke. Det kan finnas skäl till att en metod är längre än så. 
+
+    * [How long should a single method be?](http://enterprisecraftsmanship.com/2017/01/19/how-long-should-a-single-method-be/)
+
+1. Parametrar  
 Antal parametrar i metodsignaturer bör vara runt fyra (4). Om det blir fler, skapa en s.k. "wrapper"-klass istället som används som parameter. Använd konstruktorn i wrapper-klassen framför att objektinitialisera den.
 
     * [How many parameters are too many?](http://stackoverflow.com/questions/174968/how-many-parameters-are-too-many)
     * [How many parameters in C# method are acceptable?](http://stackoverflow.com/questions/12431932/how-many-parameters-in-c-sharp-method-are-acceptable)
 
-1. Undvik långa metoder  
-Undvik metoder som är längre än 15-20 rader. Men, det är bara ett riktmärke. Det kan finnas skäl till att en metod är längre än så. 
-
-    * [How long should a single method be?](http://enterprisecraftsmanship.com/2017/01/19/how-long-should-a-single-method-be/)
 
 ***
 ### Kommentarkonventioner
