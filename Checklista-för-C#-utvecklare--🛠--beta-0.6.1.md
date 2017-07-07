@@ -86,6 +86,8 @@ Referenser:
 ***
 ### Layoutkonventioner
 
+#### Generellt  
+
 1. Ordning i fil  
 Sträva efter att ordna medlemmar i en fil enligt StyleCop regel [SA1201: ElementsMustAppearInTheCorrectOrder](http://stylecop.soyuz5.com/SA1201.html).  
     
@@ -148,6 +150,18 @@ Sträva efter att ha en tomrad innan det sista retur-uttrycket i metoder, det g�
     ```csharp
     // Placeholder.
     ```
+#### Storlekar och antal
+1. Metoder och många parametrar  
+Antal parametrar i metodsignaturer bör vara runt fyra (4). Om det blir fler, skapa en s.k. "wrapper"-klass istället som används som parameter. Använd konstruktorn i wrapper-klassen framför att objektinitialisera den.
+
+    * [How many parameters are too many?](http://stackoverflow.com/questions/174968/how-many-parameters-are-too-many)
+    * [How many parameters in C# method are acceptable?](http://stackoverflow.com/questions/12431932/how-many-parameters-in-c-sharp-method-are-acceptable)
+
+1. Undvik långa metoder  
+Undvik metoder som är längre än 15-20 rader. Men, det är bara ett riktmärke. Det kan finnas skäl till att en metod är längre än så. 
+
+    * [How long should a single method be?](http://enterprisecraftsmanship.com/2017/01/19/how-long-should-a-single-method-be/)
+
 ***
 ### Kommentarkonventioner
 
@@ -890,12 +904,6 @@ Använd "named argument" för metoder där man inte har variabler/enums som man 
     * [Boolean parameters and code readability](https://www.codeproject.com/Articles/1182980/Boolean-parameters-and-code-readability)
 
     &#x1F3F7; `named argument` 
-1. Metoder och många parametrar  
-Antal parametrar i metodsignaturer bör vara runt fyra (4). Om det blir fler, skapa en s.k. "wrapper"-klass istället som används som parameter. Använd konstruktorn i wrapper-klassen framför att objektinitialisera den.
-
-    * [How many parameters are too many?](http://stackoverflow.com/questions/174968/how-many-parameters-are-too-many)
-    * [How many parameters in C# method are acceptable?](http://stackoverflow.com/questions/12431932/how-many-parameters-in-c-sharp-method-are-acceptable)
- 
 1. Använd Elvis-operatorn  
 Använd **?.** för att hålla nere antal rader i metoder.
 
@@ -967,10 +975,6 @@ Undvik att ha komplicerade uttryck i retursatser. Sträva efter att returnera en
         return contentResult;
     }
     ```
-
-1. Undvik långa metoder  
-Undvik metoder som är längre än 15-20 rader. Men, det är bara ett riktmärke. Det kan finnas skäl till att en metod är längre än så.
-Se vidare här: [How long should a single method be?](http://enterprisecraftsmanship.com/2017/01/19/how-long-should-a-single-method-be/)
 
 1. Refaktorera klasser  
 Dela upp klasser när de bryter mot SRP (Single Responsibility Principle). En klass ska ha ett ansvar och syfte.
