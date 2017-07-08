@@ -58,7 +58,10 @@ Om inget annat sägs eller andra teamöverenskommelser finns, följ Microsofts n
 Alla medlemmar, parametrar och variabler bör namnges med ord från engelska språket.  
 
 1. Domänspråk är undantag till engelska  
-Använd ord och fraser från din domän och namn som är specifika för aktuellt företag eller branch. Finns det en produkt som heter `Familjeabonnemang`, behåll det. Döp inte om det till `FamilySubscription` eller liknande.
+Använd ord och fraser från din domän och namn som är specifika för aktuellt företag eller branch. Finns det en produkt som heter `Familjeabonnemang`, behåll det. Döp inte om det till `FamilySubscription` eller liknande. Det här är otroligt viktig i kedjor som: beslutsfattare/intressent <-> produktägare <-> projektledare <-> scrummaster <-> interaktionsdesigner <-> copywriter <-> redaktör <-> api-utvecklare <-> kientutvecklare <-> backendutvecklare
+
+    * [Ubiquitous Language](https://martinfowler.com/bliki/UbiquitousLanguage.html)
+    * [Ubiquitous language without domain-driven design](https://mikealdo.github.io/2016/04/15/Ubiquitous-language-without-domain-driven-design.html)
 
 1. Grammatiskt rätt  
 Välj namn som är lätta att läsa och grammatiskt korrekt. Föredra exempelvis `HorizontalAlignment` framför `AlignmentHorizontal`.
