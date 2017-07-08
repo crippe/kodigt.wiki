@@ -109,7 +109,7 @@ Namnge medlemmar på liknande sätt som medlemmar i .NET Framework-klasser. Om d
 
 1. Egenskapsnamn  
     * Namnge egenskaper med substantiv, substantivfraser eller ibland adjektiva fraser. 
-    * Benämn booleska egenskaper med jakande fraser. T.ex. `CanSearch` istället för `CantSearch`.
+    * Benämn booleska egenskaper med jakande fraser, exemeplvis `CanSearch` istället för `CantSearch`.
     * Använd prefix som `Is`, `Has`, `Can` och `Allows` för booleska egenskaper. Exempel: `IsVisible`, `HasChildren` och `CanExecute`.
 
 1. Metodnamn  
