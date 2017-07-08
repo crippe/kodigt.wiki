@@ -152,7 +152,7 @@ Sträva efter att ha en tomrad innan det sista retur-uttrycket i metoder, det g�
     ```
 #### Storlekar och antal
 1. Klasser    
-....
+Försök hålla klasser så små som möjligt. Använd "Single Responsibility Principal" för att avgöra storleken. Principen säger att varje objekt ska ett ansvar och att ansvaret bör vara helt inkapslat i klassen.
 
     * [In C# how many lines before a class should be consider to be refactored?](https://stackoverflow.com/questions/849557/in-c-sharp-how-many-lines-before-a-class-should-be-consider-to-be-refactored)
     * [How to split code into components… big classes? small classes?](https://stackoverflow.com/questions/1046367/how-to-split-code-into-components-big-classes-small-classes)
