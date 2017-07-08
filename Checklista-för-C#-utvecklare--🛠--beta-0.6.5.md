@@ -123,9 +123,12 @@ Använd produktnamn, teknikbenämningar, lager, verb och funktioner i namnrymder
     Undvik namn på typer i namnrymder, exempelvis en klass med namnet `Order`. Men ett substantiv i pluralform är vanligt, såsom `Collections` och `Helpers`.
 
 1. Händelsenamn  
-Namnge händelser med verb eller verbfraser. Till exempel: `Click`, `Deleted`, `Closing`, `Minimizing` och `Arriving`.
+Namnge händelser med verb eller verbfraser. Till exempel: `Click`, `Deleted`, `Closing`, `Minimizing` och `Arriving`. Använd `-ing` och `-ed` för att uttrycka före och efter en händelse.
 
-    Använd -ing och -ed för att uttrycka före och efter händelse....
+    Anta att du vill definiera händelser relaterade till radering av ett objekt. Undvik att definiera `Deleting` och `Deleted` händelser som `StartDelete` och `EndDelete`. Namnge dessa som:
+    * `Deleting`: Händer straxt före objektet blir raderat.
+    * `Delete`: Händer när objektet behöver raderas av händelsehanteraren.
+    * `Deleted`: Händer när objektet redan är raderat.
 
 1. Pascal- eller Camel format  
     Namnge typer enligt nedan.
