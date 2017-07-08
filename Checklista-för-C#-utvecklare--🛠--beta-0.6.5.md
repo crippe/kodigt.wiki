@@ -130,6 +130,8 @@ Namnge händelser med verb eller verbfraser. Till exempel: `Click`, `Deleted`, `
     * `Delete`: Händer när objektet behöver raderas av händelsehanteraren.
     * `Deleted`: Händer när objektet redan är raderat.
 
+    Det är god praxis att ha `On` som prefix i metoder som handskas med händelser. Till exempel kan en metod som hanterar `Closing` namnges som `OnClosing`.
+
 1. Pascal- eller Camel format  
     Namnge typer enligt nedan.
 
