@@ -115,12 +115,17 @@ Namnge metoder med verb eller verb-objekt par. Exempel `Show` respektive `ShowDi
 
     Inkludera inte `And` i namnet på en metod. Det innebär att metoden gör mer än en sak och bryter mot "single responsibility principle”.
 
-1. Namnrymder  
+1. Namnge namnrymder  
 Använd produktnamn, teknikbenämningar, lager, verb och funktioner i namnrymder. Överväg att använda företagsnamn då uppköp och fusioner händer. 
 
     Undvik namn på typer i namnrymder, exempelvis en klass med namnet `Order`. Men ett substantiv i pluralform är vanligt, såsom `Collections` och `Helpers`.
 
-1. Namn på olika typer  
+1. Händelsenamn  
+Namnge händelser med verb eller verbfraser. Till exempel: `Click`, `Deleted`, `Closing`, `Minimizing` och `Arriving`.
+
+    Använd -ing och -ed för att uttrycka före och efter händelse....
+
+1. Pascal- eller Camel format  
     Namnge typer enligt nedan.
 
     | Språkelement                                    | Format                        | Exempel | StyleCop-regler |
