@@ -70,10 +70,13 @@ Undvik att använda nyckelord från språk i lösningen. Använd exempelvis inte
 Några exempel:
     * Använd inte `_` som prefix för privata fält. 
     * Använd inte `g_` eller `s_` för att skilja på statiska och icke statiska fält.
-    * Använd inte typnamn (eller förkortning av det) i variabler, exempelvis `strAge`.
+    * Använd inte typnamn (eller förkortning av det) som prefix, exempelvis `strAge`.
 
 1. Undvik förkortningar  
 Exempel: använd `OnButtonClick` framför `OnBtnClick`. Undvik också variabler med enskilda tecken som i och q. Använd `index` respektive `query` istället. Undantaget till regeln kan vara välkända förkortningar som är allmänt accepterade eller välkända i domänen. `UI` framför `UserInterface` är ett exempel.
+
+1. Ange inte typer i namn
+Namnge medlemmar, parametrar eller variabler efter dess betydelse och inte efter vilken typ det är. Exempel: `GetLength` är ett bättre namn än `GetInt`. Använd inte `Enum`, `Class` eller `Struct` i namn.
 
 1. Namn på olika typer  
     Namnge typer enligt nedan.
