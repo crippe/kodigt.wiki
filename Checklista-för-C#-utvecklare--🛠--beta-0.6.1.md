@@ -79,20 +79,21 @@ Exempel: använd `OnButtonClick` framför `OnBtnClick`. Undvik också variabler 
 Namnge medlemmar, parametrar eller variabler efter dess betydelse och inte efter vilken typ det är. Exempel: `GetLength` är ett bättre namn än `GetInt`. Använd inte `Enum`, `Class` eller `Struct` i namn.
 
 1. Upprepa inte klassnamn i medlemmar  
+
     &#x274C; UNDVIK:
     ```csharp
     class Employee
     {
-	Employee GetEmployee() {}
-	DeleteEmployee() {}
+        Employee GetEmployee() {}
+        DeleteEmployee() {}
     }
     ```
     &#x2705; GÖR SÅ HÄR:
     ```csharp
     class Employee
     {
-	Employee Get() {}
-	Delete() {}
+        Employee Get() {}
+        Delete() {}
     }
     ```
 
