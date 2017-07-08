@@ -110,6 +110,16 @@ Namnge medlemmar på liknande sätt som medlemmar i .NET Framework-klasser. Om d
     * Benämn booleska egenskaper med jakande fraser. T.ex. `CanSearch` istället för `CantSearch`.
     * Använd prefix som `Is`, `Has`, `Can` och `Allows` för booleska egenskaper. Exempel: `IsVisible`, `HasChildren` och `CanExecute`.
 
+1. Metodnamn  
+Namnge metoder med verb eller verb-objekt par. Exempel `Show` respektive `ShowDialog`. Ett bra namn bör ge en antydan om **vad** en medlem gör, och om möjligt, **varför**.
+
+    Inkludera inte `And` i namnet på en metod. Det innebär att metoden gör mer än en sak och bryter mot "single responsibility principle”.
+
+1. Namnrymder  
+Använd produktnamn, teknikbenämningar, lager, verb och funktioner i namnrymder. Överväg att använda företagsnamn då uppköp och fusioner händer. 
+
+    Undvik namn på typer i namnrymder. Men ett substantiv i pluralform är vanligt, såsom `Collections` och `Helpers`.
+
 1. Namn på olika typer  
     Namnge typer enligt nedan.
 
