@@ -75,8 +75,26 @@ Några exempel:
 1. Undvik förkortningar  
 Exempel: använd `OnButtonClick` framför `OnBtnClick`. Undvik också variabler med enskilda tecken som i och q. Använd `index` respektive `query` istället. Undantaget till regeln kan vara välkända förkortningar som är allmänt accepterade eller välkända i domänen. `UI` framför `UserInterface` är ett exempel.
 
-1. Ange inte typer i namn
+1. Ange inte typer i namn  
 Namnge medlemmar, parametrar eller variabler efter dess betydelse och inte efter vilken typ det är. Exempel: `GetLength` är ett bättre namn än `GetInt`. Använd inte `Enum`, `Class` eller `Struct` i namn.
+
+1. Upprepa inte klassnamn i medlemmar 
+    &#x274C; UNDVIK:
+    ```csharp
+    class Employee
+    {
+	Employee GetEmployee() {}
+	DeleteEmployee() {}
+    }
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    class Employee
+    {
+	Employee Get() {}
+	Delete() {}
+    }
+    ```
 
 1. Namn på olika typer  
     Namnge typer enligt nedan.
