@@ -64,13 +64,16 @@ Använd ord och fraser från din domän och namn som är specifika för aktuellt
 Välj namn som är lätta att läsa och grammatiskt korrekt. Föredra exempelvis `HorizontalAlignment` framför `AlignmentHorizontal`.
 
 1. Använd inte ord från programmeringsspråk  
-Undvik att använda nyckelord från språk i lösningen.
+Undvik att använda nyckelord från språk i lösningen. Använd exempelvis inte `Interface` som en variabel.
 
 1. Använd inte prefix för fält  
 Några exempel:
     * Använd inte `_` som prefix för privata fält. 
     * Använd inte `g_` eller `s_` för att skilja på statiska och icke statiska fält.
     * Använd inte typnamn (eller förkortning av det) i variabler, exempelvis `strAge`.
+
+1. Undvik förkortningar 
+Exempel: använda `OnButtonClick` framför `OnBtnClick`. Undvik också variabler med enskilda tecken som i och q. Använd `index` respektive `query`.
 
 1. Namn på olika typer  
     Namnge typer enligt nedan.
