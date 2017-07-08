@@ -1069,9 +1069,6 @@ Undvik att ha komplicerade uttryck i retursatser. Sträva efter att returnera en
     }
     ```
 
-1. Refaktorera klasser  
-Dela upp klasser när de bryter mot SRP (Single Responsibility Principle). En klass ska ha ett ansvar och syfte.
-
 1. Undvik att förändra parametervärden   
 Undvik att förändra parametrar som skickas in i metoder. Och om det är oundvikligt, använd metodnamn som börjar på Populate, Set etc.
 
