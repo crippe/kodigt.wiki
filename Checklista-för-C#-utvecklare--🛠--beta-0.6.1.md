@@ -73,7 +73,7 @@ Några exempel:
     * Använd inte typnamn (eller förkortning av det) i variabler, exempelvis `strAge`.
 
 1. Undvik förkortningar  
-Exempel: använda `OnButtonClick` framför `OnBtnClick`. Undvik också variabler med enskilda tecken som i och q. Använd `index` respektive `query`.
+Exempel: använd `OnButtonClick` framför `OnBtnClick`. Undvik också variabler med enskilda tecken som i och q. Använd `index` respektive `query` istället. Undantaget till regeln kan vara välkända förkortningar som är allmänt accepterade eller välkända i domänen. `UI` framför `UserInterface` är ett exempel.
 
 1. Namn på olika typer  
     Namnge typer enligt nedan.
