@@ -72,7 +72,7 @@ Några exempel:
     * Använd inte `g_` eller `s_` för att skilja på statiska och icke statiska fält.
     * Använd inte typnamn (eller förkortning av det) i variabler, exempelvis `strAge`.
 
-1. Undvik förkortningar 
+1. Undvik förkortningar  
 Exempel: använda `OnButtonClick` framför `OnBtnClick`. Undvik också variabler med enskilda tecken som i och q. Använd `index` respektive `query`.
 
 1. Namn på olika typer  
