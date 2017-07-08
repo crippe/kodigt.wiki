@@ -58,9 +58,11 @@ Om inget annat sägs eller andra teamöverenskommelser finns, följ Microsofts n
 Alla medlemmar, parametrar och variabler bör namnges med ord från engelska språket.  
 
 1. Domänspråk är undantag till engelska  
-Använd ord och fraser från din domän och namn som är specifika för aktuellt företag eller branch. Finns det en produkt som heter `Familjeabonnemang`, behåll det. Döp inte om det till `FamilySubscription` eller liknande.
+Använd ord och fraser från din domän och namn som är specifika för aktuellt företag eller branch. Finns det en entitet som heter `Konto` som kommer från ett backofficesystem, behåll det. Döp det inte till `Account`. Det underlättar när ytterligare en kontohanterare implementeras där namngivningen av objekt faktiskt är `Account`. Om det finns en framtagen domänspråksdokumentation i företaget, följ den framför allt annat.
 
-    Gemensamt domänspråk är viktigt i kedjor som: beslutsfattare/intressent <-> produktägare <-> projektledare <-> scrummaster <-> interaktionsdesigner <-> copywriter <-> redaktör <-> api-utvecklare <-> kientutvecklare <-> backendutvecklare.
+    Gemensamt domänspråk är viktigt i kedjor som: beslutsfattare/intressent <-> affärsanalytiker <-> produktägare <-> projektledare <-> scrummaster <-> interaktionsdesigner <-> copywriter <-> redaktör <-> api-utvecklare <-> kientutvecklare <-> backendutvecklare.
+
+    Det är oundvikligt att begrepp tas bort eller ändrar betydelse i delar av systemkedjan. Då är kommentarer i kod att rekommendera. Beskriv vad det hette tidigare och möjligen lite bakgrund - då blir det enkelt att söka/hitta i koden.
 
     * [Ubiquitous Language](https://martinfowler.com/bliki/UbiquitousLanguage.html)
     * [Ubiquitous language without domain-driven design](https://mikealdo.github.io/2016/04/15/Ubiquitous-language-without-domain-driven-design.html)
