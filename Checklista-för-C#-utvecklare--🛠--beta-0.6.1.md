@@ -58,7 +58,7 @@ Om inget annat sägs eller andra teamöverenskommelser finns, följ Microsofts n
 Alla medlemmar, parametrar och variabler bör namnges med ord från engelska språket.  
 
 1. Domänspråk är undantag till engelska  
-Använd ord och fraser från din domän och namn som är specifika för aktuellt företag eller branch. Finns det en produkt som heter `Familjeabonnemang`, behåll det. Döp inte om det till `FamilySubscription` eller liknande. 
+Använd ord och fraser från din domän och namn som är specifika för aktuellt företag eller branch. Finns det en produkt som heter `Familjeabonnemang`, behåll det. Döp inte om det till `FamilySubscription` eller liknande.    
 
 Det här är viktig i kedjor som: beslutsfattare/intressent <-> produktägare <-> projektledare <-> scrummaster <-> interaktionsdesigner <-> copywriter <-> redaktör <-> api-utvecklare <-> kientutvecklare <-> backendutvecklare. Alla dessa behöver tala samma språk.
 
