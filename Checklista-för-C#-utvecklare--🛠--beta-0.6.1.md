@@ -118,7 +118,7 @@ Namnge metoder med verb eller verb-objekt par. Exempel `Show` respektive `ShowDi
 1. Namnrymder  
 Använd produktnamn, teknikbenämningar, lager, verb och funktioner i namnrymder. Överväg att använda företagsnamn då uppköp och fusioner händer. 
 
-    Undvik namn på typer i namnrymder. Men ett substantiv i pluralform är vanligt, såsom `Collections` och `Helpers`.
+    Undvik namn på typer i namnrymder, exempelvis en klass med namnet `Order`. Men ett substantiv i pluralform är vanligt, såsom `Collections` och `Helpers`.
 
 1. Namn på olika typer  
     Namnge typer enligt nedan.
