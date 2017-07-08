@@ -62,7 +62,7 @@ Använd ord, fraser och termer från företagets domän eller vad som är allmä
 
     Gemensamt domänspråk är viktigt i kedjor som: `beslutsfattare/intressent <-> affärsanalytiker <-> produktägare <-> projektledare <-> scrummaster <-> interaktionsdesigner <-> copywriter <-> redaktör <-> kundtjänst <-> kientutvecklare <-> backendutvecklare <-> api-utvecklare`. 
 
-    Det är oundvikligt att begrepp tas bort eller ändrar betydelse i delar av systemkedjan. Då är kommentarer i kod att rekommendera. Beskriv vad det hette tidigare och möjligen lite bakgrund - då blir det enkelt att söka/hitta i koden.
+    Det är oundvikligt att begrepp tas bort eller ändrar betydelse i delar av systemkedjan. Då är kommentarer i kod att rekommendera. Beskriv vad det hette tidigare och möjligen lite bakgrund, då blir det enkelt att söka/hitta och förstå koden.
 
     * [Ubiquitous Language](https://martinfowler.com/bliki/UbiquitousLanguage.html)
     * [Ubiquitous language without domain-driven design](https://mikealdo.github.io/2016/04/15/Ubiquitous-language-without-domain-driven-design.html)
