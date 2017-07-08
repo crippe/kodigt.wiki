@@ -115,7 +115,7 @@ Namnge medlemmar på liknande sätt som medlemmar i .NET Framework-klasser. Om d
 1. Metodnamn  
 Namnge metoder med verb eller verb-objekt par. Exempel `Show` respektive `ShowDialog`. Ett bra namn bör ge en antydan om **vad** en medlem gör, och om möjligt, **varför**.
 
-    Inkludera inte `And` i namnet på en metod. Det innebär att metoden gör mer än en sak och bryter mot "single responsibility principle”.
+    Inkludera inte `And` i namnet på en metod. Det innebär att metoden gör mer än en sak och det bryter mot "single responsibility principle”.
 
     En generell konvention för metoder som returnerar `Task` eller `Task<Result>` är att namnge dem med suffixet `Async` alternativt `TaskAsync`. 
 
