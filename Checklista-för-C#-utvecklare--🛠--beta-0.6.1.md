@@ -105,6 +105,11 @@ Namnge medlemmar, parametrar eller variabler efter dess betydelse och inte efter
 1. Namnge som i .NET Framework  
 Namnge medlemmar på liknande sätt som medlemmar i .NET Framework-klasser. Om du exempelvis definierar en klass som ska bete sig som en samling, lägg till medlemmar som `Add`, `Remove` och `Count` framför `AddItem`, `Delete` eller `NumberOfItems`.
 
+1. Egenskapsnamn  
+    * Namnge egenskaper med substantiv, substantivfraser eller ibland adjektiva fraser. 
+    * Benämn booleska egenskaper med jakande fraser. T.ex. `CanSearch` istället för `CantSearch`.
+    * Använd prefix som `Is`, `Has`, `Can` och `Allows` för booleska egenskaper. Exempel: `IsVisible`, `HasChildren` och `CanExecute`.
+
 1. Namn på olika typer  
     Namnge typer enligt nedan.
 
