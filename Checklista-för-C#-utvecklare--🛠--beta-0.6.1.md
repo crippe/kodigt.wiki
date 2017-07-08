@@ -66,6 +66,12 @@ Välj namn som är lätta att läsa och grammatiskt korrekt. Föredra exempelvis
 1. Använd inte ord från programmeringsspråk  
 Undvik att använda nyckelord från språk i lösningen.
 
+1. Använd inte prefix för fält  
+Några exempel:
+    * Använd inte `_` som prefix för privata fält. 
+    * Använd inte `g_` eller `s_` för att skilja på statiska och icke statiska fält.
+    * Använd inte typnamn (eller förkortning av det) i variabler, exempelvis `strAge`.
+
 1. Namn på olika typer  
     Namnge typer enligt nedan.
 
