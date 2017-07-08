@@ -117,6 +117,8 @@ Namnge metoder med verb eller verb-objekt par. Exempel `Show` respektive `ShowDi
 
     Inkludera inte `And` i namnet på en metod. Det innebär att metoden gör mer än en sak och bryter mot "single responsibility principle”.
 
+    En generell konvention för metoder som returnerar `Task` eller `Task<Result>` är att namnge dem med suffixet `Async` alternativt `TaskAsync`. 
+
 1. Namnge namnrymder  
 Använd produktnamn, teknikbenämningar, lager, verb och funktioner i namnrymder. Överväg att använda företagsnamn då uppköp och fusioner händer. 
 
