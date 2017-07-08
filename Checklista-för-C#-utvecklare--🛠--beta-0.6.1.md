@@ -78,7 +78,7 @@ Exempel: använd `OnButtonClick` framför `OnBtnClick`. Undvik också variabler 
 1. Ange inte typer i namn  
 Namnge medlemmar, parametrar eller variabler efter dess betydelse och inte efter vilken typ det är. Exempel: `GetLength` är ett bättre namn än `GetInt`. Använd inte `Enum`, `Class` eller `Struct` i namn.
 
-1. Upprepa inte klassnamn i medlemmar 
+1. Upprepa inte klassnamn i medlemmar  
     &#x274C; UNDVIK:
     ```csharp
     class Employee
@@ -95,6 +95,9 @@ Namnge medlemmar, parametrar eller variabler efter dess betydelse och inte efter
 	Delete() {}
     }
     ```
+
+1. Namnge som i .NET Framework  
+Namnge medlemmar på liknande sätt som medlemmar i .NET Framework-klasser. Om du exempelvis definierar en klass som ska bete sig som en samling, lägg till medlemmar som `Add`, `Remove` och `Count` framför `AddItem`, `Delete` eller `NumberOfItems`.
 
 1. Namn på olika typer  
     Namnge typer enligt nedan.
