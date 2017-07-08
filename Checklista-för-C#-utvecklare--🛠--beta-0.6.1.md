@@ -54,6 +54,12 @@ Hur är denna artikel tänkt att fungera och användas? Vad är den och vad är 
 
 Om inget annat sägs eller andra teamöverenskommelser finns, följ Microsofts namngivning, dokumentation och guider. Harmonisera med .NET ramverket. För att backa upp det, och vara ännu mera precis, använd [StyleCop](https://github.com/StyleCop/StyleCop) som vägledning. 
 
+1. Använd engelska  
+Alla medlemmar, parametrar och variabler bör namnges med ord från Engelska språket.  
+
+1. Grammatiskt rätt  
+Välj namn som är lätta att läsa och grammatiskt korrekt. Föredra `HorizontalAlignment` framför `AlignmentHorizontal`.
+
 1. Namn på olika typer  
     Namnge typer enligt nedan.
 
@@ -78,6 +84,8 @@ Om inget annat sägs eller andra teamöverenskommelser finns, följ Microsofts n
 
     I ReSharper är det definierat på detta sätt som standard:  
     ![ReSharper Naming Style](https://github.com/crippe/kodigt/blob/master/wiki/images/resharper-naming-style.png?raw=true)
+
+
 
 Referenser:
 * [Naming Guidelines](http://www.dofactory.com/reference/csharp-coding-standards)
