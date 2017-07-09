@@ -471,6 +471,41 @@ Använd **try**-**catch** och **finally** där du vet att det finns risk att und
         return validationResult;
     }
     ```
+
+    Om du kastar vidare ett specifikt fångat undantag, kommer man bara att få reda på att felet uppstod i aktuell metod. Det ursprungliga felet kommer gå förlorat. Istället, använd endast `throw` i dessa lägen.
+
+    &#x274C; UNDVIK:
+    ```csharp
+    public void RunDataOperation()
+    {
+        try
+        {
+            Intialize();
+            ConnectDatabase();
+            Execute();
+        }
+        catch (Exception exception)
+        {
+            throw exception;
+        }
+    }
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    public void RunDataOperation()
+    {
+        try
+        {
+            Intialize();
+            ConnectDatabase();
+            Execute();
+        }
+        catch (Exception)
+        {
+            throw;
+        }
+    }
+    ```
     * [Best practices for exceptions](https://docs.microsoft.com/en-us/dotnet/articles/standard/exceptions#best-practices-for-exceptions)
     * [Exceptions and Exception Handling (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/ms173160.aspx)
     * [Design Guidelines for Exceptions](https://msdn.microsoft.com/en-us/library/ms229014(v=vs.110).aspx)
