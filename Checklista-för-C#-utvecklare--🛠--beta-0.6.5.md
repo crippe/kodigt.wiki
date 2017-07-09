@@ -198,13 +198,26 @@ Undvik flera tomrader på rad.
     
     * [SA1507: CodeMustNotContainMultipleBlankLinesInARow](http://stylecop.soyuz5.com/SA1507.html)
  
+1. En deklaration per rad  
+Undvik att deklarera flera variabler på en och samma rad.
+
+    &#x274C; UNDVIK:
+    ```csharp
+    int i = 2, j = 3;
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    int i = 2;
+    int j = 3;
+    ```
+
 1. Regioner  
 Undvik att använda regioner.  
 
     * [SA1124: DoNotUseRegions](http://stylecop.soyuz5.com/SA1124.html)
     * [C# regions is a design smell](http://enterprisecraftsmanship.com/2015/12/08/c-regions-is-a-design-smell/) 
 
-1. Beräkning och kontroll  
+1. Hämtning, beräkning och kontroll  
 Undvik tomrad mellan datahämtning eller beräkningar, och det villkorsuttryck som ska kontrollera resultatet.
 
     &#x274C; UNDVIK:
