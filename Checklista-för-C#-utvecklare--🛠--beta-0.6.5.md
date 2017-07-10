@@ -388,7 +388,7 @@ Returnera instansierade objekt framför null i metoder. Var noga att kontrollera
 
     &#x1F3F7; `null`
 1. Använd alias  
-Deklarera typer på samma sätt genom hela lösningen, dvs använd inbyggda alias. Använd inte både **Int32** och **int** eller **String** och **string**.
+Deklarera typer på samma sätt genom hela lösningen, dvs använd inbyggda alias. Använd inte både `Int32` och `int` eller `String` och `string`.
     
     &#x274C; UNDVIK:
     ```csharp
@@ -417,7 +417,7 @@ Deklarera typer på samma sätt genom hela lösningen, dvs använd inbyggda alia
 
     &#x1F3F7; `string` `int` `alias`
 1. Använd using-block  
-Använd using-block för **IDisposable** objekt.
+Använd using-block för `IDisposable` objekt.
 
     &#x274C; UNDVIK:
     ```csharp
@@ -445,11 +445,11 @@ Använd using-block för **IDisposable** objekt.
 
     &#x1F3F7; `IDisposable` `using` 
 1. Exceptions  
-Använd **try**-**catch** och **finally** där du vet att det finns risk att undantag uppstår och du vet att du kan göra något åt det. Undvik det annars.
+Använd `try`-`catch` och `finally` där du vet att det finns risk att undantag uppstår och du vet att du kan göra något åt det. Undvik det annars.
 
-    Ett exception är inte detsamma som ett fel. Om ett exception uppstår har något oväntat hänt. Ta en metod som under normala omständigheter alltid fungerar. Men om minnet tar slut kommer **OutOfMemoryException** att kastas vilket är ett exempel på något oväntat.
+    Ett exception är inte detsamma som ett fel. Om ett exception uppstår har något oväntat hänt. Ta en metod som under normala omständigheter alltid fungerar. Men om minnet tar slut kommer `OutOfMemoryException` att kastas vilket är ett exempel på något oväntat.
 
-    Undvik att använda den generella **Exception**-klassen, skapa istället en egen som ärver från ApplicationException. Avsluta alltid egna klasser med ordet Exception (**public UserNotFoundException: Exception {}**).
+    Undvik att använda den generella `Exception`-klassen, skapa istället en egen som ärver från ApplicationException. Avsluta alltid egna klasser med ordet Exception (`public UserNotFoundException: Exception {}`).
 
     &#x274C; UNDVIK:
     ```csharp
@@ -536,9 +536,9 @@ Använd **try**-**catch** och **finally** där du vet att det finns risk att und
      &#x1F3F7; `Exception` `try` `catch` `finally`
 1. Lägga ihop strängar  
 Det finns flera sätt att sätta ihop strängar. Här är några tumregler:
-    1. Sex eller färre strängar: använd "**+**", string interpolation eller **string.Format**.
-    1. Över sex strängar men där man på förhand vet antal element: använd **string.Concat**.
-    1. Över sex strängar och okänt antal: använd **StringBuilder**.  
+    1. Sex eller färre strängar: använd `+`, string interpolation eller `string.Format`.
+    1. Över sex strängar men där man på förhand vet antal element: använd `string.Concat`.
+    1. Över sex strängar och okänt antal: använd `StringBuilder`.  
 
     &#x2139; EXEMPEL:
     ```csharp
@@ -643,7 +643,7 @@ Undvik magiska strängar och tal eftersom det oftast är svårt att förstå des
 
     &#x1F3F7; `magic strings` `readonly` `const`
  1. Använd as vid typekonvertering  
-Att använda **as** ger bättre prestanda och kräver mindre kod än **try**/**catch**-metoden. Använd inte **is** och **as** i kombination eftersom det inte behövs.
+Att använda `as` ger bättre prestanda och kräver mindre kod än `try`/`catch`-metoden. Använd inte `is` och `as` i kombination eftersom det inte behövs.
 
     &#x274C; UNDVIK:
     ```csharp
@@ -677,7 +677,7 @@ Att använda **as** ger bättre prestanda och kräver mindre kod än **try**/**c
     &#x1F3F7; `as` `is` `Casting` `Type Conversions` 
 1. Undvik boxing/unboxing  
 Ibland är boxing nödvändigt, men du bör undvika det om möjligt eftersom det ger sämre prestanda och ökar minneskraven.  
-    _(Typkonvertering är inte boxing eller unboxing, men det kan orsaka det ena eller det andra. En **int** är inte en **Class1**, det vill säga **int** ärver inte eller utökar inte **Class1**. Det betyder att du inte kan konvertera **int** till **Class1**. Typkonvertering orsakar konvertering bara om det är möjligt att göra det. Du kan gå från en **int** till en **double** och vice versa. Men du kan inte gå från en **int** till **Class1**.)_
+    _(Typkonvertering är inte boxing eller unboxing, men det kan orsaka det ena eller det andra. En `int` är inte en `Class1`, det vill säga `int` ärver inte eller utökar inte `Class1`. Det betyder att du inte kan konvertera `int` till `Class1`. Typkonvertering orsakar konvertering bara om det är möjligt att göra det. Du kan gå från en `int` till en `double` och vice versa. Men du kan inte gå från en `int` till `Class1`.)_
 
     &#x274C; UNDVIK:
     ```csharp
@@ -727,7 +727,7 @@ Ibland är boxing nödvändigt, men du bör undvika det om möjligt eftersom det
 
     &#x1F3F7; `Boxing` `Unboxing` `Performance` 
 1. Undvik out och ref  
-Användning av **out**- eller **ref**-parametrar kräver erfarenhet av pekare, förståelse för hur värdetyper och referenstyper skiljer sig åt samt att man kan hantera metoder med flera returvärden. Dessutom är skillnaden mellan **out** och **ref** inte allmänt förstått. TryParse-metoder är ett undantag till regeln.
+Användning av `out`- eller `ref`-parametrar kräver erfarenhet av pekare, förståelse för hur värdetyper och referenstyper skiljer sig åt samt att man kan hantera metoder med flera returvärden. Dessutom är skillnaden mellan `out` och `ref` inte allmänt förstått. TryParse-metoder är ett undantag till regeln.
     
     &#x274C; UNDVIK:
     ```csharp
