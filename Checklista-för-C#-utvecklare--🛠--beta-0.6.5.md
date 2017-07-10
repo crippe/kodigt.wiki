@@ -572,7 +572,7 @@ Det finns flera sätt att sätta ihop strängar. Här är några tumregler:
 
     &#x1F3F7; `string.Format` `String interpolation` `string.Concat` `StringBuilder`
 1. Magiska strängar  
-Undvik magiska strängar och tal eftersom det oftast är svårt att förstå dess innebörd. Använd const- och readonly medlemmar där det är möjligt. Ett tips är också att placera ofta använda konstanter i en egen konstantklass.
+Undvik magiska strängar och tal eftersom det oftast är svårt att förstå dess innebörd. Använd `const`- och `readonly` medlemmar där det är möjligt. Ett tips är också att placera ofta använda konstanter i en egen konstantklass.
 
     &#x274C; UNDVIK:
     ```csharp
@@ -761,7 +761,7 @@ Användning av `out`- eller `ref`-parametrar kräver erfarenhet av pekare, förs
 
     &#x1F3F7; `out` `ref` `Performance` 
 1. Any(), Count() > 0 eller Count > 0?  
-Använd **Any()** för läsbarhetens skull, det är ett sätt att förklara sin intension. Om prestandan är superviktig rekommenderas det ofta att använda **Any()** framför **Count()** (extension metoden) men inte framför **Count** (property). Förklaringen är att **Count** (property) hämtar ett **int**-värde som sparats på heapen.
+Använd `Any()` för läsbarhetens skull, det är ett sätt att förklara sin intension. Om prestandan är superviktig rekommenderas det ofta att använda `Any()` framför `Count()` (extension metoden) men inte framför `Count` (egenskap). Förklaringen är att `Count` (egenskap) hämtar ett `int`-värde som sparats på heapen.
 
     &#x274C; UNDVIK:
     ```csharp
@@ -790,7 +790,7 @@ Använd **Any()** för läsbarhetens skull, det är ett sätt att förklara sin 
 
     &#x1F3F7; `Any` `Count` `Enumerable` 
 1. Välj rätt kollektionstyp  
-Försök så långt det går att använda **IEnumerable** eller **IReadOnlyList** framför **IList<>**/**List<>** etc som returvärde från metoder. Är prestanda, storlek eller ordning viktig, undersök närmare vilken kollektionstyp som passar bäst tilländamålet.
+Försök så långt det går att använda `IEnumerable` eller `IReadOnlyList` framför `IList<>`/`List<>` etc som returvärde från metoder. Är prestanda, storlek eller ordning viktig, undersök närmare vilken kollektionstyp som passar bäst tilländamålet.
 
     * [Guidelines for Collections](https://msdn.microsoft.com/en-us/library/dn169389%28v=vs.110%29.aspx?f=255&MSPPError=-2147217396)
     * [Selecting a Collection Class](https://msdn.microsoft.com/en-us/library/6tc79sx1(v=vs.110).aspx)
@@ -803,9 +803,9 @@ Försök så långt det går att använda **IEnumerable** eller **IReadOnlyList*
 
 1. Villkor (if-syntax)  
 Sträva efter att spendera så lite tid som möjligt i en metod och placera den mest väntade processen först - det gör att det också blir mer lättläst.
-    1. Undvik **else** genom att returnera värdet i samma ögonblick du vet vad det är.
+    1. Undvik `else` genom att returnera värdet i samma ögonblick du vet vad det är.
     1. Försök undvika negationer i uttryck.
-    1. Undvik nestlad kod med **if**-satser inuti **if**-satser (s.k. Arrow Anti Pattern).  
+    1. Undvik nestlad kod med `if`-satser inuti `if`-satser (s.k. Arrow Anti Pattern).  
 
     &#x274C; UNDVIK:
     ```csharp
