@@ -874,7 +874,7 @@ Sträva efter att spendera så lite tid som möjligt i en metod och placera den 
 Om villkor och return-uttrycket tillsammans kan bli en kort rad och lätt kan läsas, placera dem på samma rad. Anledningen är att man på det sättet kan spara hela tre rader vilket gör att metoden blir mindre.
  
 1. Villkor på en rad och retur-uttryck på nästa rad  
-Retur-uttryck som inte är placerade på samma rad som villkor (if), måste inneslutas av måsvingar (**{…}**).
+Retur-uttryck som inte är placerade på samma rad som `if`, måste inneslutas av måsvingar (`{…}`).
 
 1. Linq, foreach eller for?  
 Använd linq och metodsyntax (lambda) om det är möjligt. Det brukar innebära minst kod samtidigt som den också är läsbar. 
@@ -924,13 +924,13 @@ Använd linq och metodsyntax (lambda) om det är möjligt. Det brukar innebära 
 
     &#x1F3F7; `foreach` `for` `LINQ` `Lambda Expressions` 
 1. Undvik #if-direktiv för miljövariabler  
-Undvik #if-direktiv för att ange miljöer som dev, stage, pre-production och production. Använd istället konfigurationer och transformeringar.
+Undvik `#if`-direktiv för att ange miljöer som dev, stage, pre-production och production. Använd istället konfigurationer och transformeringar.
 
     * [#if DEBUG vs. Conditional(“DEBUG”)](http://stackoverflow.com/questions/3788605/if-debug-vs-conditionaldebug)
     * [C# Preprocessor Directives](https://msdn.microsoft.com/en-us/library/ed8yd1ha.aspx)
 
 1. Kryptera känslig information  
-Använd klasser som SecureString för att hålla hemlig information i minnet. Använd beprövad krypteringsalgoritmer för att spara personnummer och annat i databaser, filer etc.
+Använd klasser som `SecureString` för att hålla hemlig information i minnet. Använd beprövad krypteringsalgoritmer för att spara personnummer och annat i databaser, filer etc.
 
     * [SecureString Class](https://msdn.microsoft.com/en-us/library/system.security.securestring(v=vs.110).aspx)
     * [System.Security.Cryptography Namespace](https://msdn.microsoft.com/en-us/library/system.security.cryptography(v=vs.110).aspx)
