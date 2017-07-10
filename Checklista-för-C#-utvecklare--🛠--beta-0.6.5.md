@@ -189,7 +189,7 @@ Använd fyra (4) mellanslag istället för tabb i filer.
     * [SA1027: TabsMustNotBeUsed](http://stylecop.soyuz5.com/SA1027.html)
 
 1. Tomrader mellan element  
-Ha alltid en tomrad mellan element. Det gäller såväl mellan metoder som kodblock. Ett block kan vara ett **if**-uttryck eller **foreach** osv.  
+Ha alltid en tomrad mellan element. Det gäller såväl mellan metoder som kodblock. Ett block kan vara ett `if`-uttryck eller `foreach` osv.  
     
     * [SA1516: ElementsMustBeSeparatedByBlankLine](http://stylecop.soyuz5.com/SA1516.html)
 
@@ -368,7 +368,7 @@ Kontrollera om det finns kod som inte kan nås och ta bort den om så skulle var
 Kontrollera och åtgärda varningar som visas när projekten byggs. Tillse att "Enable Code Analysis on Build" är ikryssat på respektive projekt.
 
 1. using direktiv  
-Sortera och ta bort **using**-direktiv som inte längre används.
+Sortera och ta bort `using`-direktiv som inte längre används.
     ```csharp
     using System.Collections.Generic;
     using System.Linq;
@@ -937,13 +937,13 @@ Använd klasser som SecureString för att hålla hemlig information i minnet. An
 
     &#x1F3F7; `SecureString` 
 1. Begränsa tillgängligheten till typer  
-Sätt typer (klasser, medlemmar, metoder etc) till **private** som standard, om de inte ska användas utanför din klass. Sätt typer till **internal** om de ska användas inom samma assembly osv.
+Sätt typer (klasser, medlemmar, metoder etc) till `private` som standard, om de inte ska användas utanför din klass. Sätt typer till `internal` om de ska användas inom samma assembly osv.
 
     * [Access Modifiers (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/ms173121.aspx)
 
     &#x1F3F7; `Access Modifiers` `public` `private` 
 1. Använd string.Empty  
-Använd **string.Empty** istället för två "" (citationstecken), för att tilldela en sträng tomt värde eller jämföra strängar. 
+Använd `string.Empty` istället för två `""` (citationstecken), för att tilldela en sträng tomt värde eller jämföra strängar. 
 
     &#x274C; UNDVIK:
     ```csharp
@@ -957,7 +957,7 @@ Använd **string.Empty** istället för två "" (citationstecken), för att till
 
     &#x1F3F7; `string.Empty` 
 1. Använd inte .ToLower()  
-Använd inte **.ToLower()** när du jämför strängar. Det skapas då ytterligare en temporär sträng i bakgrunden. Använd istället **string.Compare** som har inbyggt stöd för skiftkänslighet och kultur.
+Använd inte `.ToLower()` när du jämför strängar. Det skapas då ytterligare en temporär sträng i bakgrunden. Använd istället `string.Compare` som har inbyggt stöd för skiftkänslighet och kultur.
 
     &#x274C; UNDVIK:
     ```csharp
@@ -1046,7 +1046,7 @@ Använd "named argument" för metoder där man inte har variabler/enums som man 
 
     &#x1F3F7; `named argument` 
 1. Använd Elvis-operatorn  
-Använd **?.** för att hålla nere antal rader i metoder.
+Använd `?.` för att hålla nere antal rader i metoder.
 
     &#x274C; UNDVIK:
     ```csharp
@@ -1121,7 +1121,7 @@ Undvik att ha komplicerade uttryck i retursatser. Sträva efter att returnera en
 Undvik att förändra parametrar som skickas in i metoder. Och om det är oundvikligt, använd metodnamn som börjar på Populate, Set etc.
 
 1. Använd var  
-Använd **var** när typen är uppenbar eller vetskapen om vilken typ det är inte är viktig. Harmonisera till övriga variabeldeklarationer i aktuell metod (om alla typer är definierade, definiera den nya också). Lägg extra energi på namngivningen av variabeln, eftersom det är den man läser längre ner i koden. Ett annat skäl till att använda **var** är att distraktionen inte blir lika stor vid läsning framför en typ som är deklarerad som exempelvis **Dictionary<string, List<string>>**.
+Använd `var` när typen är uppenbar eller vetskapen om vilken typ det är inte är viktig. Harmonisera till övriga variabeldeklarationer i aktuell metod (om alla typer är definierade, definiera den nya också). Lägg extra energi på namngivningen av variabeln, eftersom det är den man läser längre ner i koden. Ett annat skäl till att använda `var` är att distraktionen inte blir lika stor vid läsning framför en typ som är deklarerad som exempelvis `Dictionary<string, List<string>>`.
 
     &#x274C; UNDVIK:
     ```csharp
@@ -1186,7 +1186,7 @@ Generellt sätt representerar metoder handlingar och egenskaper data. Egenskaper
 1. Undvik backendkod i vyer  
 Undvik att placera backendlogik i vyer (cshtml). Det finns dock två undantag:
     1. Val av CSS-klasser utifrån objekt som kommer från backend.
-    1. **switch**-satser för att välja partials att visa.
+    1. `switch`-satser för att välja partials att visa.
 
 1. Metoder i Razor-vyer  
 Om backendkoden blir lite längre enligt punkt ett ovan, använd functions och helpers för att kapsla in logik och rendering.
