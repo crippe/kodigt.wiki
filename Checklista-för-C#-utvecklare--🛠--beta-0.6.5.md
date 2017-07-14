@@ -265,6 +265,12 @@ Antal parametrar i metodsignaturer bör vara runt fyra (4). Om det blir fler, sk
 1. Radbredd  
 Sätt radbredden till maximum om 120 tecken.
 
+    Så här tänker ofta utvecklare när de skriver kod  
+    ![Kolumn 80](https://github.com/crippe/kodigt/blob/master/wiki/images/column-80.JPG)
+    
+    Så här brukar människor läsa texter   
+    ![Kolumn 80](https://github.com/crippe/kodigt/blob/master/wiki/images/how-people-read.JPG)
+
     * [Is an 80 Character Code Line Length Still Relevant?](https://blog.falafel.com/is-an-80-character-code-line-length-still-relevant/)
     * [How to follow the 80 character limit best practice while writing source code?](http://softwareengineering.stackexchange.com/questions/312889/how-to-follow-the-80-character-limit-best-practice-while-writing-source-code)
 
