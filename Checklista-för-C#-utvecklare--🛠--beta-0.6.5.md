@@ -265,10 +265,12 @@ Antal parametrar i metodsignaturer bör vara runt fyra (4). Om det blir fler, sk
 1. Radbredd  
 Sätt radbredden till maximum om 120 tecken.
 
+    Ju längre kodrader är ju mer distraktion utsätts du för i det ögonblick du ska börja läsa nästa rad. Se exempel nedan.
+
     Så här tänker ofta utvecklare när de skriver kod  
     ![Kolumn 80](https://github.com/crippe/kodigt/blob/master/wiki/images/column-80.JPG)
     
-    Så här brukar människor läsa texter   
+    Så här brukar människor föredra att läsa text   
     ![Kolumn 80](https://github.com/crippe/kodigt/blob/master/wiki/images/how-people-read.JPG)
 
     * [Is an 80 Character Code Line Length Still Relevant?](https://blog.falafel.com/is-an-80-character-code-line-length-still-relevant/)
