@@ -271,7 +271,7 @@ Sätt radbredden till maximum om 120 tecken.
     ![Kolumn 80](https://github.com/crippe/kodigt/blob/master/wiki/images/column-80.JPG)
     
     Så här brukar människor föredra att läsa text   
-    ![Kolumn 80](https://github.com/crippe/kodigt/blob/master/wiki/images/how-people-read-2.jpg)
+    ![Kolumn 80](https://github.com/crippe/kodigt/blob/master/wiki/images/how-people-read-3.jpg)
 
     * [Is an 80 Character Code Line Length Still Relevant?](https://blog.falafel.com/is-an-80-character-code-line-length-still-relevant/)
     * [How to follow the 80 character limit best practice while writing source code?](http://softwareengineering.stackexchange.com/questions/312889/how-to-follow-the-80-character-limit-best-practice-while-writing-source-code)
