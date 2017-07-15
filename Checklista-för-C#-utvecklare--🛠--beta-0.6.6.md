@@ -184,7 +184,7 @@ Sträva efter att ordna medlemmar i en fil enligt StyleCop regel [SA1201: Elemen
     * [SA1402: FileMayOnlyContainASingleClass](http://stylecop.soyuz5.com/SA1402.html)
 
 1. Indrag  
-Använd fyra (4) mellanslag istället för tabb i filer. Använd inte enstaka mellanslag för att marginaljustera uttryck. Flera olika storlekar på indrag gör att helheten blir svårare att läsa.
+Använd fyra (4) mellanslag istället för tabb i filer. Använd inte enstaka mellanslag för att marginaljustera uttryck. Flera olika radstarter i koden gör att helheten blir svårare att läsa. I exemplet nedan används fem olika indrag i det övre exemplet och två i det undre.
 
     &#x274C; UNDVIK:
     ```csharp
@@ -193,15 +193,16 @@ Använd fyra (4) mellanslag istället för tabb i filer. Använd inte enstaka me
                                           ThirdArgumentType thirdParameter)
     {
         LocalVariableType localVariable = method(firstParameter, 
-                                                 secondParameter);
+                                                 secondParameter
+                                                 defaultIfZero: 100);
 
-        if (localVariable.isSomething(thirdParameter, 
-                                      SOME_CONSTANT)) 
+        if (localVariable.IsSomething(thirdParameter, 
+                                      SomeConstant)) 
         {   
-            doSomethingWith(localVariable); 
+            DoSomethingWith(localVariable); 
         } 
 
-        return localVariable.getSomething(); 
+        return localVariable.GetSomething(); 
     }
     ```
     &#x2705; GÖR SÅ HÄR:
@@ -212,15 +213,14 @@ Använd fyra (4) mellanslag istället för tabb i filer. Använd inte enstaka me
         ThirdArgumentType thirdParameter)
     {
         LocalVariableType localVariable = 
-            method(firstParameter, secondParameter);
+            method(firstParameter, secondParameter, defaultIfZero: 100);
 
-        if (localVariable.isSomething(
-            thirdParameter, SOME_CONSTANT)) 
+        if (localVariable.IsSomething(thirdParameter, SomeConstant)) 
         {   
-            doSomethingWith(localVariable); 
+            DoSomethingWith(localVariable); 
         } 
 
-        return localVariable.getSomething(); 
+        return localVariable.GetSomething(); 
     }
     ```
     * [SA1027: TabsMustNotBeUsed](http://stylecop.soyuz5.com/SA1027.html)
