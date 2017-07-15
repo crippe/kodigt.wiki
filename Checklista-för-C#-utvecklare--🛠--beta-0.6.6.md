@@ -282,7 +282,7 @@ Sträva efter att ha en tomrad innan det sista retur-uttrycket i metoder, det g�
     ```
 
 1. Radbrytningar i metodsignaturer  
-Om raden tenderar att bli längre än praxis i teamet kan det vara mer lättläst att dela upp namn på metod på en rad och parametrar på nästa. Följ praxis med indrag. 
+Om raden tenderar att bli längre än praxis kan det vara mer lättläst att dela upp metodsnamnet på en rad och parametrar på nästa. Följ också konvention med indrag. 
 
     &#x274C; UNDVIK:
     ```csharp
