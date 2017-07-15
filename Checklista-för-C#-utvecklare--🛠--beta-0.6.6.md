@@ -184,8 +184,45 @@ Sträva efter att ordna medlemmar i en fil enligt StyleCop regel [SA1201: Elemen
     * [SA1402: FileMayOnlyContainASingleClass](http://stylecop.soyuz5.com/SA1402.html)
 
 1. Indrag  
-Använd fyra (4) mellanslag istället för tabb i filer.  
-    
+Använd fyra (4) mellanslag istället för tabb i filer. Använd inte enstaka mellanslag för att marginaljustera uttryck. Flera olika storlekar på indrag gör att helheten blir svårare att läsa.
+
+    &#x274C; UNDVIK:
+    ```csharp
+    public ResultType ArbitraryMethodName(FirstArgumentType firstParameter, 
+                                          SecondArgumentType secondParameter,
+                                          ThirdArgumentType thirdParameter)
+    {
+        LocalVariableType localVariable = method(firstParameter, 
+                                                 secondParameter);
+
+        if (localVariable.isSomething(thirdParameter, 
+                                      SOME_CONSTANT)) 
+        {   
+            doSomethingWith(localVariable); 
+        } 
+
+        return localVariable.getSomething(); 
+    }
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    public ResultType ArbitraryMethodName(
+        FirstArgumentType firstParameter, 
+        SecondArgumentType secondParameter,
+        ThirdArgumentType thirdParameter)
+    {
+        LocalVariableType localVariable = 
+            method(firstParameter, secondParameter);
+
+        if (localVariable.isSomething(
+            thirdParameter, SOME_CONSTANT)) 
+        {   
+            doSomethingWith(localVariable); 
+        } 
+
+        return localVariable.getSomething(); 
+    }
+    ```
     * [SA1027: TabsMustNotBeUsed](http://stylecop.soyuz5.com/SA1027.html)
 
 1. Tomrader mellan element  
@@ -243,6 +280,35 @@ Sträva efter att ha en tomrad innan det sista retur-uttrycket i metoder, det g�
     ```csharp
     // Placeholder.
     ```
+
+1. Radbrytningar i metodsignaturer  
+Om raden tenderar att bli längre än praxis i teamet kan det vara mer lättläst att dela upp namn på metod på en rad och parametrar på nästa. Följ praxis med indrag. 
+
+    &#x274C; UNDVIK:
+    ```csharp
+    public override IAsyncResult BeginWrite(byte[] buffer, int offset, 
+        int count, AsyncCallback callback, object state)
+    ```
+    &#x274C; UNDVIK:
+    ```csharp
+    public override IAsyncResult BeginWrite(byte[] buffer, int offset, 
+                                            int count, AsyncCallback callback, object state)
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    public override IAsyncResult BeginWrite(
+        byte[] buffer, int offset, int count, AsyncCallback callback, object state)
+    ```
+    &#x2705; ELLER GÖR SÅ HÄR:
+    ```csharp
+    public override IAsyncResult BeginWrite(
+        byte[] buffer, 
+        int offset, 
+        int count, 
+        AsyncCallback callback, 
+        object state)
+    ```
+
 #### Storlekar och antal
 1. Klasser    
 Försök hålla klasser så små som möjligt. Använd "Single Responsibility Principal" för att avgöra storleken. Principen säger att varje objekt ska ett ansvar och att ansvaret bör vara helt inkapslat i klassen.
