@@ -184,7 +184,7 @@ Sträva efter att ordna medlemmar i en fil enligt StyleCop regel [SA1201: Elemen
     * [SA1402: FileMayOnlyContainASingleClass](http://stylecop.soyuz5.com/SA1402.html)
 
 1. Indrag  
-Använd fyra (4) mellanslag istället för tabb i filer. Använd inte enstaka mellanslag för att marginaljustera uttryck. Flera olika radstarter i koden gör att helheten blir svårare att läsa. I exemplet nedan används fem olika indrag i det övre exemplet och två i det undre.
+Använd fyra (4) mellanslag istället för tabb i filer. Använd inte enstaka mellanslag för att marginaljustera uttryck. Många varierande radstarter i koden gör att helheten blir svårare att läsa. I exemplet nedan används fem olika indrag i det övre exemplet och två i det undre.
 
     &#x274C; UNDVIK:
     ```csharp
