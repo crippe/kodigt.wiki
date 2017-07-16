@@ -320,7 +320,8 @@ Om raden tenderar att bli längre än praxis kan det vara mer lättläst att del
     * [C# coding style - line length / wrapping lines](https://stackoverflow.com/questions/2151836/c-sharp-coding-style-line-length-wrapping-lines)
 
 1. Radbrytningar i metodanrop  
-Använd ungefär samma principer vid metodanrop som vid metodssignaturer.
+Använd ungefär samma principer vid metodanrop som vid metodssignaturer.  
+
     &#x274C; UNDVIK:
     ```csharp
     var compareResult = string.Compare(string1, 
