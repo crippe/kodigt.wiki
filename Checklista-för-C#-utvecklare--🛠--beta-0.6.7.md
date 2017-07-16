@@ -358,6 +358,25 @@ Får uttrycket plats på en rad och är läsbart, behåll det så. I annat fall,
         : SomeFunction2();
     ```
 
+1. Radbrytningar av LINQ/lambda  
+Får uttrycket plats på en rad och är läsbart, behåll det så. I annat fall, dela upp raderna så att de börjar med `.` och extension-metod namnet. Undvik att dela upp lambda-yttryck så långt det går.
+
+    &#x274C; UNDVIK:
+    ```csharp
+    var totalOrderSummary = customers
+                            .SelectMany(o => o.Orders)
+                            .SelectMany(r => r.OrderRows)
+                            .Sum(s => s.Amount);
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    var totalOrderSummary = customers
+        .SelectMany(o => o.Orders)
+        .SelectMany(r => r.OrderRows)
+        .Sum(s => s.Amount);
+    ```
+
+
 #### Storlekar och antal
 1. Klasser    
 Försök hålla klasser så små som möjligt. Använd "Single Responsibility Principal" för att avgöra storleken. Principen säger att varje objekt ska ett ansvar och att ansvaret bör vara helt inkapslat i klassen.
