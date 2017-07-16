@@ -1164,15 +1164,15 @@ Undvik att ha komplicerade uttryck i retursatser. Sträva efter att returnera en
     public IEnumerable<SupportPage> Search(string searchTerm, int startPageId)
     {
         return SearchClient.Instance.Search<SupportPage>(Language.Swedish)
-               .For(searchTerm)
-               .AddWildCardQuery(searchTerm, x => x.Name)
-               .AddWildCardQuery(searchTerm, x => x.Tags)
-               .AddWildCardQuery(searchTerm, x => x.Keywords)
-               .AddWildCardQuery(searchTerm, x => x.SearchText())
-               .CommonFilter(startPageId)
-               .BoostMatching(x => x.Tags.AnyWordBeginsWith(searchTerm), boost: 2)
-               .Track()
-               .GetContentResult();
+            .For(searchTerm)
+            .AddWildCardQuery(searchTerm, x => x.Name)
+            .AddWildCardQuery(searchTerm, x => x.Tags)
+            .AddWildCardQuery(searchTerm, x => x.Keywords)
+            .AddWildCardQuery(searchTerm, x => x.SearchText())
+            .CommonFilter(startPageId)
+            .BoostMatching(x => x.Tags.AnyWordBeginsWith(searchTerm), boost: 2)
+            .Track()
+            .GetContentResult();
     }
     ```
     &#x2705; GÖR SÅ HÄR:
@@ -1180,15 +1180,15 @@ Undvik att ha komplicerade uttryck i retursatser. Sträva efter att returnera en
     public IEnumerable<SupportPage> Search(string searchTerm, int startPageId)
     {
         var contentResult = SearchClient.Instance.Search<SupportPage>(Language.Swedish)
-                            .For(searchTerm)
-                            .AddWildCardQuery(searchTerm, x => x.Name)
-                            .AddWildCardQuery(searchTerm, x => x.Tags)
-                            .AddWildCardQuery(searchTerm, x => x.Keywords)
-                            .AddWildCardQuery(searchTerm, x => x.SearchText())
-                            .CommonFilter(startPageId)
-                            .BoostMatching(x => x.Tags.AnyWordBeginsWith(searchTerm), boost: 2)
-                            .Track()
-                            .GetContentResult();
+            .For(searchTerm)
+            .AddWildCardQuery(searchTerm, x => x.Name)
+            .AddWildCardQuery(searchTerm, x => x.Tags)
+            .AddWildCardQuery(searchTerm, x => x.Keywords)
+            .AddWildCardQuery(searchTerm, x => x.SearchText())
+            .CommonFilter(startPageId)
+            .BoostMatching(x => x.Tags.AnyWordBeginsWith(searchTerm), boost: 2)
+            .Track()
+            .GetContentResult();
  
         return contentResult;
     }
