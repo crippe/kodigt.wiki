@@ -285,7 +285,7 @@ Sträva efter att ha en tomrad innan det sista retur-uttrycket i metoder, det g�
     ```
 
 1. Radbryningar  
-Om inte ett uttryck får rum på en rad, följ dessa generella principer:
+Om inte ett uttryck får rum på en rad och det inte är möjligt att refaktorera för att göra den kortare, följ dessa generella principer:
     * Bryt efter operatorer.
     * Bryt efter komma.
     * Gör alltid indrag efter radbrytning.
@@ -320,7 +320,32 @@ Om raden tenderar att bli längre än praxis kan det vara mer lättläst att del
     * [C# coding style - line length / wrapping lines](https://stackoverflow.com/questions/2151836/c-sharp-coding-style-line-length-wrapping-lines)
 
 1. Radbrytningar i metodanrop  
-[platshållare]
+Använd ungefär samma principer vid metodanrop som vid metodssignaturer.
+    &#x274C; UNDVIK:
+    ```csharp
+    var compareResult = string.Compare(string1, 
+                                       string2, StringComparison.OrdinalIgnoreCase);
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    var compareResult = string.Compare(
+        string1, string2, StringComparison.OrdinalIgnoreCase);
+    ```
+    &#x2705; ELLER GÖR SÅ HÄR:
+    ```csharp
+    var compareResult = string.Compare(
+        string1, 
+        string2, 
+        StringComparison.OrdinalIgnoreCase);
+    ```
+    &#x2705; ELLER GÖR SÅ HÄR:
+    ```csharp
+    var compareResult = 
+        string.Compare(
+            string1, 
+            string2, 
+            StringComparison.OrdinalIgnoreCase);
+    ```
 
 1. Radbrytningar av ternary operatorn  
 Får uttrycket plats på en rad och är läsbart, behåll det så. I annat fall, dela upp raderna så att de börjar med `?` respektive `:`.
