@@ -184,7 +184,10 @@ Sträva efter att ordna medlemmar i en fil enligt StyleCop regel [SA1201: Elemen
     * [SA1402: FileMayOnlyContainASingleClass](http://stylecop.soyuz5.com/SA1402.html)
 
 1. Indrag  
-Använd fyra (4) mellanslag istället för tabb i filer. Använd inte enstaka mellanslag för att marginaljustera uttryck. Många varierande radstarter i koden gör att helheten blir svårare att läsa. I exemplet nedan används fem olika indrag i det övre exemplet och två i det undre.
+    * Använd fyra (4) mellanslag istället för tabb i filer. 
+    * Använd inte enstaka mellanslag för att marginaljustera uttryck. Många varierande radstarter i koden gör att helheten blir svårare att läsa. 
+
+    I exemplet nedan används fem olika indrag i det övre exemplet och två i det undre.
 
     &#x274C; UNDVIK:
     ```csharp
@@ -333,10 +336,10 @@ Sätt radbredden till maximum om 120 tecken.
 
     Ju längre kodrader är ju mer distraktion utsätts du för i det ögonblick du ska börja läsa nästa rad. Se exempel nedan.
 
-    Så här tänker ofta utvecklare när de skriver kod  
+    Så här tänker ofta utvecklare när de skriver kod (rader kan vara lika långa som skärmen är bredd)  
     ![Kolumn 80](https://github.com/crippe/kodigt/blob/master/wiki/images/column-80.JPG)
     
-    Så här brukar människor föredra att läsa text   
+    Så här brukar människor föredra att läsa text (kortare rader som i böcker)   
     ![Kolumn 80](https://github.com/crippe/kodigt/blob/master/wiki/images/how-people-read-3.jpg)
 
     * [Is an 80 Character Code Line Length Still Relevant?](https://blog.falafel.com/is-an-80-character-code-line-length-still-relevant/)
