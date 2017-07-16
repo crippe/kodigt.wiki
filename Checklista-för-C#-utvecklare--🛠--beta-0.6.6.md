@@ -981,9 +981,9 @@ Använd linq och metodsyntax (lambda) om det är möjligt. Det brukar innebära 
     private decimal GetTotalOrderSummary(IEnumerable<CustomerInfo> customers)
     {
         var totalOrderSummary = customers
-                                .SelectMany(o => o.Orders)
-                                .SelectMany(r => r.OrderRows)
-                                .Sum(s => s.Amount);
+            .SelectMany(o => o.Orders)
+            .SelectMany(r => r.OrderRows)
+            .Sum(s => s.Amount);
  
         return totalOrderSummary;
     }
