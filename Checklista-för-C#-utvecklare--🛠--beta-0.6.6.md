@@ -284,6 +284,12 @@ Sträva efter att ha en tomrad innan det sista retur-uttrycket i metoder, det g�
     // Placeholder.
     ```
 
+1. Radbryningar  
+Om inte ett uttryck får rum på en rad, följ dessa generella principer:
+    * Bryt efter operatorer.
+    * Bryt efter komma.
+    * Gör alltid indrag efter radbrytning.
+
 1. Radbrytningar i metodsignaturer  
 Om raden tenderar att bli längre än praxis kan det vara mer lättläst att dela upp metodsnamnet på en rad och parametrar på nästa. Följ också konvention med indrag. 
 
@@ -310,6 +316,20 @@ Om raden tenderar att bli längre än praxis kan det vara mer lättläst att del
         int count, 
         AsyncCallback callback, 
         object state)
+    ```
+    * [C# coding style - line length / wrapping lines](https://stackoverflow.com/questions/2151836/c-sharp-coding-style-line-length-wrapping-lines)
+
+1. Radbrytningar i metodanrop  
+[platshållare]
+
+1. Radbrytningar av ternary operatorn  
+Får uttrycket plats på en rad och är läsbart, behåll det så. I annat fall, dela upp raderna så att de börjar med `?` respektive `:`.
+
+    &#x2139; EXEMPEL:
+    ```csharp
+    int result = condition
+        ? SomeFunction1()
+        : SomeFunction2();
     ```
 
 #### Storlekar och antal
