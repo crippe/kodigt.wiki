@@ -183,50 +183,7 @@ Sträva efter att ordna medlemmar i en fil enligt StyleCop regel [SA1201: Elemen
 
     * [SA1402: FileMayOnlyContainASingleClass](http://stylecop.soyuz5.com/SA1402.html)
 
-1. Indrag  
-    * Använd fyra (4) mellanslag istället för tabb i filer. 
-    * Använd inte enstaka mellanslag för att marginaljustera uttryck. Många varierande radstarter i koden gör att helheten blir svårare att läsa. 
 
-    I exemplet nedan används fem olika indrag i det övre exemplet och två i det undre.
-
-    &#x274C; UNDVIK:
-    ```csharp
-    public ResultType ArbitraryMethodName(FirstArgumentType firstParameter, 
-                                          SecondArgumentType secondParameter,
-                                          ThirdArgumentType thirdParameter)
-    {
-        LocalVariableType localVariable = method(firstParameter, 
-                                                 secondParameter
-                                                 defaultIfZero: 100);
-
-        if (localVariable.IsSomething(thirdParameter, 
-                                      SomeConstant)) 
-        {   
-            DoSomethingWith(localVariable); 
-        } 
-
-        return localVariable.GetSomething(); 
-    }
-    ```
-    &#x2705; GÖR SÅ HÄR:
-    ```csharp
-    public ResultType ArbitraryMethodName(
-        FirstArgumentType firstParameter, 
-        SecondArgumentType secondParameter,
-        ThirdArgumentType thirdParameter)
-    {
-        LocalVariableType localVariable = 
-            method(firstParameter, secondParameter, defaultIfZero: 100);
-
-        if (localVariable.IsSomething(thirdParameter, SomeConstant)) 
-        {   
-            DoSomethingWith(localVariable); 
-        } 
-
-        return localVariable.GetSomething(); 
-    }
-    ```
-    * [SA1027: TabsMustNotBeUsed](http://stylecop.soyuz5.com/SA1027.html)
 
 1. Tomrader mellan element  
 Ha alltid en tomrad mellan element. Det gäller såväl mellan metoder som kodblock. Ett block kan vara ett `if`-uttryck eller `foreach` osv.  
@@ -283,6 +240,51 @@ Sträva efter att ha en tomrad innan det sista retur-uttrycket i metoder, det g�
     ```csharp
     // Placeholder.
     ```
+
+1. Indrag  
+    * Använd fyra (4) mellanslag istället för tabb i filer. 
+    * Använd inte enstaka mellanslag för att marginaljustera uttryck. Många varierande radstarter i koden gör att helheten blir svårare att läsa. 
+
+    I exemplet nedan används fem olika indrag i det övre exemplet och två i det undre.
+
+    &#x274C; UNDVIK:
+    ```csharp
+    public ResultType ArbitraryMethodName(FirstArgumentType firstParameter, 
+                                          SecondArgumentType secondParameter,
+                                          ThirdArgumentType thirdParameter)
+    {
+        LocalVariableType localVariable = method(firstParameter, 
+                                                 secondParameter
+                                                 defaultIfZero: 100);
+
+        if (localVariable.IsSomething(thirdParameter, 
+                                      SomeConstant)) 
+        {   
+            DoSomethingWith(localVariable); 
+        } 
+
+        return localVariable.GetSomething(); 
+    }
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+    public ResultType ArbitraryMethodName(
+        FirstArgumentType firstParameter, 
+        SecondArgumentType secondParameter,
+        ThirdArgumentType thirdParameter)
+    {
+        LocalVariableType localVariable = 
+            method(firstParameter, secondParameter, defaultIfZero: 100);
+
+        if (localVariable.IsSomething(thirdParameter, SomeConstant)) 
+        {   
+            DoSomethingWith(localVariable); 
+        } 
+
+        return localVariable.GetSomething(); 
+    }
+    ```
+    * [SA1027: TabsMustNotBeUsed](http://stylecop.soyuz5.com/SA1027.html)
 
 1. Radbryningar  
 Om inte ett uttryck får rum på en rad och det inte är möjligt att refaktorera för att göra den kortare, följ dessa generella principer:
