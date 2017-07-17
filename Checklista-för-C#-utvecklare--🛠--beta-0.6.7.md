@@ -358,24 +358,57 @@ Får uttrycket plats på en rad och är läsbart, behåll det så. I annat fall,
         : SomeFunction2();
     ```
 
-1. Radbrytningar av LINQ/lambda  
+1. Radbrytningar av LINQ med metodsyntax  
 Får uttrycket plats på en rad och är läsbart, behåll det så. I annat fall, dela upp raderna så att de börjar med `.` och extension-metod namnet. Undvik att dela upp lambda-yttryck så långt det går.
 
     &#x274C; UNDVIK:
     ```csharp
-    var totalOrderSummary = customers
-                            .SelectMany(o => o.Orders)
-                            .SelectMany(r => r.OrderRows)
-                            .Sum(s => s.Amount);
+    var nameAndOrderIds = customers
+                          .Where(c => c.Country == "Sweden")
+                          .SelectMany(o => o.Orders)
+                          .Where(y => y.OrderDate.Year == 2017)
+                          .Select(oi => new { oi.Customer.Name, oi.OrderID });
     ```
     &#x2705; GÖR SÅ HÄR:
     ```csharp
-    var totalOrderSummary = customers
+    var nameAndOrderIds = customers
+        .Where(c => c.Country == "Sweden")
         .SelectMany(o => o.Orders)
-        .SelectMany(r => r.OrderRows)
-        .Sum(s => s.Amount);
+        .Where(y => y.OrderDate.Year == 2017)
+        .Select(oi => new { oi.Customer.Name, oi.OrderID });
     ```
 
+1. Radbrytningar av LINQ med frågesyntax  
+Får uttrycket plats på en rad och är läsbart, behåll det så. I annat fall, dela upp raderna så att de börjar med `.` och extension-metod namnet. Undvik att dela upp lambda-yttryck så långt det går.
+
+    &#x274C; UNDVIK:
+    ```csharp
+    var categoryProducts = from category in categories
+                           join p in products on category.ID equals p.CategoryID into prodGroups
+                           orderby category.Name
+                           select new
+                           {
+                               Category = category.Name,
+                               Products = from prodGroup in prodGroups
+                                          orderby prodGroup.Name
+                                          select prodGroup
+                           };
+    ```
+    &#x2705; GÖR SÅ HÄR:
+    ```csharp
+        var categoryProducts = 
+            from category in categories
+            join p in products on category.ID equals p.CategoryID into prodGroups
+            orderby category.Name
+            select new
+            {
+                Category = category.Name,
+                Products = 
+                    from prodGroup in prodGroups
+                    orderby prodGroup.Name
+                    select prodGroup
+            };
+    ```
 
 #### Storlekar och antal
 1. Klasser    
