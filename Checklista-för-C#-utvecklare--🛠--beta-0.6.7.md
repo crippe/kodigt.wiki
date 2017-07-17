@@ -357,6 +357,12 @@ Får uttrycket plats på en rad och är läsbart, behåll det så. I annat fall,
         ? SomeFunction1()
         : SomeFunction2();
     ```
+    Just i detta exempel, när uttrycket är kort, är det bättre att placera allt på en rad.  
+
+    &#x2139; EXEMPEL TVÅ:
+    ```csharp
+    int result = condition ? SomeFunction1() : SomeFunction2();
+    ```
 
 1. Radbrytningar av LINQ med metodsyntax  
 Får uttrycket plats på en rad och är läsbart, behåll det så. I annat fall, dela upp raderna så att de börjar med `.` och extension-metod namnet. Undvik att dela upp lambda-yttryck så långt det går.
