@@ -379,7 +379,7 @@ Får uttrycket plats på en rad och är läsbart, behåll det så. I annat fall,
     ```
 
 1. Radbrytningar av LINQ med frågesyntax  
-Får uttrycket plats på en rad och är läsbart, behåll det så. I annat fall, dela upp raderna så att de börjar med `.` och extension-metod namnet. Undvik att dela upp lambda-yttryck så långt det går.
+Får uttrycket plats på en rad och är läsbart, behåll det så. I annat fall, placera `from` på en egen rad.
 
     &#x274C; UNDVIK:
     ```csharp
